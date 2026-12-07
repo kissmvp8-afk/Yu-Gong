@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "id": "m-d45a1cbdcb3c2acd",
+  "name": "WeUI：微信官方基础样式库",
+  "summary": "微信官方设计团队的 UI 样式库（MIT，约 27.4k stars、6.3k forks），为微信内网页服务量身定制，覆盖 button、cell、dialog、progress、toast、article、actionsheet、icon 等基础模块，文档与演示在 weui.io。它更接近「官方视觉基线」而非功能组件库，适合要与微信原生观感一致的 H5 与内嵌页。衍生出小程序版 weui-wxss、企业微信版 WeUI for Work、weui.js 与 react-weui。最新 2.6.26（2026-03-12）修复半屏弹窗与打印居中的问题，适配 dark-mode。",
+  "tags": [
+    "微信生态",
+    "WeUI",
+    "官方设计",
+    "样式库",
+    "MIT 许可",
+    "H5",
+    "dark-mode",
+    "基础组件"
+  ],
+  "criteria": [
+    "选型判断：目标是与微信原生界面观感一致的 H5、活动页、公众号内嵌页时选 WeUI；需要复杂业务组件（表格、级联选择等）时应叠加功能库，而不是让 WeUI 承担它不提供的能力。",
+    "定位认知：WeUI 以样式与结构规范为主，交互逻辑需自行补齐或搭配 weui.js，评估工作量时要把 JS 行为部分单独计入。",
+    "版本要点：2.6.26 修复了半屏弹窗去掉媒体查询 screen 限制、以及弹窗打印时不居中的问题；若项目用过半屏弹窗或需打印页面，升级收益明显。",
+    "深色模式：新版适配 dark-mode，落地时优先用官方深色规则而不是自写覆盖，避免浅色残留与对比度不足。",
+    "小程序场景：小程序端应改用衍生版 weui-wxss，不要直接把 Web 版样式搬进 wxml，选择器与结构约定不同。",
+    "企业微信场景：走 WeUI for Work，它与企业微信客户端观感一致，混用普通 WeUI 会出现细节偏差。",
+    "设计协作：把 WeUI 当作视觉下限与对照基线，自研组件应能解释「为什么偏离官方观感」，否则默认回归基线更稳。",
+    "体积与维护：仅引入用到的模块，734 次提交说明它是长期维护的稳定项目，但仍建议锁版本并记录所用模块清单。"
+  ],
+  "files": {
+    "README.md": "IyBXZVVJIOmAn+iniAoKLSDku5PlupPvvJpUZW5jZW50L3dldWkKLSDorrjlj6/or4HvvJpNSVQKLSDkvZPph4/vvJrnuqYgMjcuNGsgc3RhcnPjgIE2LjNrIGZvcmtz44CBNzM0IOasoeaPkOS6pAotIOeJiOacrO+8mjIuNi4yNu+8iDIwMjYtMDMtMTLvvIkKLSDmlofmoaMgLyDnp7vliqjnq6/mvJTnpLrvvJp3ZXVpLmlvCgojIyDlrprkvY0KCuW+ruS/oeWumOaWueiuvuiuoeWboumYn+eahCBVSSDlupPvvIzkuLrlvq7kv6HnvZHpobXmnI3liqHph4/ouqvlrprliLbjgILlroPljIXlkKvnp7vliqggV2ViIOW6lOeUqOS4reacgOacieeUqOeahOS4gOe7hOWfuuehgOaooeWdl++8mgpidXR0b27jgIFjZWxs44CBZGlhbG9n44CBcHJvZ3Jlc3PjgIF0b2FzdOOAgWFydGljbGXjgIFhY3Rpb25zaGVldOOAgWljb27jgIIKCuWFs+mUruivjeaYryoq5Z+657q/KirvvJpXZVVJIOe7meeahOaYr+S4juW+ruS/oeWuouaIt+err+inguaEn+S4gOiHtOeahOm7mOiupOagt+W8j+S4jue7k+aehOe6puWumu+8jArkuI3mmK/opobnm5blhajkuJrliqHnmoTlip/og73nu4Tku7blupPjgILpnIDopoHlpI3mnYLkuqTkupLml7bvvIzopoHkuYjoh6rlt7HlhpnvvIzopoHkuYjmkK3phY0gd2V1aS5qc+OAggoKIyMgMi42LjI2IOS/ruS6huS7gOS5iAoKLSDljYrlsY/lvLnnqpfvvIh3ZXVpLWhhbGYtc2NyZWVuLWRpYWxvZ++8ieWOu+aOieWqkuS9k+afpeivoiBzY3JlZW4g55qE6ZmQ5Yi2Ci0g5by556qX77yId2V1aS1kaWFsb2fvvInlnKjmiZPljbDml7bkuI3lho3lpLHljrvlsYXkuK0KLSDpgILphY0gZGFyay1tb2RlCgojIyDnlJ/mgIHooY3nlJ8KCnwg6KGN55SfIHwg55So6YCUIHwKfCAtLS0gfCAtLS0gfAp8IHdldWktd3hzcyB8IOWwj+eoi+W6j+eJiO+8jOe7k+aehOS4jumAieaLqeWZqOaMiSB3eG1sIOe6puWumiB8CnwgV2VVSSBmb3IgV29yayB8IOS8geS4muW+ruS/oeeJiCB8Cnwgd2V1aS5qcyB8IOi9u+mHj+S6pOS6kuiEmuacrO+8jOihpSBkaWFsb2cvdG9hc3Qg562J6KGM5Li6IHwKfCByZWFjdC13ZXVpIHwgUmVhY3Qg5bCB6KOFIHwKCiMjIOWvueiuvuiuoeS+p+eahOaEj+S5iQoKLSDlroPmmK/jgIzlvq7kv6Hph4zlupTor6Xplb/ku4DkuYjmoLfjgI3nmoTlj4LogIPnrZTmoYjvvIzlgY/nprvml7bpnIDopoHmnInnkIbnlLHjgIIKLSDnu4Tku7bnspLluqblsI/jgIHor63kuYnmuIXmmbDvvIzpgILlkIjkvZzkuLrorr7orqHop4TojIPnmoTmnIDlsI/lhazliIbmr43jgIIKLSDmt7HoibLmqKHlvI/lt7LmnInlrpjmlrnop4TliJnvvIzlj6/nm7TmjqXkvZzkuLrmmpfoibLnqL/nmoTlr7nnhafjgIIK",
+    "integration.md": "IyDkvb/nlKjmuIXljZUKCiMjIOW3peeoi+S+pwoKLSBbIF0g5Y+q5byV5YWl55So5Yiw55qE5qih5Z2X77yM6YG/5YWN5pW05YyF5byV5YWlCi0gWyBdIOmcgOimgeW8ueWxgi90b2FzdCDooYzkuLrml7bmkK3phY0gd2V1aS5qc++8jOaIluiHquWGmei9u+mHj+mAu+i+kQotIFsgXSDorrDlvZXmiYDnlKjmqKHlnZfkuI7niYjmnKzvvIzljYfnuqfml7bmjInmuIXljZXlm57lvZIKLSBbIF0g5bCP56iL5bqP56uv5pS555SoIHdldWktd3hzc++8jOS4jeaQrCBXZWIg54mI5qC35byPCi0gWyBdIOS8geS4muW+ruS/oeerr+aUueeUqCBXZVVJIGZvciBXb3JrCgojIyDorr7orqHkvqcKCi0gWyBdIOaKiiBXZVVJIOW9k+inhuinieS4i+mZkO+8jOiHqueglOe7hOS7tumcgOivtOaYjuWBj+emu+eQhueUsQotIFsgXSDmt7HoibLnqL/lr7nnhaflrpjmlrkgZGFyay1tb2RlIOinhOWImQotIFsgXSDljYrlsY/lvLnnqpfjgIHmiZPljbDlnLrmma/mjIkgMi42LjI2IOeahOihjOS4uumHjeaWsOehruiupAoKIyMg5bi46KeB5Z2RCgotIOaKiiBXZVVJIOW9k+WKn+iDvee7hOS7tuW6k+eUqO+8jOS6pOS6kumAu+i+kee8uuS9jQotIOWwj+eoi+W6j+mHjOebtOaOpeWllyBXZWIg54mI57G75ZCN77yM57uT5p6E5LiN5Yy56YWNCi0g6Ieq5YaZ5rex6Imy6KaG55uW5LiO5a6Y5pa56KeE5YiZ5omT5p6277yM5Ye6546w5a+55q+U5bqm6Zeu6aKYCi0g5omT5Y2w6aG16Z2i6YeM5by556qX5LiN5bGF5Lit77yI5pen54mI5pys6YGX55WZ6Zeu6aKY77yJCg==",
+    "source.json": "ewogICJyZXBvIjogIlRlbmNlbnQvd2V1aSIsCiAgImxpY2Vuc2UiOiAiTUlUIiwKICAic3RhcnMiOiAi57qmIDI3LjRrIiwKICAiZm9ya3MiOiAi57qmIDYuM2siLAogICJjb21taXRzIjogNzM0LAogICJ2ZXJzaW9uIjogIjIuNi4yNiIsCiAgInZlcnNpb25EYXRlIjogIjIwMjYtMDMtMTIiLAogICJkb2NzIjogImh0dHBzOi8vd2V1aS5pbyIsCiAgImRlbW8iOiAiaHR0cHM6Ly93ZXVpLmlvIiwKICAiY29tcG9uZW50cyI6IFsiYnV0dG9uIiwgImNlbGwiLCAiZGlhbG9nIiwgInByb2dyZXNzIiwgInRvYXN0IiwgImFydGljbGUiLCAiYWN0aW9uc2hlZXQiLCAiaWNvbiJdLAogICJjaGFuZ2VzIjogWyLljYrlsY/lvLnnqpfljrvmjonlqpLkvZPmn6Xor6Igc2NyZWVuIOmZkOWItiIsICLlvLnnqpfmiZPljbDml7blsYXkuK3kv67lpI0iLCAi6YCC6YWNIGRhcmstbW9kZSJdLAogICJyZWxhdGVkIjogWyJ3ZXVpLXd4c3PvvIjlsI/nqIvluo/vvIkiLCAiV2VVSSBmb3IgV29ya++8iOS8geS4muW+ruS/oe+8iSIsICJ3ZXVpLmpzIiwgInJlYWN0LXdldWkiXQp9Cg=="
+  }
+}
