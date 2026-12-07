@@ -56,3 +56,7 @@ MIT（见 `LICENSE`）：模块一经合并，任何人都可以使用、修改�
     node build-index.mjs           # 检查并重建 index.json
 
 这些文件的来源是 Super Agent 仓库的 `module-library/`，两边要保持一致。
+
+## 知识模块基准
+
+角色设定、开发经验和科研经验的整理规范及合成验收用例见 [知识模块基准 v0.1](benchmarks/knowledge-v0.1/README.md)。基准不进入公开模块索引。

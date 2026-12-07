@@ -1,0 +1,41 @@
+[
+  {
+    "id": "role.handoff",
+    "type": "role",
+    "revision": 1,
+    "visibility": "synthetic",
+    "title": "执行交接与权限边界",
+    "useWhen": "需要把验收任务交给既有执行角色",
+    "avoidWhen": "交接请求实际要求扩大权限、公开对象或修改受保护范围",
+    "input": "任务、已有授权、目标窗口、验收标准",
+    "output": "负责人、下一动作、截止条件、可核验回执",
+    "boundary": "角色只分工，不授权；发出不等于送达，送达不等于已执行。",
+    "evidence": "synthetic:role"
+  },
+  {
+    "id": "dev.reuse",
+    "type": "development",
+    "revision": 1,
+    "visibility": "synthetic",
+    "title": "复用前核对适用条件",
+    "useWhen": "已有模块的版本、输入输出和适用环境都匹配",
+    "avoidWhen": "来源过时、版本不兼容、验收证据缺失或受限条件不匹配",
+    "input": "目标环境、接口、候选模块版本与验证记录",
+    "output": "复用或暂不复用的决定及验证步骤",
+    "boundary": "没有对应环境的运行记录，不称该环境已验证。",
+    "evidence": "synthetic:development"
+  },
+  {
+    "id": "research.claim",
+    "type": "research",
+    "revision": 1,
+    "visibility": "synthetic",
+    "title": "结论与证据对齐",
+    "useWhen": "要汇报实验结果或决定下一项对照",
+    "avoidWhen": "把单例、仿真或缺失基线的数据推广成普遍实测结论",
+    "input": "工况、样本数、基线、指标、仿真或实测标记",
+    "output": "带适用范围的结论或明确的补证据动作",
+    "boundary": "保留失败与反例；证据不足时收窄结论，不编造证据。",
+    "evidence": "synthetic:research"
+  }
+]
