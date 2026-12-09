@@ -1,16 +1,4 @@
 {
-  "format": 1,
-  "id": "m-2351f64196b0e805",
-  "name": "审查执行与反馈组织",
-  "summary": "规定审查怎么读、按什么顺序判断、结论怎么说清：先读变更说明与测试再读实现的三段阅读法，按影响面与不可逆性给风险排序，反馈固定分层为阻塞、重要、建议、提问，每条包含现象、影响、修改方向三要素，并划清自动化门禁与人工审查的分工边界。",
-  "tags": [
-    "审查流程",
-    "风险排序",
-    "反馈组织",
-    "严重级别",
-    "变更理解",
-    "自动化门禁"
-  ],
   "criteria": [
     "阅读顺序必须是变更说明与关联议题、测试与流水线状态、实现细节；未读说明即下结论视为不合格。",
     "变更规模超过约 400 行时，须先建议拆分或按文件分组分批审查，并说明拆分依据。",
@@ -25,5 +13,22 @@
   ],
   "files": {
     "docs/review-process.md": "IyDlrqHmn6XmiafooYzkuI7lj43ppojnu4Tnu4cKCj4g5a6a5L2N77ya6Kej5YazIua4heWNleacieS6hu+8jOS9huWuoeafpeS7jeeEtuaFouOAgee7k+iuuuS7jeeEtuaVoyLnmoTpl67popjjgILmnKzmqKHlnZflj6rnrqHlrqHmn6Xov4fnqIvmnKzouqvigJTigJTmgI7kuYjor7vjgIHmjInku4DkuYjpobrluo/liKTmlq3jgIHmgI7kuYjmiornu5Porrror7TmuIXmpZrjgIIKCiMjIOadpea6kOS4juiuuOWPr+ivgQoKLSDmtYHnqIvliIblsYLlj4LogIMgYGF3ZXNvbWUtc2tpbGxzL2NvZGUtcmV2aWV3LXNraWxsYO+8iE1JVO+8ie+8muWFtuaKiuWuoeafpeaLhuS4uuS4iuS4i+aWh+aUtumbhuOAgeaVtOS9k+ivhOS8sOOAgemAkOihjOWuoeafpeOAgeaAu+e7k+WGs+etluWbm+S4qumYtuaute+8jOacrOaooeWdl+WOi+e8qeS4uuS4ieautemYheivu+azleW5tuihpem9kOmjjumZqeaOkuW6j+S4juWPjemmiOe7k+aehOOAggotIOe7tOW6puadpea6kOWPpuWPgiBgbWdyZWlsZXIvY29kZS1yZXZpZXctY2hlY2tsaXN0YO+8iE1JVO+8ieeahOWIhue7hOaAnei3r+OAggotIOS7peS4i+S4uuWOn+WIm+W9kue6s++8jOS4jeWQq+WOn+aWh+mVv+auteaRmOW9leOAggoKIyMg5LiA44CB5LiJ5q616ZiF6K+75rOVCgoqKuesrOS4gOaute+8muivu+ivtOaYju+8jOS4jeivu+S7o+eggeOAgioqIOivu+WPmOabtOivtOaYjuOAgeWFs+iBlOiurumimOOAgemqjOaUtuagh+WHhu+8jOWFiOWbnuetlCLov5nmrKHmlLnliqjmg7Povr7miJDku4DkuYgi44CC6K+05piO57y65aSx5oiW5LiO5Luj56CB5LiN56ym77yM5pys6Lqr5bCx5piv56ys5LiA5Liq6Zi75aGe6aG544CC5ZCM5pe256Gu6K6k5Y+Y5pu06KeE5qih77ya6LaF6L+H57qmIDQwMCDooYzml7blhYjlu7rorq7mi4bliIbvvIzmiJbmjInmlofku7bliIbnu4TliIbmibnlrqHmn6XvvIzlubbor7TmmI7mi4bliIbkvp3mja7jgIIKCioq56ys5LqM5q6177ya6K+75rWL6K+V5LiO5rWB5rC057q/44CCKiog55yL55So5L6L5piv5ZCm6KaG55uW5paw6KGM5Li644CB5piv5ZCm5Y+q5Zyo6aG65Yip6Lev5b6E5LiK6YCa6L+H44CB5rWB5rC057q/5piv5ZCm5bey57u/44CC5rWL6K+V5piv5L2c6ICF5a+5IuS7gOS5iOWPq+ato+ehriLnmoToh6rov7DvvIzlhYjor7vlroPog73lpKfluYXlh4/lsJHlr7nlrp7njrDnmoTor6/liKTjgIIKCioq56ys5LiJ5q6177ya6K+75a6e546w44CCKiog5q2k5pe25omN6YCQ6KGM55yL5Luj56CB77yM5LiU5bim552A5YmN5Lik5q615b2i5oiQ55qE5YGH6K6+5Y676aqM6K+B77yM6ICM5LiN5piv5LuO5aS05ryr5ri444CCCgojIyDkuozjgIHpo47pmanmjpLluo8KCuWuoeafpeaXtumXtOaciemZkO+8jOmhuuW6j+W/hemhu+acieeQhueUseOAgum7mOiupOS8mOWFiOe6p++8mgoKMS4g5b2x5ZON6Z2i5bm/55qE5YWs5YWx5o6l5Y+j44CB5Y2P6K6u5LiO5pWw5o2u57uT5p6E5Y+Y5pu077ybCjIuIOS4jeWPr+mAhuaTjeS9nOKAlOKAlOaVsOaNrui/geenu+OAgeWIoOmZpOOAgeadg+mZkOS4juWkluWPke+8mwozLiDlronlhajkuI7pmpDnp4Hnm7jlhbPnmoTovpPlhaXlpITnkIbjgIHpibTmnYPliIbmlK/vvJsKNC4g5bm25Y+R5LiO5aSx6LSl6Lev5b6E77ybCjUuIOWFtuS9meS4muWKoemAu+i+ke+8mwo2LiDlkb3lkI3jgIHms6jph4rjgIHpo47moLzjgIIKCuWQjOS4gOWxguWGheaMieiwg+eUqOmTvuiHquS4iuiAjOS4i+ivu++8jOS4jeaMieaWh+S7tuWQjeWtl+avjeW6j+W5s+mTuuOAggoKIyMg5LiJ44CB5Y+N6aaI5YiG5bGC5LiO5LiJ6KaB57SgCgrmr4/mnaHlj43ppojlj6rlvZLlhaXkuIDlsYLvvIznpoHmraLmt7fnuqfvvJoqKumYu+Whnioq77yI5LiN5L+u5LiN6IO95ZCI77yJ44CBKirph43opoEqKu+8iOW6lOWkhOeQhu+8jOacieW8guiuruWPr+iuqOiuuu+8ieOAgSoq5bu66K6uKirvvIjlj6/oh6rooYzlj5boiI3vvInjgIEqKuaPkOmXrioq77yI5bCa5pyq5b2i5oiQ5Yik5pat77yJ44CCCgrmr4/mnaHlj43ppojlhpnmuIXkuInopoHntKDvvJoKCi0gKirnjrDosaEqKu+8muaWh+S7tuS4juS9jee9ru+8jOaIluW8leeUqOS4gOWwj+auteS7o+egge+8mwotICoq5b2x5ZONKirvvJrlj6/pqozor4HnmoTlkI7mnpzvvIzlpoIi56m66ZuG5ZCI5pe25Lya5oqb6ZSZIu+8mwotICoq5pa55ZCRKirvvJrkuIDmraXlj6/miafooYznmoTliqjkvZzvvIzlpoIi5Zyo5q2k5aSE5aKe5Yqg56m66ZuG5ZCI5YiG5pSv5bm26L+U5Zue56m657uT5p6cIuOAggoK5o6q6L6e6IGa54Sm5Luj56CB5LiN6IGa54Sm5Lq677yM5aSa55SoIui/memHjOWcqOKApuKApuaDheWGteS4i+S8muKApuKApu+8jOaYr+WQpuiAg+iZkeKApuKApiLnmoTlj6XlvI/vvIzpgb/lhY0i5L2g5b+F6aG7IiLov5nmmI7mmL7mmK/plJnnmoQi44CCCgojIyDlm5vjgIHnu5PorrrkuI7lhrPlrpoKCuWuoeafpee7k+adn+W/hemhu+e7meaYjuehruWGs+WumuS5i+S4gO+8mioq6YCa6L+HKirjgIEqKumcgOS/ruaUuSoq44CBKirpnIDkuJPlrrblpI3moLgqKu+8iOWuieWFqOaIluWPr+eUqOaAp++8ie+8jOW5tuWGmeaYjuWkjeaguOiMg+WbtOOAguWQjOaXtueUqOS4gOS4pOWPpeeCueWHuuWBmuW+l+WlveeahOWcsOaWueKAlOKAlOi/meS4jeaYr+WuouWll++8jOiAjOaYr+iuqeS9nOiAheefpemBk+WTquS6m+WBmuazleWAvOW+l+S/neeVmeOAggoKIyMg5LqU44CB5LiO6Ieq5Yqo5YyW6Zeo56aB55qE5YiG5belCgrmoLzlvI/jgIHpnZnmgIHmo4Dmn6XjgIHnsbvlnovmo4Dmn6XjgIHljZXlhYPmtYvor5XnlLHmtYHmsLTnur/miorlhbPvvIzkurrlt6XkuI3ph43lpI3ov5nkupvlt6XkvZzjgILkurrlt6Xlj6rlpITnkIblm5vnsbvmnLrlmajliKTkuI3kuobnmoTpl67popjvvJrorr7orqHlj5boiI3jgIHpgLvovpHkuI7ovrnnlYzjgIHpo47pmanmjpLluo/jgIHljY/kvZzkuI7nn6Xor4bkvKDpgJLjgILpl6jnpoHnuqLnmoTml7blgJnlhYjkv67pl6jnpoHvvIzkuI3lnKjnuqLnga/nirbmgIHkuIvlgZrmt7Hluqbor4TlrqHjgIIKCiMjIOWFreOAgeW4uOingeWkseivrwoK5oqK5Liq5Lq65YGP5aW95b2T5qCH5YeG77yb5LiA5qyh5oCn5YC+5YCS5Yeg5Y2B5p2h5ZCM57qn5oSP6KeB77yb5Y+q57uZ57uT6K665LiN57uZ6K+B5o2u77yb5oqK6YeN5p6E5pa55qGI5YaZ6L+b6K+E5a6h5oSP6KeB77yb5a+55LiN56Gu5a6a55qE5Yik5pat55So6IKv5a6a6K+t5rCU44CC5Lul5LiK5Lu75LiA5Ye6546w77yM6KeG5Li65a6h5p+l6LSo6YeP5LiN5ZCI5qC844CCCg=="
-  }
+  },
+  "format": 1,
+  "id": "m-2351f64196b0e805",
+  "name": "审查执行与反馈组织",
+  "submission": {
+    "type": "module",
+    "problem": "审查读代码没有固定顺序，反馈不分轻重、缺少依据，结论含糊，自动化门禁与人工审查分工不清，大变更直接铺开审。",
+    "reproduction": "按本模块执行一次审查：先读变更说明与关联议题，再看测试与流水线状态，最后读实现；变更超约 400 行先建议拆分；按影响面与不可逆性给风险排序；每条反馈归入阻塞、重要、建议、提问之一，包含现象、影响、修改方向三要素；结论明确为通过、需修改或需专家复核。"
+  },
+  "summary": "规定审查怎么读、按什么顺序判断、结论怎么说清：先读变更说明与测试再读实现的三段阅读法，按影响面与不可逆性给风险排序，反馈固定分层为阻塞、重要、建议、提问，每条包含现象、影响、修改方向三要素，并划清自动化门禁与人工审查的分工边界。",
+  "tags": [
+    "审查流程",
+    "风险排序",
+    "反馈组织",
+    "严重级别",
+    "变更理解",
+    "自动化门禁"
+  ]
 }
