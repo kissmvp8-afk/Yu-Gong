@@ -41,6 +41,47 @@
    }
   },
   {
+   "id": "m-0bf56bba15fe546b",
+   "name": "flutter-shadcn-ui：设计体系移植评估",
+   "summary": "原仓库 xitij/flutter-shadcn-ui 于 2026-12-08 访问返回 GitHub 404，已不可访问（可能改名、迁移或删除），故不描述其代码与现状。仅以 awesome-flutter 清单条目（Shadcn，2276 星，描述为 Shadcn-ui 移植、完全可定制的 UI 组件）与 shadcn/ui 设计体系为依据，梳理设计令牌与组件形态移植到 Flutter 的要点：令牌映射到 ColorScheme 与 ThemeExtension、组件按 P0 至 P2 分级、复制源码而非锁依赖、与 Material/Cupertino 的形态借鉴。采用前须复核地址。",
+   "tags": [
+    "shadcn/ui",
+    "Flutter",
+    "设计令牌",
+    "组件移植",
+    "仓库不可达",
+    "UI 组件"
+   ],
+   "path": "modules/m-0bf56bba15fe546b.json",
+   "sha256": "057790367fb1e632cb1f5166f0016d5e5eb43d51dd85e272e9c12112822c4102",
+   "submission": {
+    "type": "module",
+    "problem": "原仓库 xitij/flutter-shadcn-ui 于 2026-12-08 访问返回 GitHub 404，已不可访问（可能改名、迁移或删除），故不描述其代码与现状。仅以 awesome-flutter 清单条目（Shadcn，2276 星，描述为 Shadcn-ui 移植、完全可定制的 UI 组件）与 shadcn/ui 设计体系为依据，梳理设计令牌与组件形态移植到 Flutter 的要点：令牌映射到 ColorScheme 与 ThemeExtension、组件按 P0 至 P2 分级、复制源码而非锁依赖、与 Material/Cupertino 的形态借鉴。采用前须复核地址。",
+    "reproduction": "按验收标准逐条核对：\n1. 事实边界：原仓库 xitij/flutter-shadcn-ui 于 2026-12-08 验证返回 404，已不可访问；本模块不得声称读过其源码、不得描述其目录结构、API、版本号或维护状态。\n2. 依据来源：仅使用 awesome-flutter 清单条目（Shadcn，2276 星，Shadcn-ui 移植、完全可定制的 UI 组件）与 shadcn/ui 设计体系的公开知识，并逐条标注来源。\n3. 令牌映射：语义令牌 background、foreground、primary、muted、border、ring 落到 ColorScheme 与 ThemeExtension；radius、spacing 作为数值令牌独立维护，不进颜色体系；明暗主题只换取值。\n4. 组件分级：P0 为 Button、Input、Label、Card、Dialog、Sheet、Toast；P1 为 Tabs、Accordion、Select、Checkbox、Switch、Table、Badge；P2 为 Tooltip、Popover、Command、Pagination。\n5. 可定制性：组件源码复制进项目而非锁版本依赖，换品牌只改令牌表，变体用显式枚举参数表达，保留子节点插槽供业务层覆盖结构。\n6. 与原生体系关系：形态借鉴 shadcn 的细描边、低饱和、大圆角与克制阴影，底层仍由 Flutter 渲染并复用 Material 语义与无障碍能力；需显式覆盖涟漪、浮层阴影与默认字号阶梯的差异。\n7. 风险与替代：单一移植项目不可达时不临时自研全套组件，先在 awesome-flutter 组件分类里评估 Forui、TDesign Flutter 等同类方案；若只要视觉气质，用 ThemeExtension 重设 Material 主题成本更低。"
+   }
+  },
+  {
+   "id": "m-1cb2d6732149b715",
+   "name": "SwiftUIX：SwiftUI 能力补齐工具箱",
+   "summary": "SwiftUIX（MIT，约 8.2k stars）把 SwiftUI 缺失的 UIKit/AppKit 能力按原生风格补齐：系统分享面板、活动指示器、模糊材质、集合视图、相册选图、分页视图、搜索栏、CocoaScrollView / CocoaList / CocoaTextField、WindowOverlay 等封装视图，以及 padding(.keyboard)、导航栏外观与内嵌搜索、滚动指示器样式、编辑菜单等扩展。含选型决策树、版本矩阵（Swift 5.10+ / Xcode 15.4+ / iOS 13+）、SPM 集成与风险清单。",
+   "tags": [
+    "SwiftUIX",
+    "SwiftUI 扩展",
+    "UIKit 桥接",
+    "SPM 集成",
+    "组件移植",
+    "MIT 许可",
+    "键盘避让"
+   ],
+   "path": "modules/m-1cb2d6732149b715.json",
+   "sha256": "a68dc370b5cfcbb7ba725c8bf680695b2cb0d18dcb953363703c9a1f21104d15",
+   "submission": {
+    "type": "module",
+    "problem": "SwiftUIX（MIT，约 8.2k stars）把 SwiftUI 缺失的 UIKit/AppKit 能力按原生风格补齐：系统分享面板、活动指示器、模糊材质、集合视图、相册选图、分页视图、搜索栏、CocoaScrollView / CocoaList / CocoaTextField、WindowOverlay 等封装视图，以及 padding(.keyboard)、导航栏外观与内嵌搜索、滚动指示器样式、编辑菜单等扩展。含选型决策树、版本矩阵（Swift 5.10+ / Xcode 15.4+ / iOS 13+）、SPM 集成与风险清单。",
+    "reproduction": "按验收标准逐条核对：\n1. 每个引用的 SwiftUIX 视图都要写明对应的底层控件与原生替代现状，避免把补丁当默认方案。\n2. 选型必须遵循「原生 → 原生组合 → SwiftUIX → introspect → 自写桥接」的降级顺序。\n3. 版本要求（Swift 5.10+、Xcode 15.4+、iOS 13 / macOS 11 / tvOS 13 / watchOS 6 / visionOS 1）与 SPM 集成步骤必须完整可执行。\n4. 必须说明文档不完善带来的风险，并给出以源码与示例工程为准的应对方式。\n5. 必须保留 MIT 许可声明，并要求在应用内第三方声明页列出。\n6. 包装视图必须显式补无障碍标签，不得依赖底层控件的默认文案。\n7. 必须列出系统大版本升级后的 UI 回归项（外观漂移、材质变化、控件尺寸）。\n8. 与 swiftui-introspect 的分工必须写清，避免同一问题两套方案混用。"
+   }
+  },
+  {
    "id": "m-1e249938da1d963d",
    "name": "ShaderGradient：WebGL 流动渐变背景",
    "summary": "在 WebGL 的 3D 平面上用噪声场混合颜色，渲染出会流动的渐变，支持 React、Figma 插件、Framer 组件与 Vue 3/Nuxt。v2 把渲染器与无状态 UI 包拆开，配置可序列化为 URL 参数，在官网可视化调参后直接取链接回填代码。形体有平面、球体、水面三种，适合 Hero 背景与品牌氛围；不要与高密度文字叠加。三个颜色端点保持色相邻近、明度拉开层次，流动才不脏。",
@@ -58,6 +99,48 @@
     "type": "module",
     "problem": "在 WebGL 的 3D 平面上用噪声场混合颜色，渲染出会流动的渐变，支持 React、Figma 插件、Framer 组件与 Vue 3/Nuxt。v2 把渲染器与无状态 UI 包拆开，配置可序列化为 URL 参数，在官网可视化调参后直接取链接回填代码。形体有平面、球体、水面三种，适合 Hero 背景与品牌氛围；不要与高密度文字叠加。三个颜色端点保持色相邻近、明度拉开层次，流动才不脏。",
     "reproduction": "按验收标准逐条核对：\n1. 流动渐变只用于 Hero、品牌区、页脚等氛围位置，正文与表单区域禁止铺满。\n2. 三个颜色端点色相相邻、明度差 ≥15%，避免插值出脏色。\n3. uSpeed 落在 0.05–0.3，uStrength 落在 0.5–1.5，超出范围会产生眩晕或纸片感。\n4. 球体与水面形体只在画面有足够留白时使用，避免与文字争夺视觉中心。\n5. 配置以 URL 参数或常量对象形式集中管理，禁止在 JSX 里散落魔法数字。\n6. Next.js 15 App Router 场景需锁定 R3F v9 与 React 19 组合，版本不匹配时回退静态图。\n7. prefers-reduced-motion 下冻结时间推进，保留一帧静态渐变。\n8. 移动端降低渲染分辨率并限制帧率，画布不参与滚动重排。"
+   }
+  },
+  {
+   "id": "m-1e7ad7e551a72010",
+   "name": "Flutter：单代码库多端 UI 工具包",
+   "summary": "Flutter 是 Google 的 UI 工具包（BSD-3-Clause，约 182k stars），用一套 Dart 代码库为手机、Web、桌面构建应用。分层架构让开发者对每个像素有控制权，内置 Material 与 Cupertino 两套组件，基于 Skia 与 Impeller 的硬件加速 2D 图形，支持有状态热重载，pub 上有数万个包，可在 Android、iOS、macOS、Linux、Windows 上访问原生代码。需注意近期提交把引擎版本门槛提高到 iOS 27+，影响老系统覆盖策略。适合对三端视觉一致性要求高、需要自绘控件与复杂动效的项目。",
+   "tags": [
+    "Flutter",
+    "Dart",
+    "跨平台",
+    "Impeller",
+    "Material",
+    "Cupertino",
+    "热重载",
+    "pub"
+   ],
+   "path": "modules/m-1e7ad7e551a72010.json",
+   "sha256": "3c06cac45ac9ba6323c1436c309df74dd0cceed8cc4c6185f8f1bb2b4b15c073",
+   "submission": {
+    "type": "module",
+    "problem": "Flutter 是 Google 的 UI 工具包（BSD-3-Clause，约 182k stars），用一套 Dart 代码库为手机、Web、桌面构建应用。分层架构让开发者对每个像素有控制权，内置 Material 与 Cupertino 两套组件，基于 Skia 与 Impeller 的硬件加速 2D 图形，支持有状态热重载，pub 上有数万个包，可在 Android、iOS、macOS、Linux、Windows 上访问原生代码。需注意近期提交把引擎版本门槛提高到 iOS 27+，影响老系统覆盖策略。适合对三端视觉一致性要求高、需要自绘控件与复杂动效的项目。",
+    "reproduction": "按验收标准逐条核对：\n1. 定位判断：需要三端像素级一致的视觉与自绘动效时选 Flutter；需要贴近平台原生控件观感时对比 Expo 的原生映射路线再定。\n2. 分层理解：框架层（Widget 树、布局、手势、动画、主题）是设计协作主战场，引擎层负责渲染与文本排版，嵌入层处理各平台生命周期。\n3. 组件体系：Material 与 Cupertino 可混用，但单页面只保留一套交互语汇，避免同屏出现涟漪反馈与滑动返回两种语汇。\n4. 渲染选择：Skia 为成熟路径，Impeller 侧重首帧与着色器编译抖动；阴影、模糊、渐变在两条路径开销不同，动效须在目标平台实测。\n5. 版本红线：近期提交把引擎版本门槛提高到 iOS 27+，兼容更老系统时必须锁定门槛之前的 Flutter 版本，并同步锁定 pub 包兼容区间。\n6. 工程纪律：pub 包引入前核对最近提交、issue 响应、许可证与声明的 Flutter 版本区间；热重载调样式、热重启改初始化，走查优先用热重载。"
+   }
+  },
+  {
+   "id": "m-1ee639432879ede8",
+   "name": "React Native Reusables：shadcn/ui 式源码分发组件",
+   "summary": "mrzachnugent/react-native-reusables（MIT，约 8.7k stars；仓库已迁移至 founded-labs/react-native-reusables，原地址重定向、为同一仓库）把 shadcn/ui 带到 React Native：精工细作的组件以源码形式拷入项目，用 NativeWind/Uniwind 做样式，开源，官方称「几乎和 shadcn/ui 一样易用」。配套文档站 reactnativereusables.com、社区资源清单，并获 Vercel 开源计划支持。它是分发模式而非装包式组件库，拷入即自有代码，需自建上游同步机制。",
+   "tags": [
+    "React Native",
+    "shadcn/ui",
+    "源码分发",
+    "NativeWind",
+    "组件库",
+    "MIT"
+   ],
+   "path": "modules/m-1ee639432879ede8.json",
+   "sha256": "51cb085483e6d818ec8b67d0eed14015c1e255a74b368b04bf51fa016dd65f3b",
+   "submission": {
+    "type": "module",
+    "problem": "mrzachnugent/react-native-reusables（MIT，约 8.7k stars；仓库已迁移至 founded-labs/react-native-reusables，原地址重定向、为同一仓库）把 shadcn/ui 带到 React Native：精工细作的组件以源码形式拷入项目，用 NativeWind/Uniwind 做样式，开源，官方称「几乎和 shadcn/ui 一样易用」。配套文档站 reactnativereusables.com、社区资源清单，并获 Vercel 开源计划支持。它是分发模式而非装包式组件库，拷入即自有代码，需自建上游同步机制。",
+    "reproduction": "按验收标准逐条核对：\n1. 分发模式：团队确认接受组件源码进入本仓库并长期维护，且指定同步责任人。\n2. 样式层统一：全项目使用 NativeWind/Uniwind，不并存第二套样式方案。\n3. 地址规范：所有引用使用 founded-labs/react-native-reusables，并注明原地址为重定向、同一仓库。\n4. 许可证标注：文档与组件文件均标注 MIT 来源，保留原仓库归属信息。\n5. 上游同步：建立标签对齐与季度 diff 的固定流程，本地定制处标注偏离点，降低合并难度。\n6. 落差清单：把「几乎和 shadcn/ui 一样易用」的具体差异（focus 环、hover、滚动条、无障碍属性）整理为验收项。\n7. 社区资源审阅：社区资源清单中的扩展组件需自评后才可引入，不默认视为官方组件。\n8. 可访问性：逐组件核验无障碍属性，不假定继承 Web 端已有成果。"
    }
   },
   {
@@ -102,6 +185,50 @@
    }
   },
   {
+   "id": "m-270277762fda3fd9",
+   "name": "Material Design 3 移动端专属能力",
+   "summary": "只收 M3 中与手机、折叠屏、平板形态强绑定的条款：底部导航栏与导航轨道的切换、抽屉与 FAB 家族、四种高度的应用栏与折叠、底部表单与侧边表单、搜索栏与搜索视图、分段按钮、轮播、日期时间选择器、Snackbar、滑动关闭与下拉刷新；全面屏的 edge-to-edge、WindowInsets 消费、手势导航与预测性返回；Material You 壁纸取色与色彩角色、48dp 触控目标与状态层；容器变换与共享元素、缓动时长、窗口尺寸类与规范布局、折叠屏适配、深色主题。通用设计系统不重复。",
+   "tags": [
+    "Material Design 3",
+    "移动端导航",
+    "edge-to-edge",
+    "WindowInsets",
+    "动态取色",
+    "自适应布局",
+    "折叠屏适配",
+    "触控目标"
+   ],
+   "path": "modules/m-270277762fda3fd9.json",
+   "sha256": "f3923891fcaf391fd2c59722aae55ed5c7504fa06e30d2b6346a2cc0f9b43dea",
+   "submission": {
+    "type": "module",
+    "problem": "只收 M3 中与手机、折叠屏、平板形态强绑定的条款：底部导航栏与导航轨道的切换、抽屉与 FAB 家族、四种高度的应用栏与折叠、底部表单与侧边表单、搜索栏与搜索视图、分段按钮、轮播、日期时间选择器、Snackbar、滑动关闭与下拉刷新；全面屏的 edge-to-edge、WindowInsets 消费、手势导航与预测性返回；Material You 壁纸取色与色彩角色、48dp 触控目标与状态层；容器变换与共享元素、缓动时长、窗口尺寸类与规范布局、折叠屏适配、深色主题。通用设计系统不重复。",
+    "reproduction": "按验收标准逐条核对：\n1. 导航形态能随宽度切换：紧凑宽度用底部导航栏（3–5 个目的地、选中项有指示胶囊），600dp 以上改用导航轨道，840dp 以上可用常驻标准抽屉；切换时不丢失各栈滚动位置。\n2. FAB 全屏唯一，位于底部导航栏之上，尺寸在 40/56/96dp 中择一；扩展 FAB 带文字；FAB 菜单展开的次级动作必须带文字标签，返回键先收起菜单。\n3. 应用栏高度在 64/112/152dp 三档中选择，中号与大号随滚动连续折叠为小号，折叠由嵌套滚动驱动而非阈值硬切；底部应用栏不与底部导航栏同屏。\n4. 底部表单分模态与标准两种，带拖拽把手，拖拽跟手并按速度吸附档位；内层列表滚动到边界后才把滚动交给表单；大屏上的同一功能改为侧边表单，共用状态。\n5. 全面屏已开启 edge-to-edge，根容器统一处理系统栏避让，底部 padding 读 navigationBars 实际值而非硬编码；inset 只消费一次，内层用 consumeWindowInsets 声明。\n6. 预测性返回已接入且动画跟手，手势取消能回弹，低版本自动降级为普通返回；有未保存内容时先确认再退出。\n7. 动态取色有品牌色兜底，低版本或用户关闭时界面仍成立；表面层级用 surface-container 系列而非阴影；primary 未用于长段正文或大面积背景。\n8. 所有可点元素热区不小于 48dp、相邻间距不小于 8dp；状态层不透明度全产品一致；涟漪颜色取自内容色。\n9. 过渡动效落在 200–400ms 区间，进场用 decelerate、退场用 accelerate；容器变换可被打断，快速返回不卡住。\n10. 折叠屏按 FoldingFeature 的方向与状态重排，可交互元素不跨折叠线；深色主题用低亮度中性表面色与高色调主色，并同步状态栏图标明暗。"
+   }
+  },
+  {
+   "id": "m-28c7b8693a016ddf",
+   "name": "Apple HIG 移动端专属规范精要",
+   "summary": "Apple HIG 移动端专属章节的原创转述：44pt 触控目标与命中区域补偿、安全区与 Home 指示条避让、灵动岛与刘海适配、标签栏（最多 5 项）与导航栏大标题、工具栏层级、Sheet 可调高度与 Popover/Alert/Action Sheet/上下文菜单的选用判据、系统手势与业务手势的冲突边界、小组件与实时活动/App Clip、触觉与键盘输入、iOS 26 液态玻璃的控件层用法、动态字体与深色模式、iPhone Duo 新形态适配。通用设计原则不重复收录。",
+   "tags": [
+    "Apple HIG",
+    "iOS 移动端",
+    "触控目标 44pt",
+    "安全区适配",
+    "液态玻璃",
+    "系统手势",
+    "小组件与实时活动",
+    "无障碍"
+   ],
+   "path": "modules/m-28c7b8693a016ddf.json",
+   "sha256": "4260d928771c586062db786a5137f64966c46670b0d2daf982eee54f8ac8e299",
+   "submission": {
+    "type": "module",
+    "problem": "Apple HIG 移动端专属章节的原创转述：44pt 触控目标与命中区域补偿、安全区与 Home 指示条避让、灵动岛与刘海适配、标签栏（最多 5 项）与导航栏大标题、工具栏层级、Sheet 可调高度与 Popover/Alert/Action Sheet/上下文菜单的选用判据、系统手势与业务手势的冲突边界、小组件与实时活动/App Clip、触觉与键盘输入、iOS 26 液态玻璃的控件层用法、动态字体与深色模式、iPhone Duo 新形态适配。通用设计原则不重复收录。",
+    "reproduction": "按验收标准逐条核对：\n1. 每条结论都要能落到 SwiftUI 实现手段（修饰符、容器或 API），不能只停留在描述层面。\n2. 触控目标条目必须同时给出视觉尺寸与命中框补偿方式，命中框不小于 44×44 pt。\n3. 安全区与异形屏条目禁止硬编码状态栏高度或按设备型号分支，必须使用安全区与尺寸类。\n4. 五种呈现方式（Sheet、Popover、Alert、Action Sheet、上下文菜单）必须给出互斥的选用判据，不能并列罗列。\n5. 手势条目必须标注与系统手势（边缘返回、上滑回主屏、下拉通知中心）的冲突风险。\n6. 液态玻璃只允许用于控件层与临时层，不得作为内容卡片背景或纯装饰。\n7. 动态字体条目必须覆盖最大辅助字号下的布局退化方案（堆叠、换行、去掉固定高度）。\n8. 通用设计原则（设计原则、色彩、排版、材质基础、无障碍基础）不得重复收录，需与上一批模块去重。\n9. 全部内容为原创转述，不含 HIG 原文段落、截图或素材，仅保留必要术语。\n10. 每节末尾给出可勾选的验收点，验收点必须是可观察的界面事实，而非主观评价。"
+   }
+  },
+  {
    "id": "m-2ace34989fa86739",
    "name": "设计 QA 流水线：命令矩阵与 AI 味检测",
    "summary": "来自 pbakaus/impeccable（Apache-2.0）的设计 QA 工具箱：23 条命令分五组（Steer/Review/Finish/Iterate/Plan），62 条确定性规则抓 AI 味痕迹与质量缺陷，支持智能体内钩子、CLI/CI 与浏览器悬浮层三种跑法。本模块给出命令矩阵、规则分类、PRODUCT.md 与 DESIGN.md 的基准建设、退出码语义与门禁分级策略。",
@@ -138,6 +265,25 @@
     "type": "module",
     "problem": "针对“智能体没有好品味”的失败模式，把 emilkowalski/skills（MIT）的动效经验整理为十条可判定规则：入场用减速曲线、退场更快、只动 transform 与 opacity、边界用半透明阴影替代实色边框。再给出多元素编排、手势 1:1 跟随与移动端三类陷阱，以及评审、改进、找机会、删减四个工作流和把纠正写进 DESIGN.md 的品味沉淀机制。",
     "reproduction": "按验收标准逐条核对：\n1. 入场动画一律使用减速曲线（ease-out），退场时长控制在入场的 60%–70% 并使用加速曲线。\n2. 所有动画只作用于 transform 与 opacity，不出现对 top/left/width/height/margin 的逐帧动画。\n3. 同一屏幕同一时刻只有一处焦点动效，其余元素静止或使用极短低幅度过渡。\n4. 卡片与浮层的层级用半透明阴影或极低对比描边表达，不用 1px 实色边框划分区域。\n5. 多元素入场明确区分主导、跟随、环境三种角色，级联步长 20–50ms，一屏入场总时长不超过 600ms。\n6. 拖拽过程 1:1 跟手且零缓动，松手后按瞬时速度决定回弹或完成，越界使用阻尼并回弹。\n7. 触摸设备上悬停样式包裹在 hover 能力查询内，点击高亮已显式处理，视口高度不使用 100vh。\n8. 动效可在中途被新操作打断并从当前值继续，动画期间不锁定输入。\n9. 在 prefers-reduced-motion: reduce 下位移与缩放降级为透明度切换或直接切换状态。\n10. 每次人工纠正都记录为“改前—改后—原因—来源”四段式条目，写入 DESIGN.md 并在下一轮作为输入。"
+   }
+  },
+  {
+   "id": "m-2f890b5f43478f4f",
+   "name": "FlashList v2 高性能列表渲染方案",
+   "summary": "FlashList 是 Shopify 开源的 React Native 高性能列表，定位 FlatList 直接替代：改组件名即可迁移。v2 为新架构从零重建、纯 JS 无原生依赖，故 v2.x 仅支持新架构，旧架构仍用 v1。它靠视图回收消除滚动空白格，首屏快、内存低，支持 view types 与动态尺寸且无需预估尺寸。高级能力含 Masonry 瀑布流、插入内容保持可见位置、getItemType 多回收池。实测复杂列表项可 60 FPS、CPU 更低、数千条流畅。本模块提炼回收模型、迁移步骤与调优要点。来源：github.com/Shopify/flash-list，MIT 许可。",
+   "tags": [
+    "React Native",
+    "列表性能",
+    "FlashList",
+    "虚拟滚动",
+    "迁移"
+   ],
+   "path": "modules/m-2f890b5f43478f4f.json",
+   "sha256": "d83a30358e26ad98100ea91503e8f69e7d13ac52b98eb7d33ed8a02249b73190",
+   "submission": {
+    "type": "module",
+    "problem": "FlashList 是 Shopify 开源的 React Native 高性能列表，定位 FlatList 直接替代：改组件名即可迁移。v2 为新架构从零重建、纯 JS 无原生依赖，故 v2.x 仅支持新架构，旧架构仍用 v1。它靠视图回收消除滚动空白格，首屏快、内存低，支持 view types 与动态尺寸且无需预估尺寸。高级能力含 Masonry 瀑布流、插入内容保持可见位置、getItemType 多回收池。实测复杂列表项可 60 FPS、CPU 更低、数千条流畅。本模块提炼回收模型、迁移步骤与调优要点。来源：github.com/Shopify/flash-list，MIT 许可。",
+    "reproduction": "按验收标准逐条核对：\n1. 迁移路径：把 FlatList 换成 FlashList，保留 data、renderItem、keyExtractor 即可跑通；v2 不需要 estimatedItemSize，v1 必须提供。\n2. 架构前提：v2 只跑在新架构上，项目未启用新架构时锁 v1；升级前先确认 RN 版本与新架构开关状态，避免装完即崩。\n3. 回收池：默认单池；列表里存在差异很大的行类型时，用 getItemType 返回类型标识，让同类行复用同一池，减少重建开销。\n4. 动态尺寸：v2 自动测量行高，不要再传尺寸预估；行高波动大的场景不要在外层套固定高度容器，否则测量失准。\n5. 位置保持：插入内容时保持可见位置默认开启，聊天记录或信息流补历史数据无需手动 scrollToOffset 校正。\n6. Masonry：瀑布流用 masonry 模式配合多列布局，数据需自行分片到各列；不等高卡片场景收益最大。\n7. 性能验证：用仓库自带 fixture 示例应用加真机 profiler，对比 FPS、CPU、内存三项，重点关注快速滚动与图片解码阶段。\n8. 稳定性：行组件避免匿名函数与内联对象导致的重复渲染；keyExtractor 必须稳定唯一，否则回收会错位出现内容串行。\n9. 边界场景：空列表、单条数据、数千条超长列表分别回归；列表嵌套列表时限制同向嵌套滚动，避免手势争抢。\n10. 版本与发布：当前 v2.3.3，升级前对照 v2 文档确认与 v1 的差异；纯 JS 方案意味着无需重编原生，可直接热更新验证。"
    }
   },
   {
@@ -226,6 +372,26 @@
    }
   },
   {
+   "id": "m-392056da7d28664c",
+   "name": "React Navigation 8 移动端路由与导航体系",
+   "summary": "React Navigation 是 React Native 与 Web 共用的路由与导航层，仓库以 pnpm + lerna 管理 monorepo，主干面向第 8 个大版本（7.x 为最新稳定版，可追溯到 1.x）。native 包承载容器与导航状态，stack、bottom-tabs、drawer、material-top-tabs 提供各类导航器，elements 与 routers 沉淀通用 UI 与路由原语。本模块提炼分层架构、包职责边界与 8.x 升级检查清单。来源：github.com/react-navigation/react-navigation，MIT 许可。",
+   "tags": [
+    "React Native",
+    "导航",
+    "路由",
+    "monorepo",
+    "移动端",
+    "升级迁移"
+   ],
+   "path": "modules/m-392056da7d28664c.json",
+   "sha256": "55583e9a1f34aecd375d7dde0bf42f5a2ff7c4cd9479290e43b6bd5b70414e20",
+   "submission": {
+    "type": "module",
+    "problem": "React Navigation 是 React Native 与 Web 共用的路由与导航层，仓库以 pnpm + lerna 管理 monorepo，主干面向第 8 个大版本（7.x 为最新稳定版，可追溯到 1.x）。native 包承载容器与导航状态，stack、bottom-tabs、drawer、material-top-tabs 提供各类导航器，elements 与 routers 沉淀通用 UI 与路由原语。本模块提炼分层架构、包职责边界与 8.x 升级检查清单。来源：github.com/react-navigation/react-navigation，MIT 许可。",
+    "reproduction": "按验收标准逐条核对：\n1. 分层职责：容器（NavigationContainer）持有导航状态，导航器（Stack/Tab/Drawer）描述结构，屏幕只消费 navigation 与 route 两个 props，跨层不直接互相引用。\n2. 导航器选型：需要原生转场与系统级手势优先 native-stack；要完全自定义 header 与动画用 JS stack；底部主导航用 bottom-tabs，侧边栏用 drawer，顶部滑动分类用 material-top-tabs。\n3. 包边界：业务代码只依赖 native 加具体导航器包；elements 与 routers 属内部原语，直接耦合会在跨大版本升级时断裂。\n4. 类型安全：每个导航器声明 ParamList 并全局注册根参数表，屏幕 props 由类型推导，路由名不写裸字符串。\n5. 深链与 Web：linking 配置集中一处管理，冷启动从 URL 还原导航状态；Web 端复用同一套路由，保证原生与浏览器导航语义一致。\n6. 8.x 升级：先在 7.x 稳定版跑通回归并锁定版本，再在独立分支验证 8.x；重点观察 tab bar 布局暴露、drawer 关闭态宽度或位置变化时自动吸附这两类行为差异。\n7. monorepo 协作：多包版本联动发布，改动公共包需同步示例与文档，并遵循仓库 AI_POLICY.md 的贡献约定。\n8. 性能与内存：按需开启屏幕冻结与懒加载（freezeOnBlur、lazy），避免导航栈无限增长导致内存与重渲染压力。\n9. 可访问性：导航项补齐 accessibilityLabel 与 role，保证手势操作有等价的可聚焦入口，Web 端保留语义化地标。\n10. 验收用例：升级后真机回归返回手势、横竖屏切换、深链冷启动、Tab 切换状态保持四类场景，全部通过再合并。"
+   }
+  },
+  {
    "id": "m-3b49c5d1294aa9a4",
    "name": "Paper Shaders：零依赖 Canvas 氛围层",
    "summary": "一套零依赖的 Canvas 着色器集合，安装即用，也能在设计工具里可视化调参后导出代码。覆盖网格渐变、点阵、点轨道、柏林噪声、泰森多边形、波浪等效果，每种都可调颜色、速度、密度与缩放，支持动画与静态两种模式。定位是页面的氛围层而非信息层：文字对比度必须由上层色块与遮罩保证，不能指望渐变本身。纯 Canvas 实现较轻，移动端需降分辨率与帧率，减动效时暂停。",
@@ -246,6 +412,26 @@
    }
   },
   {
+   "id": "m-403763e822877ab6",
+   "name": "NativeWind：Tailwind 工作流接入 React Native 样式层",
+   "summary": "marklawlor/nativewind（MIT，约 8.1k stars）把 Tailwind 的 utility-first 工作流带进 RN。注意它是样式库而非组件库。按平台选用最优样式引擎，样式在构建期由 Tailwind 编译器算出，运行期开销小；覆盖全部 RN 平台，支持 CSS 变量、深色模式、媒体查询、容器查询（按样式）、伪类、rem、group 修饰符。起手 npx rn-new@latest --nativewind（Expo SDK 54 + v4.1）；v5 为候选版（5.0.0-rc.2，基于 react-native-css），v4 为稳妥版。",
+   "tags": [
+    "React Native",
+    "Tailwind CSS",
+    "样式库",
+    "构建期样式",
+    "深色模式",
+    "MIT"
+   ],
+   "path": "modules/m-403763e822877ab6.json",
+   "sha256": "8d972f3ce02fffa08bb330f06e29fd74ad79fe113bbbb8aa4b08400d1812db4a",
+   "submission": {
+    "type": "module",
+    "problem": "marklawlor/nativewind（MIT，约 8.1k stars）把 Tailwind 的 utility-first 工作流带进 RN。注意它是样式库而非组件库。按平台选用最优样式引擎，样式在构建期由 Tailwind 编译器算出，运行期开销小；覆盖全部 RN 平台，支持 CSS 变量、深色模式、媒体查询、容器查询（按样式）、伪类、rem、group 修饰符。起手 npx rn-new@latest --nativewind（Expo SDK 54 + v4.1）；v5 为候选版（5.0.0-rc.2，基于 react-native-css），v4 为稳妥版。",
+    "reproduction": "按验收标准逐条核对：\n1. 定位正确：明确它是样式库、不提供成品组件；组件需求另配 Reusables / NativewindUI / gluestack。\n2. 版本选择：生产项目锁定 v4 稳定版；v5（5.0.0-rc.2，基于 react-native-css）仅作预研，并产出迁移成本清单。\n3. 基线照抄：新项目使用 npx rn-new@latest --nativewind 生成的 Expo SDK 54 + NativeWind v4.1 组合，跑通后再局部升级。\n4. 构建期校验：Tailwind 扫描范围覆盖全部源码目录（含 monorepo 共享包），CI 中检查关键 class 已生成。\n5. 禁止动态拼接：class 必须是可静态分析的完整字面量，不得用字符串拼接生成类名。\n6. 规范约束：间距、字号、颜色、圆角按项目定义的阶梯取值；任意值 class 需注明理由并限制场景。\n7. 平台差异：容器查询按样式语义验收（不支持 container-type）；hover/focus 需按触屏与指针设备分别验证。\n8. 体系隔离：不与 Material 系组件库混作主样式体系，避免两套设计令牌并存。"
+   }
+  },
+  {
    "id": "m-4207701bd7b84efb",
    "name": "产品演示 UI 编排（Stageshow 技能）",
    "summary": "把「看起来像真产品」的演示画面拆成四类素材：静帧、特性卡片、光标演示、bento 网格，给出密度法则、构图与字号阶梯、6 秒动效节奏、确定性截图与智能体自检清单、组件化复用套件，以及演示素材的诚信与许可边界。来源 benjitaylor/skills（MIT，Stageshow v1.1.1），技能内含第三方素材声明需逐个核对。",
@@ -263,6 +449,48 @@
     "type": "module",
     "problem": "把「看起来像真产品」的演示画面拆成四类素材：静帧、特性卡片、光标演示、bento 网格，给出密度法则、构图与字号阶梯、6 秒动效节奏、确定性截图与智能体自检清单、组件化复用套件，以及演示素材的诚信与许可边界。来源 benjitaylor/skills（MIT，Stageshow v1.1.1），技能内含第三方素材声明需逐个核对。",
     "reproduction": "按验收标准逐条核对：\n1. 演示画面使用真实组件与真实布局，仅替换为有代表性的样例数据；不出现 Lorem ipsum、示例文本、TODO 或占位方框。\n2. 画面密度满足结构六成、内容三成、证据一成的比例，且至少包含一处证据元素（时间戳、徽标、协作者、状态标签）。\n3. 列表数据具备长度差异与状态差异，并至少展示一个空态、加载态或错误态。\n4. 视觉重心唯一，缩小到原尺寸三成后仍能辨认主体；强调色不超过一种且面积占比低于一成。\n5. 演示画面最小字号不小于 18px，正文小于该值时删除内容而不是继续缩小。\n6. 光标演示包含加速减速、落点过冲回正、点击前停顿与动作后的界面响应，因果顺序正确。\n7. 截图在固定 viewport、固定 DPR、字体与图片均加载完成、动画推到终态后拍摄，两次截图结果一致。\n8. 发布前跑完自检清单：无黑边、无溢出、无控制台报错、中英文混排间距正确、深色模式仍有层级。\n9. 演示中出现的功能真实存在或已在路线图明确排期，不使用未授权的第三方品牌、人名与头像。\n10. 交付物附带元信息：来源技能与版本、许可证、第三方素材清单、截图环境与生成日期。"
+   }
+  },
+  {
+   "id": "m-448fa5f6b7db9a23",
+   "name": "Mobbin 上线界面模式库提炼",
+   "summary": "Mobbin 是收录 60 万+ 已上线应用与网站界面的设计参考库，每周新增，按 Apps、Sites、Screens、Flows、Animations、UI Elements 六个维度组织；Pro 与 Team 套餐提供 MCP 接入，可被 Cursor、ChatGPT、Claude、Figma、Grok 等智能体检索。Finance+ 专区汇集 60+ 投资、银行与加密应用，包含 KYC 墙后与地域锁定这类难复现的流程。本模块把它的分类体系重排为四层检索粒度，沉淀金融开户流程拆解模板与智能体取用纪律，只提炼结构与交互模式，不复制截图与界面资产。",
+   "tags": [
+    "移动端模式库",
+    "设计参考",
+    "流程拆解",
+    "MCP 检索",
+    "金融 KYC",
+    "竞品研究",
+    "付费订阅",
+    "原创提炼"
+   ],
+   "path": "modules/m-448fa5f6b7db9a23.json",
+   "sha256": "d5392dc16ddcad96c3c042ece905e4c5e69879088b57a6cad080de9d28182083",
+   "submission": {
+    "type": "module",
+    "problem": "Mobbin 是收录 60 万+ 已上线应用与网站界面的设计参考库，每周新增，按 Apps、Sites、Screens、Flows、Animations、UI Elements 六个维度组织；Pro 与 Team 套餐提供 MCP 接入，可被 Cursor、ChatGPT、Claude、Figma、Grok 等智能体检索。Finance+ 专区汇集 60+ 投资、银行与加密应用，包含 KYC 墙后与地域锁定这类难复现的流程。本模块把它的分类体系重排为四层检索粒度，沉淀金融开户流程拆解模板与智能体取用纪律，只提炼结构与交互模式，不复制截图与界面资产。",
+    "reproduction": "按验收标准逐条核对：\n1. 检索粒度可追溯：每条模式标注所属层级（单屏 / 流程 / 组件 / 动效）与适用场景，缺失层级的条目不计入收录。\n2. 来源可核验：所有引用标注站点、分类路径与观察日期，不出现无法回溯的二手描述。\n3. 资产零复制：模块内不含任何截图、图标、插画、字体文件或品牌标识，只保留文字化结构描述。\n4. 流程完整性：金融类流程须覆盖入口、资格判定、身份采集、审核等待、结果分支、失败重试六个节点。\n5. 地域合规态：涉及地域锁定时必须描述前置披露、受限提示、替代路径三种呈现，不能只写不可用。\n6. 差异可比较：同一模式至少并列 3 个样本的结构差异，形成可比表格，禁止单样本归纳。\n7. 可落地映射：每条模式给出映射到自有组件与语义化设计令牌命名（tokenName 形式）的建议。\n8. 档位边界清晰：明确区分免费可见范围与 Pro / Team 才有的 MCP 能力，不把付费能力当作默认前提。\n9. 原创表述：结论为自写分析，连续引用站点原文不超过一句，不整段搬运站点文案。"
+   }
+  },
+  {
+   "id": "m-48240aabf3d4b586",
+   "name": "awesome-flutter：Flutter 生态选型索引",
+   "summary": "Solido/awesome-flutter 是 Flutter 库、工具、教程与文章的精选清单（CC0，约 62.1k stars，7k forks），本身不是库而是选型索引。覆盖文章、视频、组件（UI、列表、抽屉、图表、日历）、导航（go_router、auto_route、Get、Beamer、Fluro）、状态管理（Bloc 12288 星、Provider、RiverPod、GetX、MobX）、测试、Web、游戏（Flame 10193 星）、开源应用（AppFlowy 65821 星）、工具与社区。正确用法是先按分类收敛候选，再回各项目仓库体检。",
+   "tags": [
+    "awesome-flutter",
+    "Flutter",
+    "选型",
+    "生态索引",
+    "状态管理",
+    "CC0"
+   ],
+   "path": "modules/m-48240aabf3d4b586.json",
+   "sha256": "27aafce491dc4cebd4186fc213d67926b27c959dacfc1dd60cfc17011d71300e",
+   "submission": {
+    "type": "module",
+    "problem": "Solido/awesome-flutter 是 Flutter 库、工具、教程与文章的精选清单（CC0，约 62.1k stars，7k forks），本身不是库而是选型索引。覆盖文章、视频、组件（UI、列表、抽屉、图表、日历）、导航（go_router、auto_route、Get、Beamer、Fluro）、状态管理（Bloc 12288 星、Provider、RiverPod、GetX、MobX）、测试、Web、游戏（Flame 10193 星）、开源应用（AppFlowy 65821 星）、工具与社区。正确用法是先按分类收敛候选，再回各项目仓库体检。",
+    "reproduction": "按验收标准逐条核对：\n1. 定位澄清：这是精选索引而非依赖库，收录不等于质量背书，也不承诺维护活跃；对外表述时不得暗示官方推荐关系。\n2. 使用路径：先定问题类型（组件缺口、状态管理、导航、工程化），在该分类取 3 到 5 个候选，再对候选跑同一套体检表。\n3. 体检表：最近 6 个月有实质提交、许可证与分发方式兼容、声明支持的 Flutter 版本覆盖当前锁定版本、目标平台全覆盖、有可执行的替换路径、issue 有回应。\n4. 状态管理：Bloc 适合强约束可测试的流程，Provider 轻量，RiverPod 强调编译期安全，GetX 一体化但耦合高，MobX 偏响应式；按团队协作方式选，不按热度。\n5. 导航与 UI：新项目优先 go_router，复杂声明式场景看 Beamer，存量迁移看 auto_route 与 Fluro 改造成本；UI 组件先定设计体系再选库（Forui、TDesign Flutter、Shadcn 移植）。\n6. 引用规范：记录条目名、仓库地址、许可证与热度抓取时点（如 AppFlowy 65821、Bloc 12288、Flame 10193、UI Kit 6277、Shadcn 2276），便于复核。"
    }
   },
   {
@@ -431,6 +659,27 @@
    }
   },
   {
+   "id": "m-65cff46a99bf7c0a",
+   "name": "Android UI 库选型索引解读",
+   "summary": "把 wasabeef/awesome-android-ui 从「库清单」还原成「选型索引」：十八个分类逐条给出「是否已被官方取代」的结论，提炼出仍需第三方的十类需求（图片裁剪、区间滑块、Lottie、复杂图表、引导高亮、取色器等），给出五步选型法与加权评分表，并重点说明许可证陷阱（清单 MIT 但收录库各不同）、View 时代遗留风险与 Compose 互操作的五项真实代价。",
+   "tags": [
+    "Android UI",
+    "选型索引",
+    "第三方库",
+    "许可证合规",
+    "维护状态",
+    "Compose 互操作",
+    "官方等价物"
+   ],
+   "path": "modules/m-65cff46a99bf7c0a.json",
+   "sha256": "c027ec0d0b200344a613f4dd0baebc19316f6d044a57028e84885ebd139fed92",
+   "submission": {
+    "type": "module",
+    "problem": "把 wasabeef/awesome-android-ui 从「库清单」还原成「选型索引」：十八个分类逐条给出「是否已被官方取代」的结论，提炼出仍需第三方的十类需求（图片裁剪、区间滑块、Lottie、复杂图表、引导高亮、取色器等），给出五步选型法与加权评分表，并重点说明许可证陷阱（清单 MIT 但收录库各不同）、View 时代遗留风险与 Compose 互操作的五项真实代价。",
+    "reproduction": "按验收标准逐条核对：\n1. 引入任何第三方 UI 库前，已按「官方组件 → 官方组合 → 成熟第三方 → 自研」的顺序确认过，并记录为何跳过前两级。\n2. 候选库最近一次代码提交不超过 18 个月，有正式 release，未引用 support 库，且支持当前 targetSdk 与 Kotlin 版本。\n3. 许可证以仓库 LICENSE 文件为准而非清单标注；GPL 与无许可证的库直接排除；代码许可与示例素材（GIF、图标、字体）许可分别核对。\n4. 评分表加权得分达到 4.0 才引入；3.0 至 4.0 之间必须列出至少一个替代方案或自研成本估算。\n5. 所有第三方组件包一层自有 Composable，页面代码不直接调用第三方 API，保证换库只改一层。\n6. View 体系库仅在官方确实无等价物且需求稳定时引入，并评估状态同步、测量、生命周期、嵌套滚动、主题五项互操作代价。\n7. 深色主题、大字体、RTL、无障碍四项在引入后实测通过，不以库的演示 GIF 作为验收依据。\n8. 每半年复审一次第三方清单，标记停更项并给出替换计划；依赖版本锁定，升级前先读 changelog。\n9. 对侧滑返回、Flexbox 换行、下拉刷新、底部弹层、底部导航等已被官方覆盖的需求，不得引入第三方实现。"
+   }
+  },
+  {
    "id": "m-6b9aec0ff8d45134",
    "name": "Material Design 3 与 Carbon 企业级设计系统对照",
    "summary": "把 M3 的五个可参数化维度（色彩角色与动态取色、可变形形状、字体层级、动效物理令牌、跨端映射）与 Carbon 的企业骨架（基础/组件/模式/数据可视化四块、Universal Experiences、Carbon for AI 与 Carbon MCP、2px 网格、四档主题、无障碍优先）做逐维度对照，说明消费场景与作业场景的选型差异，并给出语义层、几何层、组件层三层隔离的混用方案与迁移顺序。附 M3 与 Carbon 的语义映射表，含色值、几何归属与迁移优先级。",
@@ -448,6 +697,28 @@
     "type": "module",
     "problem": "把 M3 的五个可参数化维度（色彩角色与动态取色、可变形形状、字体层级、动效物理令牌、跨端映射）与 Carbon 的企业骨架（基础/组件/模式/数据可视化四块、Universal Experiences、Carbon for AI 与 Carbon MCP、2px 网格、四档主题、无障碍优先）做逐维度对照，说明消费场景与作业场景的选型差异，并给出语义层、几何层、组件层三层隔离的混用方案与迁移顺序。附 M3 与 Carbon 的语义映射表，含色值、几何归属与迁移优先级。",
     "reproduction": "按验收标准逐条核对：\n1. 是否先判断产品属于消费场景还是作业场景，再决定主系统，而不是两套混着用。\n2. 色彩是否以角色（主色、容器色、表面色、错误色等）表达，业务代码不直接引用色值。\n3. 语义层是否自建并独立于两套系统，业务只依赖语义名，便于后续换肤与迁移。\n4. 网格、圆角阶梯、字阶是否只有一套来源，未出现 8dp 与 2px 混用导致的 1px 错位累积。\n5. 同一页面是否不存在两套按钮或两套输入框，焦点环与按压态是否互相冲突。\n6. 深色主题下正文与占位符对比度是否达标，四档主题或深浅两档是否都做过截图比对。\n7. 动效是否以物理语义令牌描述时长与缓动，而非各组件各写一套。\n8. 数据可视化与 AI 相关界面元素是否与主系统同源，未出现白底图表插入暗色页面。\n9. 迁移是否按组件数而非页面数计量，是否先做语义层与几何层再迁高频页面。"
+   }
+  },
+  {
+   "id": "m-6e02b18f7d1e476c",
+   "name": "Gesture Handler 3：原生手势识别与关系组合",
+   "summary": "声明式手势 API，把 iOS 与 Android 的原生触摸与手势系统直接暴露给 React Native；手势不再由 JS 响应者系统裁决，而在原生侧完成识别，因此与 JS 线程负载解耦，冲突改用同时、竞速、互斥三种关系显式声明。官方只支持最近三个次要 RN 版本；Gesture Handler 3 最低 RN 0.82 并附迁移技能，2.x 按次要版本逐级抬高下限。本模块给出兼容矩阵、手势设计规则（热区、阈值、吸附、可逆性、双反馈、无障碍）、五类常见坑与升级排期流程。",
+   "tags": [
+    "React Native",
+    "Gesture Handler",
+    "手势交互",
+    "原生识别",
+    "手势关系",
+    "版本兼容",
+    "无障碍",
+    "触摸"
+   ],
+   "path": "modules/m-6e02b18f7d1e476c.json",
+   "sha256": "b392abd400baf9c2f8a9b7980fc646346d1124681726485bb3dd34f337d735ad",
+   "submission": {
+    "type": "module",
+    "problem": "声明式手势 API，把 iOS 与 Android 的原生触摸与手势系统直接暴露给 React Native；手势不再由 JS 响应者系统裁决，而在原生侧完成识别，因此与 JS 线程负载解耦，冲突改用同时、竞速、互斥三种关系显式声明。官方只支持最近三个次要 RN 版本；Gesture Handler 3 最低 RN 0.82 并附迁移技能，2.x 按次要版本逐级抬高下限。本模块给出兼容矩阵、手势设计规则（热区、阈值、吸附、可逆性、双反馈、无障碍）、五类常见坑与升级排期流程。",
+    "reproduction": "按验收标准逐条核对：\n1. 先查 RN 版本再定版本：官方仅支持最近三个次要 RN 版本；Gesture Handler 3 最低 RN 0.82，2.x 各次要版本有明确 RN 下限，RN 升级与手势库升级必须同一批次发布。\n2. 一个区域只承担一类手势；同一元素叠加点击、长按、拖拽时，必须用同时、竞速、互斥三种关系显式声明，不得依赖回调中的隐式判断。\n3. 可点击热区不小于 44×44pt（iOS）或 48×48dp（Android），视觉小图标须用透明热区补足，禁止让用户瞄准 24pt 的图标。\n4. 拖拽必须有起手信号：长按激活或 8–10pt 位移阈值二选一，避免列表滚动时误触发拖拽。\n5. 可拖拽元素松手后应吸附到离散位置，吸附点控制在 3–5 个；超出该范围用户无法预期落点。\n6. 可拖拽元素位于可滚动容器内时默认让滚动赢，需明确「长按后才接管」；内部列表滚到顶部后继续下拉才拖外层，接管点要让用户感觉得到。\n7. 手势改变的状态必须可逆：拖出边界回弹、误触松手复原；任何不可撤销的手势都等于强制用户承担风险。\n8. 手势激活瞬间同时给出短触觉反馈与视觉态变化（抬起、描边、阴影），只给其中一项会让用户怀疑是否生效。\n9. 每个手势必须提供非手势替代入口（按钮或菜单项），否则对运动障碍用户不可用；关闭后焦点需回到触发元素。\n10. 跨 2.x 到 3.x 迁移时读取仓库内 skills/gesture-handler-3-migration，重点核对手势关系声明方式与回调签名，并按拖拽跟手、嵌套滚动、弹层手势、长按竞速、边界回弹五项回归。"
    }
   },
   {
