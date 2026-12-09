@@ -780,6 +780,28 @@
    }
   },
   {
+   "id": "m-7788e7c2f32292e0",
+   "name": "React Native Paper：移动端 Material Design 组件与主题体系",
+   "summary": "callstack/react-native-paper（MIT，约 14.5k stars）是 React Native 的 Material Design UI 库，覆盖 Android 与 iOS。严格遵循 Material Design 指南并做平台适配，提供 Material Design 3 主题、动态取色与自定义主题；官方演示应用已上架 Google Play 与 App Store，并有 Expo 示例工程与官方 Figma/Sketch 组件套件。边界：v5 以 Material Design 3 为准，原生端设计令牌不与 Web 端 Tailwind 混用。",
+   "tags": [
+    "React Native",
+    "Material Design",
+    "移动端组件库",
+    "主题系统",
+    "动态取色",
+    "设计令牌",
+    "Expo",
+    "MIT"
+   ],
+   "path": "modules/m-7788e7c2f32292e0.json",
+   "sha256": "65ee3ea67079b82bed7a750708df77e770f153c2d2b2b1d0aa7c195918d1d78b",
+   "submission": {
+    "type": "module",
+    "problem": "callstack/react-native-paper（MIT，约 14.5k stars）是 React Native 的 Material Design UI 库，覆盖 Android 与 iOS。严格遵循 Material Design 指南并做平台适配，提供 Material Design 3 主题、动态取色与自定义主题；官方演示应用已上架 Google Play 与 App Store，并有 Expo 示例工程与官方 Figma/Sketch 组件套件。边界：v5 以 Material Design 3 为准，原生端设计令牌不与 Web 端 Tailwind 混用。",
+    "reproduction": "按验收标准逐条核对：\n1. 基线确认：产品明确以 Material Design 3 为视觉基线并接受其组件形态；若设计稿来自 MD2 时代，先产出与 MD3 的差异清单。\n2. 主题单点注入：根节点挂载统一 Provider，颜色、字体、圆角、状态层均由主题下发；代码检索中不存在逐组件硬编码色值。\n3. 品牌推导：品牌主色可推导出 primary / surface / outline 系列语义角色，明暗两套均通过对比度检查。\n4. 动态取色决策：明确开启或关闭，并在需求文档记录理由；品牌强控场景通常关闭，改为固定主题。\n5. 设计套件对齐：设计侧引入官方 Material Design 组件套件，组件命名与状态名和代码一致，评审可直接对照。\n6. 跨端边界：仓库内不存在把 Web 端 Tailwind 类名或 CSS 变量翻译为原生样式的适配层。\n7. 真机双端验证：Android 与 iOS 各一台设备完成走查，覆盖排版、动效时长、触控热区、系统字体放大。\n8. 脚手架来源：新工程从官方 Expo 示例工程派生，未自行裁剪主题链路。\n9. 版本锁定：记录当前 v5 版本号，约定后续升级只跟随 MD3 语义，不回退到 MD2 组件形态。\n10. 可访问性：关键流程的文字对比度、可点击区域尺寸、屏幕阅读器标签均已核验。"
+   }
+  },
+  {
    "id": "m-877c88663a15233d",
    "name": "品牌叙事官网：章节制长页面与巨字排版",
    "summary": "以 landonorris.com、scoutmotors.com、white-desert.com 为样本，拆解长叙事型品牌官网的结构、排版、配色、动效与交互。核心结论：用章节换色代替分割线，用六倍以上字号落差建立版面重量，用一个高饱和色控制情绪，用物件（老车、头盔、经纬度）替代形容词。附可运行示例：章节换色、横向画廊、遮罩揭示与常驻转化入口。Lando 首屏为 WebGL 场景，本环境无 GPU 未能获取，已在模块内标注。",
@@ -824,6 +846,28 @@
    }
   },
   {
+   "id": "m-897fc5c04baf93d0",
+   "name": "TDesign 小程序组件库",
+   "summary": "腾讯开源的 TDesign 设计体系在小程序端的实现（MIT，约 1.8k stars、348 forks），同一套设计语言覆盖 Web、移动端与小程序，并适配 Uniapp。推荐 npm i tdesign-miniprogram 安装，官方已不推荐源码拷贝；页面 json 中以 tdesign-miniprogram/button/button 注册 t-button。仓库为 pnpm monorepo，最低基础库 ^2.6.5，4,553 次提交，近期仍在修下拉刷新。示例工程需开通「微信同声传译」插件权限，否则要移除 app.json 的 plugins 配置。",
+   "tags": [
+    "微信小程序",
+    "TDesign",
+    "腾讯",
+    "组件库",
+    "MIT 许可",
+    "monorepo",
+    "Uniapp",
+    "设计体系"
+   ],
+   "path": "modules/m-897fc5c04baf93d0.json",
+   "sha256": "09bcbcf72d282e00d2a620c0288c8667c98eb395416d68724e834ec03efba0f8",
+   "submission": {
+    "type": "module",
+    "problem": "腾讯开源的 TDesign 设计体系在小程序端的实现（MIT，约 1.8k stars、348 forks），同一套设计语言覆盖 Web、移动端与小程序，并适配 Uniapp。推荐 npm i tdesign-miniprogram 安装，官方已不推荐源码拷贝；页面 json 中以 tdesign-miniprogram/button/button 注册 t-button。仓库为 pnpm monorepo，最低基础库 ^2.6.5，4,553 次提交，近期仍在修下拉刷新。示例工程需开通「微信同声传译」插件权限，否则要移除 app.json 的 plugins 配置。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：团队若已在 Web 或移动端采用 TDesign，小程序端选它能让设计语言一次定义、多端复用；反之若只是要一套通用组件，Vant 的生态与案例更多。\n2. 安装方式：以 npm 安装为主（npm i tdesign-miniprogram -S --production），官方已不再推荐源码拷贝，拷贝方式会失去版本管理与后续修复。\n3. 组件注册：JSON 中写 \"t-button\": \"tdesign-miniprogram/button/button\"，按需引入，不要整包注册。\n4. 示例工程排障：跑 _example 前需开通「微信同声传译」插件权限，没有权限就删掉 app.json 的 plugins 字段，否则编译直接失败，这是最高频的上手卡点。\n5. 仓库结构认知：monorepo（packages + pnpm-workspace）意味着组件、示例、文档分仓共存，提 issue 或看源码时先定位到具体 package，避免在根目录盲找。\n6. 版本策略：最低基础库 ^2.6.5；该库迭代活跃（4,553 次提交，近期仍在修下拉刷新），建议锁小版本并定期跟进变更，而不是长期停在旧版。\n7. 设计协作：把 TDesign 的色板、字阶、间距作为唯一事实源，Figma 变量与代码变量同名，减少「设计稿改了代码没改」的漂移。"
+   }
+  },
+  {
    "id": "m-8c1ba335903c227c",
    "name": "设计资产生成模型：FLUX.1-dev 与 Ming-Image-Design",
    "summary": "区分氛围类（主视觉、纹理、插画）与结构类（界面稿、组件示意、图标族）两类设计资产需求，给出 FLUX.1-dev（12B 整流流变换器、引导蒸馏、非商业许可、提示词跟随强）与 Ming-Image-0.2-Design（6B DiT、MIT、Figma 式结构化提示词、图层分解、2048²/12 步/CFG 1.0）的分工与局限。附六槽位提示词配方、五类资产模板、许可证闸门表与四条流水线护栏。",
@@ -841,6 +885,48 @@
     "type": "module",
     "problem": "区分氛围类（主视觉、纹理、插画）与结构类（界面稿、组件示意、图标族）两类设计资产需求，给出 FLUX.1-dev（12B 整流流变换器、引导蒸馏、非商业许可、提示词跟随强）与 Ming-Image-0.2-Design（6B DiT、MIT、Figma 式结构化提示词、图层分解、2048²/12 步/CFG 1.0）的分工与局限。附六槽位提示词配方、五类资产模板、许可证闸门表与四条流水线护栏。",
     "reproduction": "按验收标准逐条核对：\n1. 是否先按用途分类资产（氛围类还是结构类），再选择对应模型，避免混用。\n2. 提示词是否按主体、版式、风格、色彩、技术、排除项六槽位填写，而非写成散文。\n3. 风格描述是否避免直接写具体作者名，色彩是否以角色而非单一色号表达。\n4. 许可证闸门是否写成配置并在提交时按用途标签硬判断，未依赖人工记忆。\n5. 非商业许可模型是否被严格限制在内部探索与评审稿，未进入商业发布链路。\n6. 评估提示词改动时是否固定随机种子，一次只改一个槽位。\n7. 是否先低分辨率批量试探再放大量，控制单方向成本。\n8. 所有生成资产是否进入人工复核队列，检查错字、不合理细节与品牌调性。\n9. 资产入库是否记录模型版本、完整提示词与随机种子，保证可复现。\n10. 商用前是否完成训练数据来源与生成内容版权的合规评估。"
+   }
+  },
+  {
+   "id": "m-8c41ccf3ad9f5af2",
+   "name": "Pttrns 免费移动模式库提炼",
+   "summary": "Pttrns 是现已完全免费的移动设计模式库，注册账号即可完整访问数千个精选模式：0 美元、无需信用卡、无试用、无升级档位。站点自述 7k+ 模式并持续增加，支持收藏，内容分三类：UX 与 UI 模式（行业最佳实践）、应用数据库（精选最佳在产应用界面）、收藏与合集，并自称获 4 万+ 设计师使用。本模块把零成本获取路径与三类内容整理成可执行的选题—检索—归档工作流，并给出与 Mobbin 模块的分工，只学模式不复刻界面。",
+   "tags": [
+    "移动端模式库",
+    "免费资源",
+    "UX 模式",
+    "UI 模式",
+    "应用数据库",
+    "收藏合集",
+    "设计走查",
+    "原创提炼"
+   ],
+   "path": "modules/m-8c41ccf3ad9f5af2.json",
+   "sha256": "1f659accd9acd992d0c8f09ae2be90a633578140e7aef82745a16c24c7fe0534",
+   "submission": {
+    "type": "module",
+    "problem": "Pttrns 是现已完全免费的移动设计模式库，注册账号即可完整访问数千个精选模式：0 美元、无需信用卡、无试用、无升级档位。站点自述 7k+ 模式并持续增加，支持收藏，内容分三类：UX 与 UI 模式（行业最佳实践）、应用数据库（精选最佳在产应用界面）、收藏与合集，并自称获 4 万+ 设计师使用。本模块把零成本获取路径与三类内容整理成可执行的选题—检索—归档工作流，并给出与 Mobbin 模块的分工，只学模式不复刻界面。",
+    "reproduction": "按验收标准逐条核对：\n1. 免费口径准确：能复述注册即完整访问、0 美元、无需信用卡、无试用、无升级这五条，不改写成限时免费。\n2. 三类内容分工清楚：UX 与 UI 模式、应用数据库、收藏合集各自说明用途与适用阶段。\n3. 条目结构统一：每条模式含名称、解决的问题、触发时机、界面要素、失败兜底、成熟度六项。\n4. 数字口径标注：引用 7k+ 模式、4 万+ 设计师等数字时标注为站点自述，不作为独立核实结论。\n5. 合集按阶段组织：收藏按探索、搭建、走查、沉淀分类，禁止按视觉风格堆积。\n6. 备注完整：每条收藏写满三行备注（解决什么问题、用在哪、前提是什么），写不出则不入库。\n7. 版权边界：仅记录模式与结构，不下载、不二次分发界面截图，不临摹整体视觉。\n8. 节奏可执行：给出周、双周、季度、半年的复核频率与对应产出物。\n9. 互补关系明确：说明本模块与 Mobbin 模块在粒度与成本上的差异，避免重复检索。"
+   }
+  },
+  {
+   "id": "m-8eb6b3cd3bdbc8f6",
+   "name": "swiftui-introspect：SwiftUI 底层视图反射",
+   "summary": "swiftui-introspect（MIT，约 6.6k stars）让 SwiftUI 视图取得底层 UIKit/AppKit 实例：在目标视图上下各插入一个不可见标记视图，遍历两者之间的子树做类型匹配，不用私有 API，找不到时静默跳过。本模块讲清原理与 fail-silent 设计、.introspect(.scrollView, on: .iOS(.v17, .v18, .v26, .v27)) 中版本谓词为何必须逐个列出未来版本、支持与明确不支持的类型清单，以及幂等、主线程、DelegateProxy、[weak self]、scope .ancestor 等八条使用准则。",
+   "tags": [
+    "swiftui-introspect",
+    "UIKit 反射",
+    "版本谓词",
+    "DelegateProxy",
+    "生产可用",
+    "MIT 许可"
+   ],
+   "path": "modules/m-8eb6b3cd3bdbc8f6.json",
+   "sha256": "8a750b733a437d07c16a4ae2d10701c1a45834cc9881cd5e7cd1ffd6ce12c502",
+   "submission": {
+    "type": "module",
+    "problem": "swiftui-introspect（MIT，约 6.6k stars）让 SwiftUI 视图取得底层 UIKit/AppKit 实例：在目标视图上下各插入一个不可见标记视图，遍历两者之间的子树做类型匹配，不用私有 API，找不到时静默跳过。本模块讲清原理与 fail-silent 设计、.introspect(.scrollView, on: .iOS(.v17, .v18, .v26, .v27)) 中版本谓词为何必须逐个列出未来版本、支持与明确不支持的类型清单，以及幂等、主线程、DelegateProxy、[weak self]、scope .ancestor 等八条使用准则。",
+    "reproduction": "按验收标准逐条核对：\n1. 每处使用都必须显式声明版本谓词，且版本号有实测记录，禁止通配或省略。\n2. 闭包必须幂等：执行多次与执行一次结果相同，不得做追加式操作。\n3. 闭包内不得直接修改 SwiftUI 状态；必须修改时包进 DispatchQueue.main.async。\n4. 拦截代理时必须使用库提供的 DelegateProxy 扩展原代理，不得替换代理。\n5. 闭包必须使用 [weak self] 并 guard let，避免与视图模型形成循环引用。\n6. 关键业务逻辑不得依赖 introspect 闭包，因为找不到目标视图时闭包不会执行。\n7. scope: .ancestor 的使用必须有注释说明理由，默认使用向下查找。\n8. 不得对不支持清单中的类型（Text、Image、Button、Link、NavigationLink、GroupBox、Menu、Spacer、Divider、HStack/VStack/ZStack、Lazy 系列、Color、ForEach、GeometryReader、Chart）使用。\n9. introspect 逻辑必须封装为 ViewModifier，不得散落在业务代码中。\n10. 新系统发布后必须补版本号并做 UI 回归，此项写入发布检查单。"
    }
   },
   {
@@ -963,6 +1049,28 @@
    }
   },
   {
+   "id": "m-b161d51691142e2b",
+   "name": "Jetpack Compose 官方示例工程图谱",
+   "summary": "android/compose-samples 的选型与阅读指南：JetNews、Jetchat、Jetsnack、Jetcaster、Reply、JetLagged 六个独立工程的定位与可借鉴点，Now in Android 与 Material Catalog 两条外延，UI 状态密封类与单一状态树两种状态摆法，MaterialTheme 与自建设计系统两条主题路线，Material You 与封面取色的接入约束，Reply 的尺寸类与折叠屏策略，以及 minSdk 23、Compose BOM 2026.12.00 与四个已移除示例的处理建议。",
+   "tags": [
+    "Jetpack Compose",
+    "官方示例",
+    "UI 状态管理",
+    "设计系统",
+    "动态取色",
+    "大屏适配",
+    "折叠屏",
+    "架构参考"
+   ],
+   "path": "modules/m-b161d51691142e2b.json",
+   "sha256": "991cd52051d49a972ce6f3f0119683c686a75546467ade96eb38ddb591d9ffa4",
+   "submission": {
+    "type": "module",
+    "problem": "android/compose-samples 的选型与阅读指南：JetNews、Jetchat、Jetsnack、Jetcaster、Reply、JetLagged 六个独立工程的定位与可借鉴点，Now in Android 与 Material Catalog 两条外延，UI 状态密封类与单一状态树两种状态摆法，MaterialTheme 与自建设计系统两条主题路线，Material You 与封面取色的接入约束，Reply 的尺寸类与折叠屏策略，以及 minSdk 23、Compose BOM 2026.12.00 与四个已移除示例的处理建议。",
+    "reproduction": "按验收标准逐条核对：\n1. 需要判断某个需求该看哪个示例时，能按问题（转场、输入、大屏、主题、状态、图表）定位到唯一首选示例，而不是逐个通读。\n2. 页面状态用密封类表达互斥分支，避免布尔字段自由组合；ViewModel 只暴露只读状态，一次性事件不塞进 UI 状态。\n3. 复杂共享状态（被三个以上入口修改）才引入单一状态树，简单页面停留在 ViewModel + StateFlow 层，不为了架构而架构。\n4. 主题至少有一层自己的包装，页面内不出现裸色值、裸字号、裸间距；间距与形状同样进主题。\n5. 动态取色有品牌色兜底且兜底方案经视觉验收；封面等内容取色只作用于内容区，不污染全局导航与按钮。\n6. 自适应判断使用宽度尺寸类（600/840dp）而非设备型号或 isTablet 布尔量；导航形态随宽度在底栏、轨道、抽屉间切换。\n7. 折叠屏依据 FoldingFeature 的方向与状态重排，可交互元素不跨折叠线，展开折叠后选中项与草稿可恢复。\n8. 新 API 均有降级路径，参照示例的 minSdk 23 兼容写法；依赖统一由 Compose BOM 管理，不逐库写版本号。\n9. 引用已移除的 Crane、Owl、Jetsurvey、Rally 时只取结构思路，不复制旧 API 代码；用现存同主题示例替代。"
+   }
+  },
+  {
    "id": "m-bc0e4342fcc6c7c7",
    "name": "Lenis 平滑滚动与滚动联动",
    "summary": "在原生滚动之上加一层指数插值，得到顺滑但有终点的手感；封装而非劫持，粘性定位、锚点与无障碍特性保持可用；一个动画帧循环驱动，可与滚动触发器及三维场景共时钟。本模块说明两个手感参数的取舍、控制与事件两层接口、嵌套滚动与锚点四个高频陷阱、减弱动效的降级路径，以及 Safari 帧率上限带来的观感偏差，并附一份接入脚本。来源：darkroomengineering/lenis，MIT。",
@@ -1024,6 +1132,27 @@
    }
   },
   {
+   "id": "m-c4ed6d3ef51d0ea7",
+   "name": "Tamagui：跨端样式库、设计系统与编译期优化",
+   "summary": "tamagui/tamagui（MIT，约 14.3k stars）四合一：样式库、设计系统、可组合组件与优化编译器，在 React 与 RN 间共享代码，称两端 100% 一致。三层为 @tamagui/core 样式库、@tamagui/static 编译器、tamagui UI 套件。编译器把 styled 组件展平为 Web 的 div 与原生端提升样式对象的 View，官网称首页 Lighthouse 提升约 15%。含原子化 CSS、CSS 变量、深色模式、媒体查询、容器查询（按样式）、伪类、rem、群组修饰符；脚手架 npm create tamagui@latest。",
+   "tags": [
+    "React Native",
+    "跨端样式",
+    "设计系统",
+    "编译期优化",
+    "Lighthouse",
+    "原子化 CSS",
+    "MIT"
+   ],
+   "path": "modules/m-c4ed6d3ef51d0ea7.json",
+   "sha256": "a058dd622f0255168fd0d78735a7cab3b65a3c78155fde5eae455e91be6637f7",
+   "submission": {
+    "type": "module",
+    "problem": "tamagui/tamagui（MIT，约 14.3k stars）四合一：样式库、设计系统、可组合组件与优化编译器，在 React 与 RN 间共享代码，称两端 100% 一致。三层为 @tamagui/core 样式库、@tamagui/static 编译器、tamagui UI 套件。编译器把 styled 组件展平为 Web 的 div 与原生端提升样式对象的 View，官网称首页 Lighthouse 提升约 15%。含原子化 CSS、CSS 变量、深色模式、媒体查询、容器查询（按样式）、伪类、rem、群组修饰符；脚手架 npm create tamagui@latest。",
+    "reproduction": "按验收标准逐条核对：\n1. 基线验证：先用脚手架生成工程，跑通「改主题色 → 双端同步生效」闭环，再评估是否迁移既有业务代码。\n2. 编译器必开：生产构建启用 @tamagui/static，并在产物中确认 Web 端输出静态类、原生端样式对象已提升到组件外。\n3. 分层引入：按需选择 core / static / tamagui 三层组合；只做自定义组件时不必引入成品 UI 套件。\n4. 样式可静态化：样式以变体与主题引用表达；运行期拼接样式字符串的比例需被显式记录并逐步降低。\n5. 性能自证：约 15% 的 Lighthouse 提升只作为方向性证据，须在同一设备、同一网络、同一构建模式下自测前后对照。\n6. 容器查询验收：按库的「按样式实现」语义验收，不按浏览器 container-type 预期判断对错。\n7. 伪类降级：hover 在触屏无对应输入，需为触屏设计替代反馈，并纳入交互走查清单。\n8. 双端走查：即使共享同一份代码，仍需在 Android 与 iOS 核验字体度量、滚动行为与阴影表现差异。\n9. 长期维护：团队接受「样式在编译期展平」的调试方式，并认可主题、变体、编译器三层的耦合成本。"
+   }
+  },
+  {
    "id": "m-c55b8583e4f9834f",
    "name": "React/Next 工程规范与 UI 审查（Vercel 技能集）",
    "summary": "把 Vercel 官方技能集拆成四类可执行标准：React/Next 性能的七档优先级（瀑布流、包体积、服务端、客户端取数、重渲染、渲染、微优化）、UI 代码审查的十一组共百余条规则（无障碍、焦点、表单、动效、排版、图片、性能、导航、深色模式、触摸、i18n）、技术写作规范骨架、视图过渡与组合模式，以及技能仓库的发布机制与部署优先级。来源 vercel-labs/agent-skills（MIT）。",
@@ -1062,6 +1191,27 @@
     "type": "module",
     "problem": "以 recharts 为例梳理 React 生态中声明式 SVG 图表的设计方法：容器、图形与辅助组件的组合关系，设计令牌的注入方式，响应式分级降级策略，动效与性能边界，以及无障碍与交付规范。适合作为业务仪表盘与报告页的图表选型依据与视觉基线。",
     "reproduction": "按验收标准逐条核对：\n1. 图表容器具备明确高度约束，页面在 320px 至 2560px 宽度区间内不出现高度塌陷或横向溢出。\n2. 系列配色从统一色阶中按固定顺序取用，同一指标在任意页面颜色一致，单图系列数不超过六种。\n3. 每个图表提供结论式标题、单位说明与数据来源脚注，读者无需悬停即可理解主要趋势。\n4. 空数据、加载中、加载失败三种状态均有独立视觉呈现与可读文案，不出现无解释的空白画布。\n5. 颜色不作为唯一编码通道，折线配合线型或标记形状，关键点直接标注数值。\n6. 首屏入场动画控制在 300 至 500 毫秒；数据刷新时关闭或缩短动画；超过 200 个数据点关闭逐点动画。\n7. 图表容器提供 role 与 aria-label 描述整体结论，并附带可折叠数据表格作为等价替代。\n8. 窄屏断点下自动减少刻度数量、隐藏次要系列、调整图例位置，不依赖整图等比缩放。"
+   }
+  },
+  {
+   "id": "m-c72ca585c7774c09",
+   "name": "Jinxiansen SwiftUI 学习指南（iOS 13 时代）",
+   "summary": "Jinxiansen/SwiftUI（MIT，约 5.4k stars）是 SwiftUI 1.0（iOS 13 / Xcode 11）时代的中英双语学习指南，按 Apple 官方示例逐项探索并配示例代码与运行截图。本模块把它重排为视图控件、布局导航、状态数据流、手势组合、提示模态五张能力地图，并单列废弃清单（PresentationButton、SegmentedControl、@ObjectBinding、NavigationView、旧 Alert 构造器）与四步迁移法。定位是体系化入门与老代码考古对照，不是可复制到生产的代码库。",
+   "tags": [
+    "SwiftUI 入门",
+    "双语教程",
+    "示例代码",
+    "状态数据流",
+    "手势组合",
+    "废弃 API 迁移",
+    "iOS 13"
+   ],
+   "path": "modules/m-c72ca585c7774c09.json",
+   "sha256": "cf79e02d77807b86590cbedf1dd0acd805d92a3e9f5d859bd86b8aa969f2ee7d",
+   "submission": {
+    "type": "module",
+    "problem": "Jinxiansen/SwiftUI（MIT，约 5.4k stars）是 SwiftUI 1.0（iOS 13 / Xcode 11）时代的中英双语学习指南，按 Apple 官方示例逐项探索并配示例代码与运行截图。本模块把它重排为视图控件、布局导航、状态数据流、手势组合、提示模态五张能力地图，并单列废弃清单（PresentationButton、SegmentedControl、@ObjectBinding、NavigationView、旧 Alert 构造器）与四步迁移法。定位是体系化入门与老代码考古对照，不是可复制到生产的代码库。",
+    "reproduction": "按验收标准逐条核对：\n1. 必须明确标注资料的时代坐标（SwiftUI 1.0 / iOS 13 / Xcode 11），并在每节提示现代替代写法。\n2. 废弃 API（PresentationButton、SegmentedControl、@ObjectBinding、NavigationView、旧 Alert 构造器）必须单列并给出迁移目标。\n3. 五个维度（视图控件、布局导航、状态数据流、手势、提示模态）必须各自成文件，便于按需查阅。\n4. 不得把示例代码当作可维护组件推荐，需说明其缺少错误处理、无障碍与边界情况。\n5. 状态管理条目必须区分 ObservedObject 与 StateObject 的持有语义，并说明误用的后果。\n6. 手势条目必须覆盖顺序、同时、互斥三种组合方式，以及每种手势的无障碍替代。\n7. 必须声明截图为当年系统外观，不可据此复刻视觉。\n8. 必须给出四步迁移法：先跑起来、按层替换、行为对齐、删兼容层。"
    }
   },
   {
@@ -1145,6 +1295,50 @@
    }
   },
   {
+   "id": "m-d45a1cbdcb3c2acd",
+   "name": "WeUI：微信官方基础样式库",
+   "summary": "微信官方设计团队的 UI 样式库（MIT，约 27.4k stars、6.3k forks），为微信内网页服务量身定制，覆盖 button、cell、dialog、progress、toast、article、actionsheet、icon 等基础模块，文档与演示在 weui.io。它更接近「官方视觉基线」而非功能组件库，适合要与微信原生观感一致的 H5 与内嵌页。衍生出小程序版 weui-wxss、企业微信版 WeUI for Work、weui.js 与 react-weui。最新 2.6.26（2026-03-12）修复半屏弹窗与打印居中的问题，适配 dark-mode。",
+   "tags": [
+    "微信生态",
+    "WeUI",
+    "官方设计",
+    "样式库",
+    "MIT 许可",
+    "H5",
+    "dark-mode",
+    "基础组件"
+   ],
+   "path": "modules/m-d45a1cbdcb3c2acd.json",
+   "sha256": "77355a3b471f472c5796b880e5b775138170f3d07bfbc90fa67ecf4bfbc7b5d4",
+   "submission": {
+    "type": "module",
+    "problem": "微信官方设计团队的 UI 样式库（MIT，约 27.4k stars、6.3k forks），为微信内网页服务量身定制，覆盖 button、cell、dialog、progress、toast、article、actionsheet、icon 等基础模块，文档与演示在 weui.io。它更接近「官方视觉基线」而非功能组件库，适合要与微信原生观感一致的 H5 与内嵌页。衍生出小程序版 weui-wxss、企业微信版 WeUI for Work、weui.js 与 react-weui。最新 2.6.26（2026-03-12）修复半屏弹窗与打印居中的问题，适配 dark-mode。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：目标是与微信原生界面观感一致的 H5、活动页、公众号内嵌页时选 WeUI；需要复杂业务组件（表格、级联选择等）时应叠加功能库，而不是让 WeUI 承担它不提供的能力。\n2. 定位认知：WeUI 以样式与结构规范为主，交互逻辑需自行补齐或搭配 weui.js，评估工作量时要把 JS 行为部分单独计入。\n3. 版本要点：2.6.26 修复了半屏弹窗去掉媒体查询 screen 限制、以及弹窗打印时不居中的问题；若项目用过半屏弹窗或需打印页面，升级收益明显。\n4. 深色模式：新版适配 dark-mode，落地时优先用官方深色规则而不是自写覆盖，避免浅色残留与对比度不足。\n5. 小程序场景：小程序端应改用衍生版 weui-wxss，不要直接把 Web 版样式搬进 wxml，选择器与结构约定不同。\n6. 企业微信场景：走 WeUI for Work，它与企业微信客户端观感一致，混用普通 WeUI 会出现细节偏差。\n7. 设计协作：把 WeUI 当作视觉下限与对照基线，自研组件应能解释「为什么偏离官方观感」，否则默认回归基线更稳。\n8. 体积与维护：仅引入用到的模块，734 次提交说明它是长期维护的稳定项目，但仍建议锁版本并记录所用模块清单。"
+   }
+  },
+  {
+   "id": "m-d5edebe895933842",
+   "name": "Vant Weapp：有赞小程序组件库",
+   "summary": "有赞开源的微信小程序 UI 组件库（MIT，约 18.5k stars、3.4k forks），延续 Vant 自 2017 年建立的移动端视觉与交互语言；官方维护 Vue 2、Vue 3 与小程序三端，React 与支付宝端由社区承接。npm 安装 @vant/weapp 后，在页面 json 的 usingComponents 里按 dist 路径注册 van-button 等标签即可调用；最低基础库 2.6.5，当前 v1.11.8（2026-10-10），2,824 次提交。适合已沿用 Vant 规范、需要成熟表单与弹层组件的团队，跨端命名一致便于复用设计规则。",
+   "tags": [
+    "微信小程序",
+    "组件库",
+    "Vant",
+    "有赞",
+    "MIT 许可",
+    "npm 集成",
+    "设计规范",
+    "表单弹层"
+   ],
+   "path": "modules/m-d5edebe895933842.json",
+   "sha256": "01df29c93e0feaa4cfe9c2383871bf49cf8ed89c133ba611be080968c5151522",
+   "submission": {
+    "type": "module",
+    "problem": "有赞开源的微信小程序 UI 组件库（MIT，约 18.5k stars、3.4k forks），延续 Vant 自 2017 年建立的移动端视觉与交互语言；官方维护 Vue 2、Vue 3 与小程序三端，React 与支付宝端由社区承接。npm 安装 @vant/weapp 后，在页面 json 的 usingComponents 里按 dist 路径注册 van-button 等标签即可调用；最低基础库 2.6.5，当前 v1.11.8（2026-10-10），2,824 次提交。适合已沿用 Vant 规范、需要成熟表单与弹层组件的团队，跨端命名一致便于复用设计规则。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：项目已使用或计划使用 Vant 视觉规范时优先选它。组件命名（van-*）与 Vue 端一致，可把主色、圆角、间距等设计变量在 Web 与小程序之间对齐，显著降低双端走查与还原度返工。\n2. 接入方式：优先 npm i @vant/weapp -S --production，并在开发者工具中勾选「使用 npm 模块」后执行「构建 npm」；若团队无构建链，再退回下载 dist 按相对路径引用，两种方式不要混用，否则容易出现重复样式与体积膨胀。\n3. 注册粒度：在页面级 json 的 usingComponents 中按需声明组件（如 van-button 指向 dist/button/index），不要全量注册。按需注册能控制包体，也能让组件依赖关系在代码里可读。\n4. 版本与兼容：先确认基础库不低于 2.6.5；升级前对照 v1.11.x 变更记录，重点回归弹层、滚动容器与表单类组件在低端安卓机上的表现，避免视觉抖动或遮罩层穿透。\n5. 样式定制：优先用官方 CSS 变量做主题化，避免深层选择器穿透组件内部结构；需要额外样式时走外部样式类入口，这样升级时不易断裂。\n6. 设计协作：输出一份组件映射表（设计组件 → van-* 组件 → 可配置设计变量），作为 Figma 库与代码库的对照物，把「看起来一样」变成可验收的条目。\n7. 不适用场景：强品牌定制、或交互行为与 Vant 默认逻辑差异很大的项目，覆盖成本会高于自研，应在选型阶段就评估退出成本。"
+   }
+  },
+  {
    "id": "m-d646f1fc0731fb86",
    "name": "Plasma UI：会融合的液态玻璃组件库",
    "summary": "在 WebGL 画布上渲染的 React 液态玻璃组件库，pre-1.0 阶段。由 Provider 提供运行时，用曲面容器包裹按钮、开关、滑块、标签页、手风琴等控件。核心机制是表面张力：面板靠近接触时按 SDF 平滑最小值像水滴一样合并。可调 mood、材质、黏度、拉伸、流动、混合、着色、磨砂、海拔、折射与色散、边缘光、高光、微光、辉光、颗粒、背景模糊，同屏表面上限 16。需 WebGL2，GPU 占用高，桌面优先，不支持时降级 CSS 磨砂；适合 Hero 与高光时刻，不要全站铺开。",
@@ -1225,6 +1419,50 @@
    }
   },
   {
+   "id": "m-e4ed8cf01fa6bf02",
+   "name": "Bottom Sheet v5：可交互底部面板",
+   "summary": "高性能可交互底部面板，价值在于把手势拖拽、多档吸附、内部滚动与键盘处理四件事统一解决。能力覆盖动态尺寸、FlashList 与虚拟化列表、模态呈现、双端键盘避让、下拉刷新、React Navigation 集成、RN Web 与 Expo 兼容、无障碍与 TypeScript。版本谱系为 v5（Reanimated v3 + Gesture Handler v2，推荐）、v4 与 v2 均已停止维护，最新 v5.2.14 距发布约 7 个月，迭代放缓需评估自维护成本。本模块给出三档吸附语义、遮罩语义选择、关闭阈值与九条反模式。",
+   "tags": [
+    "React Native",
+    "Bottom Sheet",
+    "底部面板",
+    "手势交互",
+    "吸附动画",
+    "键盘处理",
+    "版本谱系",
+    "模态"
+   ],
+   "path": "modules/m-e4ed8cf01fa6bf02.json",
+   "sha256": "d5aeb693c0d3adad9c557b6a843d13a61d14970e5c892a5621da0f9062d4b98b",
+   "submission": {
+    "type": "module",
+    "problem": "高性能可交互底部面板，价值在于把手势拖拽、多档吸附、内部滚动与键盘处理四件事统一解决。能力覆盖动态尺寸、FlashList 与虚拟化列表、模态呈现、双端键盘避让、下拉刷新、React Navigation 集成、RN Web 与 Expo 兼容、无障碍与 TypeScript。版本谱系为 v5（Reanimated v3 + Gesture Handler v2，推荐）、v4 与 v2 均已停止维护，最新 v5.2.14 距发布约 7 个月，迭代放缓需评估自维护成本。本模块给出三档吸附语义、遮罩语义选择、关闭阈值与九条反模式。",
+    "reproduction": "按验收标准逐条核对：\n1. 版本只选 v5（Reanimated v3 + Gesture Handler v2）；v4 与 v2 已停止维护，存量项目应排期迁出，迁移须先对齐动画库与手势库大版本再替换面板 API。\n2. 吸附档位控制在 2–3 个，常见为收起 10–15%、半屏约 50%、全屏约 90%；超过 3 档用户无法预测松手后的落点。\n3. 半屏档首屏必须承载足以判断「是否继续上拉」的信息，只露一行标题等于浪费一次展开机会。\n4. 遮罩决定语义：有遮罩为模态（需处理完或明确关闭），无遮罩为常驻面板（可与背景并行操作）；同一产品不得两种混用。\n5. 关闭入口至少三条：点击遮罩、系统返回键、拖拽；顶部手柄是提示不是唯一入口，全屏档顶部须保留固定关闭按钮。\n6. 拖拽关闭阈值不小于面板高度 25–30%，或速度超过约 1200；误关不得造成已输入内容丢失，表单需保留草稿。\n7. 拖拽与滚动须有明确接管点：内部列表滚到顶部后继续下拉才拖面板，面板拖到最低档后继续下拉才关闭，接管时给出阻尼或停顿反馈。\n8. 键盘弹出时面板整体上移并保证输入框距键盘不小于 16pt，且不得改变当前吸附档位；键盘收起动画与关闭动画节奏一致。\n9. 面板内长列表必须使用虚拟化列表（FlashList 或等价方案），禁止用普通 ScrollView 渲染长列表；面板内不得嵌套第二个可拖拽容器。\n10. 锁定版本并记录当前 RN 版本上的验证结论；上游迭代放缓时重点核对新架构适配与是否依赖已废弃动画 API，必要时维护自有补丁分支。"
+   }
+  },
+  {
+   "id": "m-e5412c7796a70503",
+   "name": "Expo：React 通用原生应用框架",
+   "summary": "Expo 是用 React 写 Android、iOS、Web 原生应用的开源框架（MIT，约 54k stars）。含 Expo SDK、Modules API、Expo Go、CLI、Expo Router，另有托管服务 EAS 与 create-expo-app；目录分 packages、apps、docs、templates、react-native-lab（RN 分叉），37,102 次提交。近期为 Expo Modules v2 0.3.2、RN 0.89.0-rc.5、Reanimated 4.8.0。适合做跨平台骨架，设计侧需对齐路由树与 SDK 节奏。",
+   "tags": [
+    "Expo",
+    "React Native",
+    "跨平台",
+    "Expo Router",
+    "EAS",
+    "移动端",
+    "Modules API",
+    "MIT"
+   ],
+   "path": "modules/m-e5412c7796a70503.json",
+   "sha256": "dfe43a5e4d13220df151b19ec834ac0cae754da8a222f754b9dcbe340290fcc6",
+   "submission": {
+    "type": "module",
+    "problem": "Expo 是用 React 写 Android、iOS、Web 原生应用的开源框架（MIT，约 54k stars）。含 Expo SDK、Modules API、Expo Go、CLI、Expo Router，另有托管服务 EAS 与 create-expo-app；目录分 packages、apps、docs、templates、react-native-lab（RN 分叉），37,102 次提交。近期为 Expo Modules v2 0.3.2、RN 0.89.0-rc.5、Reanimated 4.8.0。适合做跨平台骨架，设计侧需对齐路由树与 SDK 节奏。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：团队已有 React/TypeScript 积累，且需要一套代码覆盖 Android、iOS 与 Web 时优先评估 Expo；需要深度改写原生渲染层或极端裁剪包体积时，改评估裸 RN 或原生方案。\n2. 仓库结构：按 packages、apps、docs、templates、react-native-lab 五区理解；新增原生能力走 Modules API 自建模块，不要直接改 react-native-lab 分叉。\n3. 开发闭环：create-expo-app 起步，日常用 Expo Go 真机预览，需要自定义原生模块或正式分发时切 development build，再走 EAS Build、Submit、Update。\n4. 版本纪律：SDK 与 RN、Reanimated 强耦合（Expo Modules v2 0.3.2、RN 0.89.0-rc.5、Reanimated 4.8.0），升级以 SDK 为单位整体推进，不单点抬升 RN。\n5. 设计对齐：Expo Router 的文件系统路由即信息架构骨架，先评审路由树与转场，再填页面；三端差异只处理安全区、返回手势、滚动惯性、字体回退与阴影。\n6. 交付边界：EAS 属托管商业服务，自建 CI 需自行承担签名、分发与热更新链路；配置写法以 docs.expo.dev 为准，不引用过期博客。"
+   }
+  },
+  {
    "id": "m-eb26c9b6e39120c2",
    "name": "品牌级落地页：发牌系统与浏览器验收",
    "summary": "来自 Leonxlnx/taste-skill v2.5.1（MIT）：用五步法把生成式页面推到品牌级站点水准——按行业发配色与字体、发 11 种 Hero 布局之一、用 system.css 强制一屏一区块与边缘对齐、以真实产品 UI 与带署名照片替代图库素材、特效按行业限量发放并静态兜底，最后在无头 Chrome 按四个断点验收，三轮收敛。",
@@ -1263,6 +1501,28 @@
     "type": "module",
     "problem": "以弹簧物理替代固定时长的 React 动画方案：用刚度、阻尼、质量描述目标而非路径，动画在任意时刻都能被用户打断；一套内核适配 DOM、三维场景与原生端。给出预设调参顺序、五种编排原语、滚动入场开关、手势接管写法，以及性能、无障碍与跨端复用要点，附可运行示例。",
     "reproduction": "按验收标准逐条核对：\n1. 说明弹簧模型相对固定时长动画的适用边界，并给出“可打断”作为默认行为的判断依据。\n2. 给出刚度、阻尼、质量的调参顺序：先选官方预设，再微调不超过两个参数；同时说明时长模式的退路与代价。\n3. 示例覆盖滚动入场、列表错峰、列表进出场、按住反馈、手势接管五类场景，每类可独立运行。\n4. 示例中的配置对象在渲染之间保持稳定，不出现每帧新建对象或内联函数。\n5. 读取系统降低动效偏好，命中时降级为无位移，而不是简单缩短时长。\n6. 列出至少四条常见坑，每条给出可观察到的现象描述，而非泛泛提醒。"
+   }
+  },
+  {
+   "id": "m-f118a3d8cdf0aecc",
+   "name": "Reanimated 4：UI 线程动画与 Worklets 多线程",
+   "summary": "React Native 内置 Animated 的重写实现，把动画计算从 JS 线程移到 UI 线程，手势拖动与列表滚动时仍逐帧跟手。仓库含两个包：Reanimated 负责动画表现，Worklets 负责多线程执行与跨线程数据搬运。4.x 只支持新架构与最近三个 RN 版本，旧架构项目应留在 3.x。本模块给出概念地图（worklet、共享值、动画样式钩子、动画函数族、布局过渡）、时长与弹簧的分档规则、六条反模式，以及跟手与收尾分离的两段式写法，并标注官方示例与仓库自带智能体技能的位置。",
+   "tags": [
+    "React Native",
+    "Reanimated",
+    "Worklets",
+    "UI 线程动画",
+    "新架构",
+    "手势跟手",
+    "性能优化",
+    "动效规范"
+   ],
+   "path": "modules/m-f118a3d8cdf0aecc.json",
+   "sha256": "2c3dbc0026ba20fd990e3b5bc457d91adde7e00d11ee99164927708d4ba422a4",
+   "submission": {
+    "type": "module",
+    "problem": "React Native 内置 Animated 的重写实现，把动画计算从 JS 线程移到 UI 线程，手势拖动与列表滚动时仍逐帧跟手。仓库含两个包：Reanimated 负责动画表现，Worklets 负责多线程执行与跨线程数据搬运。4.x 只支持新架构与最近三个 RN 版本，旧架构项目应留在 3.x。本模块给出概念地图（worklet、共享值、动画样式钩子、动画函数族、布局过渡）、时长与弹簧的分档规则、六条反模式，以及跟手与收尾分离的两段式写法，并标注官方示例与仓库自带智能体技能的位置。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型前先确认 RN 版本与是否新架构：Reanimated 4.x 与 Worklets 仅支持新架构及最近三个 RN 版本，旧架构或版本落后的存量项目应停留在 3.x 线。\n2. 明确区分两个包的职责：动画表现归 react-native-reanimated，跨线程执行与数据搬运归 react-native-worklets，二者版本需成对升级、成对验证。\n3. 动画只作用于位移、缩放、旋转、透明度等合成层属性，禁止逐帧修改宽高、上下左右偏移与阴影半径，否则每帧触发布局。\n4. 交互跟手阶段由手势事件直接写共享值，松手后再用弹簧或衰减收敛到吸附点；两段不得合并为单一定时动画，否则出现橡皮筋延迟。\n5. 动画回调内不得调用会触发 React 渲染的更新，禁止每帧 setState；worklet 内不得读取普通 JS 对象、模块级变量或闭包，需显式传参或走共享值。\n6. 动效时长分档：微交互 120–200ms，容器级转场 250–350ms；超过 400ms 必须给出叙事理由，否则用户感到迟滞。\n7. 弹簧参数以阻尼与刚度等物理量描述手感，同一产品内收敛为 2–3 档，形成统一节奏，禁止每个组件各自拍脑袋定时长。\n8. 长列表入场动画限制并发在 6–8 项以内，单项延迟 30–50ms，总时长不超过 400ms，且仅对首屏可见项播放。\n9. 必须提供系统「减弱动态效果」的降级路径：位移与缩放归零、仅保留 100ms 内透明度切换，吸附改为瞬时定位。\n10. 实现前先查官方示例应用 apps/common-app 与仓库内 .agents/skills、.claude 智能体技能，复用同构实现，不臆造 API；升级前先读对应大版本迁移指引。"
    }
   },
   {
