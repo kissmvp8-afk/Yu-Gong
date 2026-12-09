@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "m-897fc5c04baf93d0",
+  "name": "TDesign 小程序组件库",
+  "summary": "腾讯开源的 TDesign 设计体系在小程序端的实现（MIT，约 1.8k stars、348 forks），同一套设计语言覆盖 Web、移动端与小程序，并适配 Uniapp。推荐 npm i tdesign-miniprogram 安装，官方已不推荐源码拷贝；页面 json 中以 tdesign-miniprogram/button/button 注册 t-button。仓库为 pnpm monorepo，最低基础库 ^2.6.5，4,553 次提交，近期仍在修下拉刷新。示例工程需开通「微信同声传译」插件权限，否则要移除 app.json 的 plugins 配置。",
+  "tags": [
+    "微信小程序",
+    "TDesign",
+    "腾讯",
+    "组件库",
+    "MIT 许可",
+    "monorepo",
+    "Uniapp",
+    "设计体系"
+  ],
+  "criteria": [
+    "选型判断：团队若已在 Web 或移动端采用 TDesign，小程序端选它能让设计语言一次定义、多端复用；反之若只是要一套通用组件，Vant 的生态与案例更多。",
+    "安装方式：以 npm 安装为主（npm i tdesign-miniprogram -S --production），官方已不再推荐源码拷贝，拷贝方式会失去版本管理与后续修复。",
+    "组件注册：JSON 中写 \"t-button\": \"tdesign-miniprogram/button/button\"，按需引入，不要整包注册。",
+    "示例工程排障：跑 _example 前需开通「微信同声传译」插件权限，没有权限就删掉 app.json 的 plugins 字段，否则编译直接失败，这是最高频的上手卡点。",
+    "仓库结构认知：monorepo（packages + pnpm-workspace）意味着组件、示例、文档分仓共存，提 issue 或看源码时先定位到具体 package，避免在根目录盲找。",
+    "版本策略：最低基础库 ^2.6.5；该库迭代活跃（4,553 次提交，近期仍在修下拉刷新），建议锁小版本并定期跟进变更，而不是长期停在旧版。",
+    "设计协作：把 TDesign 的色板、字阶、间距作为唯一事实源，Figma 变量与代码变量同名，减少「设计稿改了代码没改」的漂移。"
+  ],
+  "files": {
+    "README.md": "IyBURGVzaWduIOWwj+eoi+W6j+e7hOS7tuW6k+mAn+iniAoKLSDku5PlupPvvJpUZW5jZW50L3RkZXNpZ24tbWluaXByb2dyYW0KLSDorrjlj6/or4HvvJpNSVQKLSDkvZPph4/vvJrnuqYgMS44ayBzdGFyc+OAgTM0OCBmb3Jrc+OAgTQsNTUzIOasoeaPkOS6pAotIOaWh+aho++8mnRkZXNpZ24udGVuY2VudC5jb20vbWluaXByb2dyYW0KLSDmnIDkvY7ln7rnoYDlupPvvJpeMi42LjUKLSDnu5PmnoTvvJptb25vcmVwb++8iHBhY2thZ2Vz44CBcG5wbS13b3Jrc3BhY2XvvIkKLSDov5HmnJ/liqjmgIHvvJrmnIDmlrDmj5DkuqTkuLogZml4KFB1bGxEb3duUmVmcmVzaCnvvIznuqYgNCDlpKnliY0KCiMjIOWumuS9jQoKVERlc2lnbiDmmK/ohb7orq/nmoTorr7orqHkvZPns7vvvIzlsI/nqIvluo/nu4Tku7blupPmmK/lroPlnKjlvq7kv6Hnq6/nmoTokL3lnLDvvIzlkIzml7bmlK/mjIEgVW5pYXBw44CCCuWug+eahOW3ruW8gueCueS4jeaYr+e7hOS7tuabtOWkmu+8jOiAjOaYryoq5LiA5aWX6K6+6K6h6K+t6KiA6LSv56m/IFdlYuOAgeenu+WKqOerr+OAgeWwj+eoi+W6jyoq77yMCumAguWQiOacieWkmuerr+S6p+WTgee6v+OAgemcgOimgee7n+S4gOinhuinieS4juS6pOS6kuWPo+W+hOeahOWboumYn+OAggoKIyMg5pyA5bCP5Y+v55So6Lev5b6ECgoxLiBgbnBtIGkgdGRlc2lnbi1taW5pcHJvZ3JhbSAtUyAtLXByb2R1Y3Rpb25gCjIuIOW8gOWPkeiAheW3peWFt+S4reaehOW7uiBucG0KMy4g6aG16Z2iIGpzb27vvJpgInQtYnV0dG9uIjogInRkZXNpZ24tbWluaXByb2dyYW0vYnV0dG9uL2J1dHRvbiJgCjQuIHd4bWwg5Lit5L2/55SoIGA8dC1idXR0b24gdGhlbWU9InByaW1hcnkiPuaMiemSrjwvdC1idXR0b24+YAoK5a6Y5pa55bey5LiN5o6o6I2Q5rqQ56CB5ou36LSd5pa55byP77yMbnBtIOWuieijheaJjei3n+W+l+S4iuS/ruWkjeiKguWlj+OAggoKIyMg6LeR56S65L6L5bel56iLCgpgbnBtIGluc3RhbGxgIOWQjiBgbnBtIHJ1biBkZXZg77yM55So5b6u5L+h5byA5Y+R6ICF5bel5YW35omT5byAIGBfZXhhbXBsZWAg55uu5b2V44CCCuazqOaEj++8muekuuS+i+Wwj+eoi+W6j+S+nei1luOAjOW+ruS/oeWQjOWjsOS8oOivkeOAjeaPkuS7tuadg+mZkO+8jOayoeacieadg+mZkOaXtuS8mue8luivkeWksei0pe+8jArlpITnkIbmlrnlvI/mmK/mioogYXBwLmpzb24g5Lit55qEIHBsdWdpbnMg6YWN572u56e76Zmk44CCCgojIyDlr7norr7orqHkvqfnmoTmhI/kuYkKCi0g5aSa56uv5ZCM5rqQ77ya5ZCM5LiA5aWX5Y+Y6YeP5ZG95ZCN5ZyoIFdlYiDkuI7lsI/nqIvluo/kuYvpl7TpgJrnlKjvvIzotbDmn6Xooajlj6/ku6XlpI3nlKjjgIIKLSDnu4Tku7bnirbmgIHlrozmlbTvvJrpu5jorqTjgIHmgqzlgZzmm7/ku6PmgIHjgIHnpoHnlKjjgIHliqDovb3jgIHplJnor6/pg73mnInml6LlrprmoLflvI/vvIzlj6/nm7TmjqXkvZzkuLrorr7orqHnqL/nirbmgIHmuIXljZXjgIIKLSDov63ku6PmtLvot4PvvJrov5HmnJ/ku43lnKjkv67kuIvmi4nliLfmlrDov5nnsbvnu4boioLvvIzor7TmmI7lj6/plb/mnJ/kvp3otZbvvIzkvYbkuZ/opoHmsYLpobnnm67plIHlrprniYjmnKzjgIIK",
+    "integration.md": "IyDmjqXlhaXkuI7okL3lnLDmuIXljZUKCiMjIOW3peeoi+S+pwoKLSBbIF0g5Y+q55SoIG5wbSDlronoo4XvvIzkuI3mi7fotJ3mupDnoIEKLSBbIF0g5p6E5bu6IG5wbSDlkI7noa7orqTnu4Tku7bot6/lvoTlj6/op6PmnpDvvIh0ZGVzaWduLW1pbmlwcm9ncmFtL3h4eC94eHjvvIkKLSBbIF0g5oyJ6ZyA5rOo5YaM57uE5Lu277yM56aB5q2i5pW05YyF5rOo5YaMCi0gWyBdIOmUgeWumuWwj+eJiOacrOWPt++8jOW7uueri+WNh+e6p+WbnuW9kua4heWNlQotIFsgXSDot5EgX2V4YW1wbGUg5YmN5YWI5aSE55CGIHBsdWdpbnMg5p2D6ZmQ77yM5ZCm5YiZ5Yig6ZmkIGFwcC5qc29uIOeahCBwbHVnaW5zIOWtl+autQoKIyMg6K6+6K6h5L6nCgotIFsgXSDoibLmnb/jgIHlrZfpmLbjgIHpl7Tot53ku6UgVERlc2lnbiDkuLrllK/kuIDkuovlrp7mupDvvIxGaWdtYSDlj5jph4/kuI7ku6PnoIHlj5jph4/lkIzlkI0KLSBbIF0g55So57uE5Lu254q25oCB6ZuG5Y+N5p+l6K6+6K6h56i/57y65aSx5oCBCi0gWyBdIOWkmuerr+mhueebruW7uueri+e7n+S4gOi1sOafpeihqO+8jOS4gOasoeajgOafpeimhuebliBXZWIg5LiO5bCP56iL5bqPCgojIyDluLjop4HlnZEKCi0g55u05o6l5ou36LSd5rqQ56CB77ya5ZCO57ut5L+u5aSN5peg5rOV5ZCM5q2l77yM5LiU5LiOIG5wbSDniYjmnKzkuqfnlJ/liIblj4kKLSDmnKrlvIDmj5Lku7bmnYPpmZDlsLHot5HnpLrkvovvvIzor6/liKTkuLrnjq/looPpl67popgKLSBtb25vcmVwbyDph4zmib7kuI3liLDnu4Tku7bmupDnoIHvvIjlupTlhYjlrprkvY3liLAgcGFja2FnZXMg5LiL55qE5YW35L2T5YyF77yJCi0g6ZW/5pyf5LiN5Y2H57qn77yM6ZSZ6L+H5LiL5ouJ5Yi35paw562J5bey5L+u5aSN6Zeu6aKYCg==",
+    "source.json": "ewogICJyZXBvIjogIlRlbmNlbnQvdGRlc2lnbi1taW5pcHJvZ3JhbSIsCiAgImxpY2Vuc2UiOiAiTUlUIiwKICAic3RhcnMiOiAi57qmIDEuOGsiLAogICJmb3JrcyI6ICIzNDgiLAogICJjb21taXRzIjogNDU1MywKICAibWluQmFzZUxpYnJhcnkiOiAiXjIuNi41IiwKICAiZG9jcyI6ICJodHRwczovL3RkZXNpZ24udGVuY2VudC5jb20vbWluaXByb2dyYW0iLAogICJpbnN0YWxsIjogIm5wbSBpIHRkZXNpZ24tbWluaXByb2dyYW0gLVMgLS1wcm9kdWN0aW9uIiwKICAicHJldmlldyI6ICJucG0gaW5zdGFsbCAmJiBucG0gcnVuIGRldu+8jOW+ruS/oeW8gOWPkeiAheW3peWFt+aJk+W8gCBfZXhhbXBsZSDnm67lvZUiLAogICJzdHJ1Y3R1cmUiOiAibW9ub3JlcG/vvJpwYWNrYWdlc+OAgXBucG0td29ya3NwYWNlIiwKICAibGF0ZXN0Q29tbWl0IjogImZpeChQdWxsRG93blJlZnJlc2gpIiwKICAibm90ZSI6ICLnpLrkvovlsI/nqIvluo/pnIDlvIDpgJrjgIzlvq7kv6HlkIzlo7DkvKDor5HjgI3mj5Lku7bmnYPpmZDvvIzlkKbliJnnp7vpmaQgYXBwLmpzb24g55qEIHBsdWdpbnMg6YWN572uIiwKICAicmVsYXRlZCI6IFsiVERlc2lnbiBXZWIiLCAiVERlc2lnbiDnp7vliqjnq68iLCAiVW5pYXBwIOmAgumFjSJdCn0K"
+  },
+  "submission": {
+    "type": "module",
+    "problem": "腾讯开源的 TDesign 设计体系在小程序端的实现（MIT，约 1.8k stars、348 forks），同一套设计语言覆盖 Web、移动端与小程序，并适配 Uniapp。推荐 npm i tdesign-miniprogram 安装，官方已不推荐源码拷贝；页面 json 中以 tdesign-miniprogram/button/button 注册 t-button。仓库为 pnpm monorepo，最低基础库 ^2.6.5，4,553 次提交，近期仍在修下拉刷新。示例工程需开通「微信同声传译」插件权限，否则要移除 app.json 的 plugins 配置。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：团队若已在 Web 或移动端采用 TDesign，小程序端选它能让设计语言一次定义、多端复用；反之若只是要一套通用组件，Vant 的生态与案例更多。\n2. 安装方式：以 npm 安装为主（npm i tdesign-miniprogram -S --production），官方已不再推荐源码拷贝，拷贝方式会失去版本管理与后续修复。\n3. 组件注册：JSON 中写 \"t-button\": \"tdesign-miniprogram/button/button\"，按需引入，不要整包注册。\n4. 示例工程排障：跑 _example 前需开通「微信同声传译」插件权限，没有权限就删掉 app.json 的 plugins 字段，否则编译直接失败，这是最高频的上手卡点。\n5. 仓库结构认知：monorepo（packages + pnpm-workspace）意味着组件、示例、文档分仓共存，提 issue 或看源码时先定位到具体 package，避免在根目录盲找。\n6. 版本策略：最低基础库 ^2.6.5；该库迭代活跃（4,553 次提交，近期仍在修下拉刷新），建议锁小版本并定期跟进变更，而不是长期停在旧版。\n7. 设计协作：把 TDesign 的色板、字阶、间距作为唯一事实源，Figma 变量与代码变量同名，减少「设计稿改了代码没改」的漂移。"
+  }
+}

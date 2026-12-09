@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "m-d5edebe895933842",
+  "name": "Vant Weapp：有赞小程序组件库",
+  "summary": "有赞开源的微信小程序 UI 组件库（MIT，约 18.5k stars、3.4k forks），延续 Vant 自 2017 年建立的移动端视觉与交互语言；官方维护 Vue 2、Vue 3 与小程序三端，React 与支付宝端由社区承接。npm 安装 @vant/weapp 后，在页面 json 的 usingComponents 里按 dist 路径注册 van-button 等标签即可调用；最低基础库 2.6.5，当前 v1.11.8（2026-10-10），2,824 次提交。适合已沿用 Vant 规范、需要成熟表单与弹层组件的团队，跨端命名一致便于复用设计规则。",
+  "tags": [
+    "微信小程序",
+    "组件库",
+    "Vant",
+    "有赞",
+    "MIT 许可",
+    "npm 集成",
+    "设计规范",
+    "表单弹层"
+  ],
+  "criteria": [
+    "选型判断：项目已使用或计划使用 Vant 视觉规范时优先选它。组件命名（van-*）与 Vue 端一致，可把主色、圆角、间距等设计变量在 Web 与小程序之间对齐，显著降低双端走查与还原度返工。",
+    "接入方式：优先 npm i @vant/weapp -S --production，并在开发者工具中勾选「使用 npm 模块」后执行「构建 npm」；若团队无构建链，再退回下载 dist 按相对路径引用，两种方式不要混用，否则容易出现重复样式与体积膨胀。",
+    "注册粒度：在页面级 json 的 usingComponents 中按需声明组件（如 van-button 指向 dist/button/index），不要全量注册。按需注册能控制包体，也能让组件依赖关系在代码里可读。",
+    "版本与兼容：先确认基础库不低于 2.6.5；升级前对照 v1.11.x 变更记录，重点回归弹层、滚动容器与表单类组件在低端安卓机上的表现，避免视觉抖动或遮罩层穿透。",
+    "样式定制：优先用官方 CSS 变量做主题化，避免深层选择器穿透组件内部结构；需要额外样式时走外部样式类入口，这样升级时不易断裂。",
+    "设计协作：输出一份组件映射表（设计组件 → van-* 组件 → 可配置设计变量），作为 Figma 库与代码库的对照物，把「看起来一样」变成可验收的条目。",
+    "不适用场景：强品牌定制、或交互行为与 Vant 默认逻辑差异很大的项目，覆盖成本会高于自研，应在选型阶段就评估退出成本。"
+  ],
+  "files": {
+    "README.md": "IyBWYW50IFdlYXBwIOmAn+iniAoKLSDku5PlupPvvJp5b3V6YW4vdmFudC13ZWFwcAotIOiuuOWPr+ivge+8mk1JVAotIOS9k+mHj++8mue6piAxOC41ayBzdGFyc+OAgTMuNGsgZm9ya3PjgIEyLDgyNCDmrKHmj5DkuqQKLSDniYjmnKzvvJp2MS4xMS4477yIMjAyNi0xMC0xMO+8iQotIOaWh+aho++8mnZhbnQucHJvL3ZhbnQtd2VhcHAvCi0g5pyA5L2O5Z+656GA5bqT77yaMi42LjUKCiMjIOWumuS9jQoKVmFudCDmmK8gMjAxNyDlubTlvIDmupDnmoTovbvph4/jgIHlj6/pnaDnmoTnp7vliqjnq6/nu4Tku7blupPjgILlrpjmlrnlkIzml7bmj5DkvpsgVnVlIDLjgIFWdWUgMyDkuI7lvq7kv6HlsI/nqIvluo/niYjmnKzvvIwKUmVhY3Qg5LiO5pSv5LuY5a6d5bCP56iL5bqP54mI5pys55Sx56S+5Yy657u05oqk44CCVmFudCBXZWFwcCDmmK/lhbbkuK3pnaLlkJHlvq7kv6HlsI/nqIvluo/nmoTkuIDmlK/vvIzku7flgLzkuI3lnKjkuo7nu4Tku7bmlbDph4/vvIwK6ICM5Zyo5LqOKirkuIDlpZfooqvpqozor4Hov4fnmoTnp7vliqjnq6/op4bop4nkuI7kuqTkupLnuqblrprvvIzog73lnKggV2ViIOS4juWwj+eoi+W6j+S5i+mXtOS/neaMgeS4gOiHtCoq44CCCgojIyDmnIDlsI/lj6/nlKjot6/lvoQKCjEuIGBucG0gaSBAdmFudC93ZWFwcCAtUyAtLXByb2R1Y3Rpb25gCjIuIOW8gOWPkeiAheW3peWFt+S4reW8gOWQr+OAjOS9v+eUqCBucG0g5qih5Z2X44CN5bm25omn6KGM44CM5p6E5bu6IG5wbeOAjQozLiDpobXpnaIganNvbiDnmoQgYHVzaW5nQ29tcG9uZW50c2Ag5rOo5YaM77yaYCJ2YW4tYnV0dG9uIjogIkB2YW50L3dlYXBwL2J1dHRvbi9pbmRleCJgCjQuIHd4bWwg5Lit55u05o6l5L2/55So77yaYDx2YW4tYnV0dG9uIHR5cGU9InByaW1hcnkiPuaMiemSrjwvdmFuLWJ1dHRvbj5gCgrml6DmnoTlu7rpk77ml7bvvIzlj6/kuIvovb0gZGlzdCDnm67lvZXvvIzms6jlhozot6/lvoTmlLnkuLrnm7jlr7kgZGlzdCDnmoTot6/lvoTjgIIKCiMjIOacrOWcsOmihOiniOe7hOS7tuW6k+acrOi6qwoKYG5wbSBpbnN0YWxsYCDlkI7miafooYwgYG5wbSBydW4gZGV2YO+8jOeUqOW+ruS/oeW8gOWPkeiAheW3peWFt+aJk+W8gOS7k+W6k+eahCBgZXhhbXBsZWAg55uu5b2V44CCCgojIyDlr7norr7orqHkvqfnmoTmhI/kuYkKCi0g57uE5Lu25ZCN5Y2z6K6+6K6h6K+t6KiA77yaYHZhbi1jZWxsYOOAgWB2YW4tZGlhbG9nYOOAgWB2YW4tYWN0aW9uLXNoZWV0YCDov5nnsbvlkb3lkI3mnKzouqvlsLHmmK/kv6Hmga/mnrbmnoTlu7rorq7jgIIKLSDkuLvpopjlj5jph4/mmK/lj4znq6/lr7npvZDnmoTmipPmiYvvvJrmiorlk4HniYzoibLjgIHlnIbop5LjgIHlrZflj7flhpnov5vlj5jph4/lsYLvvIzogIzkuI3mmK/mlaPokL3lnKjpobXpnaLmoLflvI/ph4zjgIIKLSDnu4Tku7bnmoTpu5jorqTnirbmgIHpm4bvvIjpu5jorqQv56aB55SoL+WKoOi9vS/plJnor6/vvInlj6/nm7TmjqXlvZPkvZzorr7orqHnqL/nmoTnirbmgIHmuIXljZXmnaXmoLjlr7njgIIK",
+    "integration.md": "IyDmjqXlhaXkuI7okL3lnLDmuIXljZUKCiMjIOW3peeoi+S+pwoKLSBbIF0g56Gu6K6k5p6E5bu65pa55byP77yIbnBtIOaehOW7uiAvIGRpc3Qg55u05byV77yJ77yM5bm25ZyoIFJFQURNRSDph4zlhpnmrbvvvIzpgb/lhY3mlrDkurrmt7fnlKgKLSBbIF0g56Gu6K6k5Z+656GA5bqT5pyA5L2O54mI5pysIDIuNi4177yM5ZyoIHByb2plY3QuY29uZmlnLmpzb24g5Lit6K6+572u5LiL6ZmQCi0gWyBdIOW7uueri+aMiemcgOazqOWGjOe6puWumu+8muWPquazqOWGjOW9k+mhteeUqOWIsOeahOe7hOS7tgotIFsgXSDkuLvpopjlj5jph4/pm4bkuK3lnKjkuIDkuKrmoLflvI/mlofku7bvvIzpobXpnaLkuI3nm7TmjqXlhpnmrbvoibLlgLzkuI7lnIbop5IKLSBbIF0g5Y2H57qn5rWB56iL77ya6ZSB54mI5pysIOKGkiDor7vlj5jmm7TorrDlvZUg4oaSIOWbnuW9kuW8ueWxgi/mu5rliqgv6KGo5Y2VIOKGkiDlho3mlL7lvIAKCiMjIOiuvuiuoeS+pwoKLSBbIF0g5bu656uL57uE5Lu25pig5bCE6KGo77ya6K6+6K6h57uE5Lu2IOKGlCB2YW4tKiDnu4Tku7Yg4oaUIOWPr+mFjee9ruWPmOmHjwotIFsgXSDnlKjnu4Tku7bpu5jorqTnirbmgIHpm4blj43mn6Xorr7orqHnqL/nvLrlpLHmgIHvvIjliqDovb3jgIHnpoHnlKjjgIHnqbrjgIHplJnor6/vvIkKLSBbIF0g5by55bGC57G757uE5Lu257uf5LiA5Lqk5LqS5Y+j5b6E77ya6YGu572p5YWz6Zet44CB5rua5Yqo6ZSB5a6a44CB6L+U5Zue6ZSu6KGM5Li6CgojIyDluLjop4HlnZEKCi0g5ZCM5pe25L2/55SoIG5wbSDmnoTlu7rkuI4gZGlzdCDnm7TlvJXvvIzlr7zoh7TlkIzkuIDnu4Tku7bkuKTku73moLflvI8KLSDlhajph4/ms6jlhoznu4Tku7bvvIzljIXkvZPlj5jlpKfkuJTpppblsY/ms6jlhaXlj5jmhaIKLSDnlKjmt7HlsYLpgInmi6nlmajmlLnnu4Tku7blhoXpg6jnu5PmnoTvvIzljYfnuqfljbPmlq0KLSDlv73nlaXkvY7nq6/lronljZPmnLrkuIrlvLnlsYLkuI7mu5rliqjlrrnlmajnmoTnu4TlkIjooajnjrAK",
+    "source.json": "ewogICJyZXBvIjogInlvdXphbi92YW50LXdlYXBwIiwKICAibGljZW5zZSI6ICJNSVQiLAogICJzdGFycyI6ICLnuqYgMTguNWsiLAogICJmb3JrcyI6ICLnuqYgMy40ayIsCiAgImNvbW1pdHMiOiAyODI0LAogICJ2ZXJzaW9uIjogInYxLjExLjgiLAogICJ2ZXJzaW9uRGF0ZSI6ICIyMDI2LTEwLTEwIiwKICAibWluQmFzZUxpYnJhcnkiOiAiMi42LjUiLAogICJkb2NzIjogImh0dHBzOi8vdmFudC5wcm8vdmFudC13ZWFwcC8iLAogICJpbnN0YWxsIjogIm5wbSBpIEB2YW50L3dlYXBwIC1TIC0tcHJvZHVjdGlvbiIsCiAgInByZXZpZXciOiAibnBtIGluc3RhbGwgJiYgbnBtIHJ1biBkZXbvvIzlvq7kv6HlvIDlj5HogIXlt6XlhbfmiZPlvIAgZXhhbXBsZSDnm67lvZUiLAogICJyZWxhdGVkIjogWyJWYW50IFZ1ZSAyIiwgIlZhbnQgVnVlIDMiLCAi56S+5Yy657u05oqk55qEIFJlYWN0IOeJiCIsICLnpL7ljLrnu7TmiqTnmoTmlK/ku5jlrp3lsI/nqIvluo/niYgiXQp9Cg=="
+  },
+  "submission": {
+    "type": "module",
+    "problem": "有赞开源的微信小程序 UI 组件库（MIT，约 18.5k stars、3.4k forks），延续 Vant 自 2017 年建立的移动端视觉与交互语言；官方维护 Vue 2、Vue 3 与小程序三端，React 与支付宝端由社区承接。npm 安装 @vant/weapp 后，在页面 json 的 usingComponents 里按 dist 路径注册 van-button 等标签即可调用；最低基础库 2.6.5，当前 v1.11.8（2026-10-10），2,824 次提交。适合已沿用 Vant 规范、需要成熟表单与弹层组件的团队，跨端命名一致便于复用设计规则。",
+    "reproduction": "按验收标准逐条核对：\n1. 选型判断：项目已使用或计划使用 Vant 视觉规范时优先选它。组件命名（van-*）与 Vue 端一致，可把主色、圆角、间距等设计变量在 Web 与小程序之间对齐，显著降低双端走查与还原度返工。\n2. 接入方式：优先 npm i @vant/weapp -S --production，并在开发者工具中勾选「使用 npm 模块」后执行「构建 npm」；若团队无构建链，再退回下载 dist 按相对路径引用，两种方式不要混用，否则容易出现重复样式与体积膨胀。\n3. 注册粒度：在页面级 json 的 usingComponents 中按需声明组件（如 van-button 指向 dist/button/index），不要全量注册。按需注册能控制包体，也能让组件依赖关系在代码里可读。\n4. 版本与兼容：先确认基础库不低于 2.6.5；升级前对照 v1.11.x 变更记录，重点回归弹层、滚动容器与表单类组件在低端安卓机上的表现，避免视觉抖动或遮罩层穿透。\n5. 样式定制：优先用官方 CSS 变量做主题化，避免深层选择器穿透组件内部结构；需要额外样式时走外部样式类入口，这样升级时不易断裂。\n6. 设计协作：输出一份组件映射表（设计组件 → van-* 组件 → 可配置设计变量），作为 Figma 库与代码库的对照物，把「看起来一样」变成可验收的条目。\n7. 不适用场景：强品牌定制、或交互行为与 Vant 默认逻辑差异很大的项目，覆盖成本会高于自研，应在选型阶段就评估退出成本。"
+  }
+}
