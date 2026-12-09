@@ -2,5 +2,198 @@
  "format": 1,
  "modules": [],
  "roles": [],
- "lessons": []
+ "lessons": [
+  {
+   "id": "09573f858d0ca9f6038d",
+   "name": "跨学术库复制布尔检索式的静默漏检坑",
+   "summary": "跨学术数据库直接复制粘贴同一条布尔检索式，引发语法静默失效、受控词漏映或 NOT 误杀阳性文献",
+   "path": "lessons/09573f858d0ca9f6038d.md",
+   "sha256": "5d4a70afc58b7286e7374bd12c0a8dea7e420b4d8e3318c8aad92336d32a6892",
+   "submission": {
+    "type": "lesson",
+    "problem": "跨学术数据库直接复制粘贴同一条布尔检索式，引发语法静默失效、受控词漏映或 NOT 误杀阳性文献",
+    "reproduction": "将同一主题检索式按 PubMed、WoS、Scopus 各自语法转译并分别留存命中数，核对括号优先级、受控词与邻近算符后对比召回差异"
+   }
+  },
+  {
+   "id": "0a057d3f3ccd4c74bb0e",
+   "name": "小样本柱状图遮蔽分布与红绿配色无障碍坑",
+   "summary": "小样本连续数据仅用柱状图加误差棒遮盖分布形态，并使用红绿对比或彩虹色带导致色觉障碍与黑白打印不可读",
+   "path": "lessons/0a057d3f3ccd4c74bb0e.md",
+   "sha256": "6ffa966b648c04aabe7b573a0f1cc2a6883a318fdd33ba54f7afd38d2a40e818",
+   "submission": {
+    "type": "lesson",
+    "problem": "小样本连续数据仅用柱状图加误差棒遮盖分布形态，并使用红绿对比或彩虹色带导致色觉障碍与黑白打印不可读",
+    "reproduction": "将柱状图改为原始散点叠加均值/箱线图，应用 Okabe–Ito 或 viridis 配色加线型/点形双编码，并在目标期刊物理栏宽下转灰度复检"
+   }
+  },
+  {
+   "id": "15627830c2a0e981d6c5",
+   "name": "AI 文献综述工具的漏检与幻觉引文防线",
+   "summary": "过度依赖 AI 文献总结或检索工具导致召回漏检、虚构引文（幻觉）或误引已撤稿论文",
+   "path": "lessons/15627830c2a0e981d6c5.md",
+   "sha256": "1b73b72dccf8ea0e1264b5aec2cdeba799aa57c0cd22a78d68148fd08229cabc",
+   "submission": {
+    "type": "lesson",
+    "problem": "过度依赖 AI 文献总结或检索工具导致召回漏检、虚构引文（幻觉）或误引已撤稿论文",
+    "reproduction": "抽检 AI 输出的文献综述与对比表，回溯原始 PDF 核对作者/年份/页码/数值，并通过 Retraction Watch 或 Crossref 核查全部引用 DOI 的撤稿状态"
+   }
+  },
+  {
+   "id": "237133d86694ded5d10c",
+   "name": "2026 选刊防雷与预印本/专利/双盲三冲突排查",
+   "summary": "盲目按旧分区表选刊误踩 WoS On Hold 或预警期刊，或因提前挂预印本导致专利丧失新颖性及顶会双盲泄密",
+   "path": "lessons/237133d86694ded5d10c.md",
+   "sha256": "2204c0fc83429eefb90e0d661be60ab649e7f4bcfa5d7e9f7a4e0d05f45a8b95",
+   "submission": {
+    "type": "lesson",
+    "problem": "盲目按旧分区表选刊误踩 WoS On Hold 或预警期刊，或因提前挂预印本导致专利丧失新颖性及顶会双盲泄密",
+    "reproduction": "在拟刊与提交前两个时点完成 WoS On Hold/自引率/单位目录核查，并同步通过专利新颖性与双盲匿名资产检查表"
+   }
+  },
+  {
+   "id": "378a4e3ec7d5dee06702",
+   "name": "高提分率返修回复信与边缘分审稿人攻坚",
+   "summary": "返修回复信流于客套、漏答复合问题或让审稿人自行翻找改动，错失边缘分审稿人提分窗口",
+   "path": "lessons/378a4e3ec7d5dee06702.md",
+   "sha256": "bc5b255449c665df3aae0d1d843d86bf8ef48654af2a51db683e0bd41b5be63f",
+   "submission": {
+    "type": "lesson",
+    "problem": "返修回复信流于客套、漏答复合问题或让审稿人自行翻找改动，错失边缘分审稿人提分窗口",
+    "reproduction": "按 Noble 十条法则自检回复信：确认复合意见已拆分子问、每条均自包含改动段落与页行号，且措辞满足透明评议公开标准"
+   }
+  },
+  {
+   "id": "3c15f1d7ea296f644cd4",
+   "name": "Reward Hacking 与调参不公平对比坑",
+   "summary": "强化学习与优化实验只看代理奖励上升而忽略 Reward Hacking，或对己方精调而基线用默认参数导致不公平对比",
+   "path": "lessons/3c15f1d7ea296f644cd4.md",
+   "sha256": "e972086a032dd2f97b371c3ff0670cc5f4d6c072b537a953cd30c45eaf509afc",
+   "submission": {
+    "type": "lesson",
+    "problem": "强化学习与优化实验只看代理奖励上升而忽略 Reward Hacking，或对己方精调而基线用默认参数导致不公平对比",
+    "reproduction": "同步绘制分项奖励曲线与独立任务指标并回放 rollout 视频，同时核对己方与基线拥有同等交互步数与超参搜索预算"
+   }
+  },
+  {
+   "id": "4cc3b6cd6bcd684219d9",
+   "name": "2026 生成式 AI 披露边界与原始图像禁区",
+   "summary": "未按目标出版商/顶会口径如实披露生成式 AI 使用，或误用生成式 AI 生成/修饰原始科研图像触碰科研诚信红线",
+   "path": "lessons/4cc3b6cd6bcd684219d9.md",
+   "sha256": "e76aef479ff7f8df66900bd543863e67527b88c4431aaf58f12b55bca14a4772",
+   "submission": {
+    "type": "lesson",
+    "problem": "未按目标出版商/顶会口径如实披露生成式 AI 使用，或误用生成式 AI 生成/修饰原始科研图像触碰科研诚信红线",
+    "reproduction": "对照目标刊/会 AI 政策路由核验项目 AI 台账披露落点，并确认全部原始观测图附有未修改原图哈希且零生成式 AI 介入"
+   }
+  },
+  {
+   "id": "4f5c1e3da317598627b1",
+   "name": "探索发现冒充验证与分叉小径花园防范",
+   "summary": "在看到数据结果后反复调整协变量、亚组或假设（p-hacking / HARKing），导致假阳性率急剧膨胀",
+   "path": "lessons/4f5c1e3da317598627b1.md",
+   "sha256": "e0c915fdf5add498183a86f1331ded110d5d7c5ec5f768cadde0d9d57d94acb7",
+   "submission": {
+    "type": "lesson",
+    "problem": "在看到数据结果后反复调整协变量、亚组或假设（p-hacking / HARKing），导致假阳性率急剧膨胀",
+    "reproduction": "对比正式采数前冻结的分析计划快照与最终报告，验证主结局、排除规则与统计模型一致且所有事后发现均单列为探索性分析"
+   }
+  },
+  {
+   "id": "5535abb71b292a09a8bf",
+   "name": "“只固定随机种子就能复现”的误区与复验栈",
+   "summary": "误以为代码里写一行固定随机种子就能保证复现，忽视多种子稳健性、评估器锁定、环境依赖与算力披露",
+   "path": "lessons/5535abb71b292a09a8bf.md",
+   "sha256": "654eb596c5c0a56fb067a4657a6de78703399bcdd79494a095a28139b2e48bbd",
+   "submission": {
+    "type": "lesson",
+    "problem": "误以为代码里写一行固定随机种子就能保证复现，忽视多种子稳健性、评估器锁定、环境依赖与算力披露",
+    "reproduction": "在洁净环境中按锁文件与冻结命令用 ≥3 个独立随机种子复跑，并通过离线验算脚本校验原始运行结果与报告指标一致"
+   }
+  },
+  {
+   "id": "5c26a670bd898e591f94",
+   "name": "混淆技术重复与独立重复导致假极低 p 值",
+   "summary": "将同一对象的多次技术测量当作独立样本计算自由度（伪重复），且多指标比较不校正、只报 p 值不报效应量",
+   "path": "lessons/5c26a670bd898e591f94.md",
+   "sha256": "2971ba6869c24a55668562899b82c1b6367be08139268ad83611ff04b399e18a",
+   "submission": {
+    "type": "lesson",
+    "problem": "将同一对象的多次技术测量当作独立样本计算自由度（伪重复），且多指标比较不校正、只报 p 值不报效应量",
+    "reproduction": "将技术重复先按独立实体聚合或改用分层混合模型重算统计量，并补充效应量、95% CI 与 Holm/FDR 多重比较校正结果"
+   }
+  },
+  {
+   "id": "6e2036f72da2289357f6",
+   "name": "AI 润色拔高科学论断与改坏引文防线",
+   "summary": "使用大模型润色学术英文时，模型悄悄将谨慎措辞拔高为强因果断言，或改坏公式符号与参考文献格式",
+   "path": "lessons/6e2036f72da2289357f6.md",
+   "sha256": "2e1fae7c2e7234916c9bbcd3271344ef02173545e448347e72ee8fa445b0b578",
+   "submission": {
+    "type": "lesson",
+    "problem": "使用大模型润色学术英文时，模型悄悄将谨慎措辞拔高为强因果断言，或改坏公式符号与参考文献格式",
+    "reproduction": "对润色前后文本做 diff 审计，扫描模态词升级（如 suggests→proves）并逐条核对数字、公式符号与引用编号未发生漂移"
+   }
+  },
+  {
+   "id": "762b6acd91b4ec3e52d5",
+   "name": "阳阴性对照失活与文件抽屉问题处置闭环",
+   "summary": "阳性对照失活或阴性对照污染时仍强行采信当批数据，或将对照正常的阴性实验结果随意丢弃导致文件抽屉偏倚",
+   "path": "lessons/762b6acd91b4ec3e52d5.md",
+   "sha256": "938f7a49b622ea0d555a494552adf5e3fed3385817d3f1bd1bba1a3fa24c1f7a",
+   "submission": {
+    "type": "lesson",
+    "problem": "阳性对照失活或阴性对照污染时仍强行采信当批数据，或将对照正常的阴性实验结果随意丢弃导致文件抽屉偏倚",
+    "reproduction": "检查实验日志中阳/阴性对照是否通过放行阈值，验证失活批次已标记作废重测，且对照正常的阴性/失败运行均完整留档"
+   }
+  },
+  {
+   "id": "7c5f1a000d69aa131414",
+   "name": "跨主体与时间序列随机切分的泄露坑",
+   "summary": "对多样本同主体或时间序列数据使用随机打乱切分，引入身份记忆与未来信息泄露（REFORMS 6b/6c）",
+   "path": "lessons/7c5f1a000d69aa131414.md",
+   "sha256": "c5c7d1a368b0b8ed38f9645716cb27dabf31ad86a059885b549a2d35aea40b1a",
+   "submission": {
+    "type": "lesson",
+    "problem": "对多样本同主体或时间序列数据使用随机打乱切分，引入身份记忆与未来信息泄露（REFORMS 6b/6c）",
+    "reproduction": "校验训练与测试集在主体 ID 上交集为空、在时间戳上严格满足训练早于测试，并排查输入特征是否含未来或代理变量"
+   }
+  },
+  {
+   "id": "8bdde1bea6671d838954",
+   "name": "小样本预实验倒推样本量的“赢家诅咒”坑",
+   "summary": "直接拿小样本预实验测出的虚高效应量倒推主研究样本量，触发“赢家诅咒”导致主实验严重欠功效",
+   "path": "lessons/8bdde1bea6671d838954.md",
+   "sha256": "351e16f30c7679fab5913bcc6aa3418e6ac25321cdbfaa01a70fe3c13228d10f",
+   "submission": {
+    "type": "lesson",
+    "problem": "直接拿小样本预实验测出的虚高效应量倒推主研究样本量，触发“赢家诅咒”导致主实验严重欠功效",
+    "reproduction": "改用领域最小有意义效应量（MCID/MDE）重新执行事前功效分析，并核对预实验数据未混入正式验证样本集"
+   }
+  },
+  {
+   "id": "a1ab4c2bd2ac24c9ef45",
+   "name": "预处理写在切分之前的数据泄露坑",
+   "summary": "在训练/测试集切分前对全量数据做标准化、缺失插补、特征选择或 SMOTE 过采样，造成严重数据泄露与虚高指标",
+   "path": "lessons/a1ab4c2bd2ac24c9ef45.md",
+   "sha256": "2d09eacd8223da512d0a995ab541ab4b115e018877118d11c75b148510498a87",
+   "submission": {
+    "type": "lesson",
+    "problem": "在训练/测试集切分前对全量数据做标准化、缺失插补、特征选择或 SMOTE 过采样，造成严重数据泄露与虚高指标",
+    "reproduction": "将全量预处理迁移至训练折内部 Pipeline（仅训练集 fit、验证/测试集 transform）并重跑评估，对比修正前后指标差异"
+   }
+  },
+  {
+   "id": "b49353cb854715503508",
+   "name": "防范“检索偏差制造的假研究空白”",
+   "summary": "仅凭单一关键词在单个库检索零命中就误判存在研究空白，导致立项撞车或重复造轮子",
+   "path": "lessons/b49353cb854715503508.md",
+   "sha256": "7e464165d78cb24d6e31f7dbacf6a00a16efdc472b03db72f8d39fdb7cef9212",
+   "submission": {
+    "type": "lesson",
+    "problem": "仅凭单一关键词在单个库检索零命中就误判存在研究空白，导致立项撞车或重复造轮子",
+    "reproduction": "对拟立项的“空白”主题执行跨学科同义词反查与近三年综述展望核验，若能检出既有同类方案或明确对应 Miles 空白类别，即完成假空白证伪"
+   }
+  }
+ ]
 }
