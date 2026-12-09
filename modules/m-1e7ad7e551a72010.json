@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "m-1e7ad7e551a72010",
+  "name": "Flutter：单代码库多端 UI 工具包",
+  "summary": "Flutter 是 Google 的 UI 工具包（BSD-3-Clause，约 182k stars），用一套 Dart 代码库为手机、Web、桌面构建应用。分层架构让开发者对每个像素有控制权，内置 Material 与 Cupertino 两套组件，基于 Skia 与 Impeller 的硬件加速 2D 图形，支持有状态热重载，pub 上有数万个包，可在 Android、iOS、macOS、Linux、Windows 上访问原生代码。需注意近期提交把引擎版本门槛提高到 iOS 27+，影响老系统覆盖策略。适合对三端视觉一致性要求高、需要自绘控件与复杂动效的项目。",
+  "tags": [
+    "Flutter",
+    "Dart",
+    "跨平台",
+    "Impeller",
+    "Material",
+    "Cupertino",
+    "热重载",
+    "pub"
+  ],
+  "criteria": [
+    "定位判断：需要三端像素级一致的视觉与自绘动效时选 Flutter；需要贴近平台原生控件观感时对比 Expo 的原生映射路线再定。",
+    "分层理解：框架层（Widget 树、布局、手势、动画、主题）是设计协作主战场，引擎层负责渲染与文本排版，嵌入层处理各平台生命周期。",
+    "组件体系：Material 与 Cupertino 可混用，但单页面只保留一套交互语汇，避免同屏出现涟漪反馈与滑动返回两种语汇。",
+    "渲染选择：Skia 为成熟路径，Impeller 侧重首帧与着色器编译抖动；阴影、模糊、渐变在两条路径开销不同，动效须在目标平台实测。",
+    "版本红线：近期提交把引擎版本门槛提高到 iOS 27+，兼容更老系统时必须锁定门槛之前的 Flutter 版本，并同步锁定 pub 包兼容区间。",
+    "工程纪律：pub 包引入前核对最近提交、issue 响应、许可证与声明的 Flutter 版本区间；热重载调样式、热重启改初始化，走查优先用热重载。"
+  ],
+  "files": {
+    "notes/01-overview.md": "IyBGbHV0dGVy77yIZmx1dHRlci9mbHV0dGVy77yJ5qaC6KeICgotIOadpea6kOS7k+W6k++8mmh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIKLSDorrjlj6/or4HvvJpCU0QtMy1DbGF1c2UKLSDop4TmqKHvvJrnuqYgMTgyayBzdGFycwotIOWumuS9je+8mkdvb2dsZSDnmoQgVUkg5bel5YW35YyF77yM55So5LiA5aWX5Luj56CB5bqT5Li65omL5py644CBV2Vi44CB5qGM6Z2i5p6E5bu65bqU55SoCi0g6K+t6KiA77yaRGFydAoKIyMg5qC45b+D6IO95YqbCgp8IOiDveWKmyB8IOivtOaYjiB8CnwgLS0tIHwgLS0tIHwKfCDliIblsYLmnrbmnoQgfCDku47moYbmnrblsYLliLDlvJXmk47lsYLpgJDlsYLlj6/ku4vlhaXvvIzlr7nmr4/kuKrlg4/ntKDmnInmjqfliLbmnYMgfAp8IOWPjOiuvuiuoeivreiogCB8IOWGhee9riBNYXRlcmlhbCDkuI4gQ3VwZXJ0aW5vIOS4pOWll+e7hOS7tu+8jOWPr+a3t+eUqCB8Cnwg5Zu+5b2i5qCIIHwg56Gs5Lu25Yqg6YCfIDJEIOWbvuW9ou+8jFNraWEg5LiOIEltcGVsbGVyIOS4pOadoea4suafk+i3r+W+hCB8Cnwg54Ot6YeN6L29IHwg5pyJ54q25oCB54Ot6YeN6L2977yM5pS55qC35byP5LiN5Lii6aG16Z2i54q25oCBIHwKfCDljIXnlJ/mgIEgfCBwdWIg5LiK5pyJ5pWw5LiH5Liq5YyFIHwKfCDljp/nlJ/kupLmk43kvZwgfCBBbmRyb2lk44CBaU9T44CBbWFjT1PjgIFMaW51eOOAgVdpbmRvd3Mg5Z2H5Y+v6LCD55So5Y6f55Sf5Luj56CBIHwKCiMjIOWIhuWxgueQhuinowoKMS4g5qGG5p625bGC77yaV2lkZ2V0IOagkeOAgeW4g+WxgOOAgeaJi+WKv+OAgeWKqOeUu+OAgeS4u+mimOOAggoyLiDlvJXmk47lsYLvvJrmuLLmn5PnrqHnur/jgIHmlofmnKzmjpLniYjjgIHlubPlj7DpgJrpgZPjgIIKMy4g5bWM5YWl5bGC77ya5ZCE5bmz5Y+w5a6/5Li75LiO55Sf5ZG95ZGo5pyf6YCC6YWN44CCCgrorr7orqHljY/kvZznmoTlhbPplK7lnKjnrKwgMSDlsYLvvJpXaWRnZXQg5Y2z6K6+6K6h5Y2V5YWD77yM57qm5p2f77yIY29uc3RyYWludHPvvInlkJHkuIvkvKDpgJLjgIEK5bC65a+45ZCR5LiK5Zue5Lyg77yM6L+Z5LiO55uS5qih5Z6L5oCd57u05o6l6L+R5L2G5pa55ZCR5LiN5ZCM44CCCgojIyDpnIDopoHnlZnmhI/nmoTniYjmnKzkv6Hlj7cKCui/keacn+aPkOS6pOaKiuW8leaTjueJiOacrOmXqOanm+aPkOmrmOWIsCBpT1MgMjcr44CC6L+Z5oSP5ZGz552A77yaCi0g5L2O54mI5pysIGlPUyDnmoTorr7lpIfopobnm5bnrZbnlaXpnIDopoHmj5DliY3noa7orqTvvJsKLSDoi6Xkuqflk4HopoHmsYLlhbzlrrnmm7TogIHnmoTns7vnu5/vvIzlv4XpobvplIHlrprlnKjmj5Dpq5jpl6jmp5vkuYvliY3nmoQgRmx1dHRlciDniYjmnKzvvJsKLSDniYjmnKzplIHlrprlkI7vvIxwdWIg5YyF55qE5YW85a655Yy66Ze05Lmf6KaB5LiA5bm26ZSB5a6a44CCCgojIyDkuI4gRXhwbyDnmoTlrprkvY3lt67lvIIKCi0gRmx1dHRlciDoh6rnu5ggVUnvvIzkuInnq6/op4bop4nkuIDoh7TmgKfmnIDlvLrvvIzku6Pku7fmmK/kuI7lubPlj7Dljp/nlJ/mjqfku7bop4LmhJ/mnInot53nprvjgIIKLSBFeHBvIOi1sOWOn+eUn+aOp+S7tuaYoOWwhO+8jOinguaEn+abtOi0tOi/keW5s+WPsO+8jOS7o+S7t+aYr+W5s+WPsOW3ruW8guimgeiHquW3seWFnOOAggo=",
+    "notes/02-rendering-and-platforms.md": "IyBGbHV0dGVyIOa4suafk+OAgee7hOS7tuS4juW5s+WPsOmAgumFjeimgeeCuQoKIyMg5LiA44CB5riy5p+T6Lev5b6ECgotIFNraWHvvJrmiJDnhp/ot6/lvoTvvIzopobnm5blhajlubPlj7DjgIIKLSBJbXBlbGxlcu+8muaWsOS4gOS7o+a4suafk+WZqO+8jOmHjeeCueino+WGs+mmluW4p+WNoemhv+S4juedgOiJsuWZqOe8luivkeaKluWKqOOAggotIOiuvuiuoeWQq+S5ie+8mumYtOW9seOAgeaooeeziuOAgea4kOWPmOWcqOS4pOadoei3r+W+hOS4iueahOW8gOmUgOS4jeWQjO+8jOWKqOaViOaWueahiOimgeWcqOebruagh+W5s+WPsOWunua1i+OAggoKIyMg5LqM44CBTWF0ZXJpYWwg5LiOIEN1cGVydGlubwoKfCDnu7TluqYgfCBNYXRlcmlhbCB8IEN1cGVydGlubyB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCDmnaXmupAgfCBHb29nbGUg6K6+6K6h6K+t6KiAIHwgQXBwbGUg6K6+6K6h6K+t6KiAIHwKfCDlhbjlnovmjqfku7YgfCBBcHBCYXLjgIFGQULjgIFOYXZpZ2F0aW9uQmFyIHwgQ3VwZXJ0aW5vTmF2aWdhdGlvbkJhcuOAgUN1cGVydGlub1RhYkJhciB8Cnwg5Lqk5LqS6K+t5rGHIHwg5raf5ryq5Y+N6aaI44CB5rWu5bGC6I+c5Y2VIHwg5ruR5Yqo6L+U5Zue44CB5YiG5q615o6n5Lu2IHwKfCDkvb/nlKjlu7rorq4gfCDot6jnq6/nu5/kuIDkvZPpqozml7bkvZzkuLrkuLvkvZPns7sgfCDpnaLlkJEgaU9TIOeUqOaIt+eahOWFs+mUrua1geeoi+WPr+WxgOmDqOabv+aNoiB8Cgrmt7fnlKjljp/liJnvvJrkuIDkuKrpobXpnaLlhoXlj6rkv53nlZnkuIDlpZfkuqTkupLor63msYfvvIzpgb/lhY3lkIzlsY/lh7rnjrDkuKTnp43ov5Tlm57miYvlir/jgIIKCiMjIOS4ieOAgeeKtuaAgeS4jueDremHjei9vQoKLSDng63ph43ovb3kv53nlZnnirbmgIHvvIzpgILlkIjosIPmoLflvI/jgIHmlLnluIPlsYDjgIHor5XliqjmlYjmm7Lnur/jgIIKLSDng63ph43lkK/muIXnqbrnirbmgIHvvIzpgILlkIjmlLnliJ3lp4vljJbpgLvovpHkuI7kvp3otZbms6jlhaXjgIIKLSDorr7orqHotbDmn6Xml7bkvJjlhYjnlKjng63ph43ovb3vvIzog73ov57nu63lr7nmr5TlkIzkuIDpobXpnaLnmoTlpJrkuKrniYjmnKzjgIIKCiMjIOWbm+OAgeWOn+eUn+S6kuaTjeS9nAoKLSDlubPlj7DpgJrpgZPvvIhNZXRob2RDaGFubmVsIC8gRkZJ77yJ5Y+v6K6/6Zeu5Y6f55Sf5Luj56CB44CCCi0g6KaG55uWIEFuZHJvaWTjgIFpT1PjgIFtYWNPU+OAgUxpbnV444CBV2luZG93cyDkupTnsbvlrr/kuLvjgIIKLSDorr7orqHlkKvkuYnvvJrmtonlj4rnm7jmnLrjgIHnlJ/nianor4bliKvjgIHmlK/ku5jnrYnog73lipvml7bvvIzkuqTkupLmtYHnqIvopoHmjInlubPlj7Dmg6/kvovliIbliKvorr7orqHjgIIKCiMjIOS6lOOAgeWMheeuoeeQhgoKLSBwdWIg5YyF5pWw6YeP5bqe5aSn77yM6YCJ5Z6L6ZyA55yL5pyA6L+R5o+Q5Lqk5pe26Ze044CBaXNzdWUg5ZON5bqU5LiO6K645Y+v6K+B44CCCi0g5byV5YWl5YyF5LmL5YmN5YWI56Gu6K6k5a6D5piv5ZCm5bey6YCC6YWN5b2T5YmN6ZSB5a6a55qEIEZsdXR0ZXIg54mI5pys44CCCg=="
+  },
+  "submission": {
+    "type": "module",
+    "problem": "Flutter 是 Google 的 UI 工具包（BSD-3-Clause，约 182k stars），用一套 Dart 代码库为手机、Web、桌面构建应用。分层架构让开发者对每个像素有控制权，内置 Material 与 Cupertino 两套组件，基于 Skia 与 Impeller 的硬件加速 2D 图形，支持有状态热重载，pub 上有数万个包，可在 Android、iOS、macOS、Linux、Windows 上访问原生代码。需注意近期提交把引擎版本门槛提高到 iOS 27+，影响老系统覆盖策略。适合对三端视觉一致性要求高、需要自绘控件与复杂动效的项目。",
+    "reproduction": "按验收标准逐条核对：\n1. 定位判断：需要三端像素级一致的视觉与自绘动效时选 Flutter；需要贴近平台原生控件观感时对比 Expo 的原生映射路线再定。\n2. 分层理解：框架层（Widget 树、布局、手势、动画、主题）是设计协作主战场，引擎层负责渲染与文本排版，嵌入层处理各平台生命周期。\n3. 组件体系：Material 与 Cupertino 可混用，但单页面只保留一套交互语汇，避免同屏出现涟漪反馈与滑动返回两种语汇。\n4. 渲染选择：Skia 为成熟路径，Impeller 侧重首帧与着色器编译抖动；阴影、模糊、渐变在两条路径开销不同，动效须在目标平台实测。\n5. 版本红线：近期提交把引擎版本门槛提高到 iOS 27+，兼容更老系统时必须锁定门槛之前的 Flutter 版本，并同步锁定 pub 包兼容区间。\n6. 工程纪律：pub 包引入前核对最近提交、issue 响应、许可证与声明的 Flutter 版本区间；热重载调样式、热重启改初始化，走查优先用热重载。"
+  }
+}
