@@ -1,0 +1,30 @@
+{
+  "criteria": [
+    "每条评论指向代码行为或可验证的事实，不出现对作者能力、态度的人身评价。",
+    "阻塞性意见使用统一标记（如 must-fix / blocking），可选建议使用 nit 前缀，二者不混用。",
+    "每条阻塞意见附带具体可执行的修改方向或替代实现，而非仅指出问题。",
+    "提出疑问时使用提问句式，并说明担忧的具体场景（输入、并发、失败模式）。",
+    "作者对每条评论给出已改或不改加理由的回应，无遗漏线程。",
+    "同一意见不重复提出；两轮未收敛即转同步沟通，并把结论回写到评论线程。",
+    "审查中至少指出一处做得好的设计或实现，避免只输出负面清单。",
+    "反复出现的同类评论在两个迭代内沉淀为风格指南条目或自动化检查规则。",
+    "关键模块的变更至少有两位工程师阅读过，避免知识集中在单人。",
+    "合并前确认持续集成通过，且不夹带与本变更无关的重构或格式化改动。"
+  ],
+  "files": {
+    "docs/review-etiquette.md": "IyDlrqHmn6XnpLzku6rkuI7kvZzogIXljY/kvZwKCj4g5p2l5rqQ77yadGhvdWdodGJvdOOAikNvZGUgUmV2aWV344CL5oyH5Y2X77yIZ2l0aHViLmNvbS90aG91Z2h0Ym90L2d1aWRlc++8jE1JVCDorrjlj6/vvInvvJvjgIpTb2Z0d2FyZSBFbmdpbmVlcmluZyBhdCBHb29nbGXjgIvnrKwgOSDnq6DvvIhhYnNlaWwuaW/vvIxDQyBCWSA0LjDvvInjgILmnKzmlofkuLrljp/liJvlvZLnurPvvIzkuI3lkKvljp/mlofplb/mrrXmkZjlvZXjgIIKCiMjIOS4gOOAgeivreawlOS4juaOqui+ngror4TorrrmjIflkJEqKuS7o+eggeihjOS4uioq77yM5LiN5oyH5ZCRKirkuroqKuOAguivtCLov5nph4zlubblj5HkuIvkvJror7vliLDml6flgLwi77yM6ICM5LiN5pivIuS9oOayoeiAg+iZkeW5tuWPkSLjgILnlKjmj5Dpl67ku6Pmm7/mlq3oqIDvvJoi5aaC5p6c6L+Z5LiA5q2l5aSx6LSl5Lya5oCO5qC377yfIumBv+WFjSLnroDljZUiIuWPquaYryLov5nnsbvotKzkvY7pmr7luqbmhJ/nmoTor43vvIzpgb/lhY0i5oC75pivIiLku47kuI0i6L+Z57G757ud5a+55YyW6KGo6L+w77yM5Lmf5LiN55So6K695Yi644CC5LiN56Gu5a6a5pe25YWI5om/6K6k77yaIui/meWdl+aIkeS4jeeGn++8jOWPr+iDveeQhuino+mUmeS6huOAgiLmjIflh7rpl67popjnmoTlkIzml7bvvIzlr7nlgZrlvpflpb3nmoTorr7orqHmmI7noa7or7TkuIDlj6XvvIzliKvorqnlrqHmn6XmsqbkuLrmjJHplJnmuIXljZXjgILooajovr7liIbmrafliY3lhYjlpI3ov7Dlr7nmlrnnmoTop4LngrnvvIznoa7orqToh6rlt7HmsqHor7vplJnvvIzov5nkuIDmraXog73mtojmjonlpKfljYror6/kvJrjgIIKCiMjIOS6jOOAgeW/hemhu+aUueS4juW7uuiurueahOWMuuWIhgrmr4/mnaHor4Torrrpg73moIfms6jmgKfotKjvvIzkvZzogIXmiY3nn6XpgZPkvJjlhYjnuqfvvJoKLSAqKuW/hemhu+aUuSoq77ya5q2j56Gu5oCn44CB5a6J5YWo44CB5pWw5o2u5LiA6Ie05oCn44CB5YW85a655oCn56C05Z2P44CB57y65bCR5YWz6ZSu5rWL6K+V44CCCi0gKirlu7rorq4gLyDlj6/pgIkqKu+8muWRveWQjeWBj+WlveOAgeWxgOmDqOmjjuagvOOAgeWPr+mAieeahOeugOWMlu+8jOaghyBgbml0OmAg6KGo56S65LiN6Zi75aGe5ZCI5bm244CCCue7meWHuioq5YW35L2T5Y+v5pON5L2cKirnmoTmlrnlkJHmiJbmm7/ku6Plrp7njrDvvIzogIzkuI3mmK8i6L+Z6YeM5LiN5aW9IuOAguiLpeWPquaYr+S4quS6uuWBj+Wlve+8jOivtOaYjuS7pemhueebrumjjuagvOS4uuWHhuWNs+WPr++8m+WvuemjjuagvOaMh+WNl+acrOi6q+acieW8guiuru+8jOWOu+aMh+WNl+S7k+W6k+W8gOiurumimO+8jOS4jeWcqOivhOWuoee6v+eoi+mHjOWPjeWkjeS6ieiuuuOAggoKIyMg5LiJ44CB5Zue5bqU5LiO6L+t5LujCuS9nOiAhe+8mumAkOadoeWbnuW6lO+8jOaOpeWPl+WwseaUue+8jOS4jeaOpeWPl+WwseivtOaYjueQhueUseaIluWPjemXru+8m+S4jeWBmumYsuW+oeaAp+i+qeiuuu+8jOaKiuWIhuatp+aUtuaVm+WIsOS6i+WunuS4jumhueebrue6puWumuS4iu+8m+aMiei9ruasoeWIhuW8gOaPkOS6pO+8jOaWueS+v+WuoeafpeiAheWPqueci+WinumHj+OAguWuoeafpeiAhe+8muWQjOS4gOaEj+ingeS4jemHjeWkjeaPkO+8m+S4pOi9ruS7jeacquaUtuaVm+Wwsei9rOWQjOatpeayn+mAmu+8iOivremfs+OAgeWFseS6q+Wxj+W5le+8ie+8jOS6i+WQjuaKiue7k+iuuuWbnuWGmeWIsOivhOiuuumHjOOAguWQiOW5tuWJjeetiSBDSSDlj5jnu7/vvIzmnIDnu4jnvJbovpHmnYPlvZLkvZzogIXjgIIKCiMjIOWbm+OAgeefpeivhuWFseS6qwrlrqHmn6XmmK/miJDmnKzmnIDkvY7nmoTnn6Xor4bmianmlaPmuKDpgZPvvJrop6Pph4oi5Li65LuA5LmI6L+Z5qC35pS5IuavlOebtOaOpeabv+S9nOiAheaUueabtOacieS7t+WAvOOAguWPjeWkjeWHuueOsOeahOivhOiuuu+8jOW6lOWcqOefreacn+WGheayiea3gOS4uumjjuagvOaMh+WNl+adoeebruaIliBsaW50IOinhOWIme+8jOaKiuWPr+iHquWKqOWMlueahOmDqOWIhuS6pOe7meacuuWZqOOAguWuoeafpeS5n+aYr+mZjeS9juWNleeCueS+nei1lueahOaJi+aute+8muWFs+mUruaooeWdl+eahOWPmOabtOiHs+WwkeS4pOS6uuivu+i/h++8jOS9nOiAheS4juWuoeafpeiAheS6kuaNouinkuiJsuOAguWuoeafpeiAheW4uOW4uOS5n+S7juS9nOiAheeahOWGmeazlemHjOWtpuWIsOaWsOS4nOilv++8jOaKiui/meenjeaUtuiOt+ivtOWHuuadpe+8jOivhOWuoeWwseabtOWuueaYk+iiq+W9k+aIkOWQiOS9nOiAjOS4jeaYr+WFs+WNoeOAggoKIyMg5LqU44CB6L6555WMCuWPquiuqOiuuuWNj+S9nOa1geeoi+S4juWIpOWumuagh+WHhu+8jOS4jea2ieWPiuaAp+iDveS8mOWMluS4jumHjeaehOWunueOsOe7huiKguOAggo="
+  },
+  "format": 1,
+  "id": "m-9d2eaed17ae70177",
+  "name": "代码审查礼仪与作者协作",
+  "summary": "聚焦审查的协作面：评论针对代码行为而非人，以提问代替断言；明确区分必须改与可选建议（nit），并给出具体可操作的替代方案；作者逐条回应、说明不改的理由、按轮次增量提交，分歧两轮未收敛转同步沟通并把结论回写；把反复出现的意见沉淀为规范或自动化规则，使审查成为知识共享与降低单点依赖的渠道。",
+  "tags": [
+    "代码审查",
+    "审查礼仪",
+    "协作沟通",
+    "反馈技巧",
+    "作者响应",
+    "知识共享",
+    "thoughtbot"
+  ]
+}
