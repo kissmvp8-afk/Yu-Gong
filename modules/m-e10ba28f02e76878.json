@@ -1,0 +1,36 @@
+{
+  "criteria": [
+    "变更描述能用一句话说明它让代码库更好在哪里；说不清则退回拆分或补说明。",
+    "设计维度：改动位于正确层次，未绕过既有接口，也未引入与现有实现平行的第二套方案。",
+    "功能维度：正常路径、边界值、失败路径均有测试覆盖或书面说明，且与作者声明的意图一致。",
+    "复杂度：新增抽象要么已有第二个使用方，要么有明确的演进计划，否则标记为可简化。",
+    "测试有效性：至少一条测试在故意破坏实现后会失败（可人工验证一次）。",
+    "命名与注释：名称表达意图；注释解释原因，且不存在与当前代码矛盾的过期描述。",
+    "风格与文档：符合项目风格指南；对外行为变更同步更新文档或变更说明。",
+    "审查者选择：按透彻正确加及时响应选人；跨域变更分段指派并明确一名主审收敛结论。",
+    "变更规模：单次变更聚焦一件事；有效改动接近上千行时要求拆分为可独立审查的小变更。",
+    "时效与结论：审查请求在一个工作日内得到首次回应；结论明确为通过或需修改，不用模糊表述。"
+  ],
+  "files": {
+    "docs/review-process.md": "IyBHb29nbGUg5byP5Luj56CB5a6h5p+l77ya5rWB56iL5LiO5a6h5p+l6ICF6KeG6KeSCgo+IOadpea6kO+8mkdvb2dsZSDlt6XnqIvlrp7ot7XjgIpDb2RlIFJldmlldyBEZXZlbG9wZXIgR3VpZGXjgIvvvIhnb29nbGUuZ2l0aHViLmlvL2VuZy1wcmFjdGljZXMvcmV2aWV3L++8jOS7k+W6kyBnaXRodWIuY29tL2dvb2dsZS9lbmctcHJhY3RpY2Vz77yJ77yMQXBhY2hlLTIuMCDorrjlj6/jgILmnKzmlofkuLrljp/liJvlvZLnurPvvIzkuI3lkKvljp/mlofplb/mrrXmkZjlvZXjgIIKCiMjIOS4gOOAgeWuoeafpeeahOebruaghwrlrqHmn6XnmoTnoaznm67moIfmmK8qKuS7o+eggeW6k+eahOmVv+acn+WBpeW6tyoq77yM6ICM5LiN5piv5oqK6L+Z5qyh5Y+Y5pu05omT56Oo5Yiw5a6M576O44CC5Yik5a6a6Zeu6aKY5Y+q5pyJ5LiA5Liq77ya6L+Z5qyh5Y+Y5pu05piv5ZCm6K6p5Luj56CB5bqT5q+U5LmL5YmN5pu05aW977yf5pa55ZCR5q2j56Gu5LiU5LiN5byV5YWl5piO5pi+57y66Zm35bCx5bqU5pS+6KGM77yM5Ymp5L2Z5pS56L+b55WZ57uZ5ZCO57ut6L+t5Luj44CC5a6h5p+l5ZCM5pe25om/5ouF55+l6K+G5Lyg6YCS5LiO5LiA6Ie05oCn57u05oqk55qE6IGM6LSj77yM5L2G5LiN6IO95Y+Y5oiQIuaUueWIsOWuoeafpeiAhea7oeaEj+S4uuatoiLjgIIKCiMjIOS6jOOAgeWFq+S4quWuoeafpee7tOW6pgrliY3lm5vpobnlhrPlrprog73lkKbmlL7ooYzvvIzlkI7lm5vpobnlhrPlrprmmK/lkKblgLzlvpflho3mlLnkuIDova7vvJoKCjEuICoq6K6+6K6hKirvvJrmlLnliqjmmK/lkKbokL3lnKjmraPnoa7nmoTlsYLmrKHvvIzmjqXlj6PmmK/lkKbkuI7ml6LmnInmnrbmnoTljY/osIPjgIIKMi4gKirlip/og70qKu+8muihjOS4uuaYr+WQpuespuWQiOS9nOiAheWjsOaYjueahOaEj+WbvuS4juiwg+eUqOaWuee6puWumu+8jOi+ueeVjOS4juWksei0pei3r+W+hOaYr+WQpuimhuebluOAggozLiAqKuWkjeadguW6pioq77ya6IO95ZCm55So5pu05bCR55qE5oq96LGh6L6+5Yiw5ZCM5qC35pWI5p6c77yb6L+H5bqm6K6+6K6h5LiO5qyg6K6+6K6h5ZCM5qC35omj5YiG44CCCjQuICoq5rWL6K+VKirvvJrmmK/lkKbmnInmraPnoa7nmoToh6rliqjljJbmtYvor5XvvIzkuJTov5nkupvmtYvor5XlnKjlrp7njrDlh7rplJnml7bkvJrnnJ/nmoTlpLHotKXjgIIKNS4gKirlkb3lkI0qKu+8muWQjeensOaYr+WQpuihqOi+vuaEj+Wbvu+8jOW5tuS4jumihuWfn+ivjeaxh+S/neaMgeS4gOiHtOOAggo2LiAqKuazqOmHiioq77ya5rOo6YeK6Kej6YeKIuS4uuS7gOS5iCLogIzpnZ7lpI3ov7Ai5piv5LuA5LmIIu+8jOi/h+acn+azqOmHiuW6lOWIoOmZpOOAggo3LiAqKumjjuagvCoq77ya5Lul6aG555uu6aOO5qC85oyH5Y2X5Li65YeG77yM6IO95Lqk57uZ5qC85byP5YyW5bel5YW355qE5LiN5Y2g55So5Lq644CCCjguICoq5paH5qGjKirvvJrlr7nlpJbooYzkuLrlj5jmm7TmmK/lkKblkIzmraXmm7TmlrDmlofmoaPkuI7lj5jmm7Tor7TmmI7jgIIKCiMjIOS4ieOAgeWuoeafpeiAheeahOmAieaLqQrpgIkqKuacgOiDvee7meWHuumAj+W9u+S4lOato+ehruWuoeafpeOAgeW5tuiDveWPiuaXtuWbnuW6lCoq55qE5Lq677yM6YCa5bi45piv6K+l5Luj56CB55qE5bGe5Li777yM6ICM5LiN5LiA5a6a5piv6IGM57qn5pyA6auY5oiW5pyA6Zey55qE5Lq644CC5Y+Y5pu06Leo5aSa5Liq6aKG5Z+f5pe277yM5oyJ5paH5Lu25oiW5bGC5qyh5ouG57uZ5LiN5ZCM5a6h5p+l6ICF5YiG5q615a6h77yM5bm25oyH5a6a5LiA5ZCN5Li75a6h6LSf6LSj5pS25pWb57uT6K6677yb55CG5oOz55qE5a6h5p+l6ICF5pqC5pe25rKh56m677yM6Iez5bCR5oqK5LuW5Yqg5Li65YWz5rOo6ICF44CCCgojIyDlm5vjgIHlj5jmm7Top4TmqKHkuI7lj4rml7bmgKcKLSDkuIDkuKrlj5jmm7Tlj6rlgZrkuIDku7bkuovvvJvnmb7ooYzph4/nuqfovoPmmJPlrqHvvIzkuIrljYPooYzpgJrluLjlupTmi4bliIbjgIIKLSDlsI/lj5jmm7TnvLrpmbfmmrTpnLLmm7Tml6njgIHlm57mu5rmiJDmnKzmm7TkvY7jgIHlrqHmn6XmhI/op4Hmm7TlhbfkvZPjgIIKLSDlrqHmn6XogIXlupTlnKgqKuS4gOS4quW3peS9nOaXpeWGhSoq57uZ5Ye66aaW5qyh5Zue5bqU77yb5q2j5Zyo5rex5bqm57yW56CB5pe25LiN5b+F5omT5pat6Ieq5bex77yM5Y+v5Zyo6Ieq54S25pat54K55aSE55CG77yM5L2G5YWI5Zue5LiA5Y+lIuS9leaXtueciyLjgIIKLSDlv5nkuI3ov4fmnaXml7bvvIzor7fkvZzogIXmi4bliIbvvIzmiJblhYjlsLHmlbTkvZPorr7orqHnu5nmhI/op4HvvIzkvJjlhYjorqnkvZzogIXog73nu6fnu63mjqjov5vjgIIKLSDnu5PorrropoHmmI7noa7vvJrpgJrov4fjgIHpnIDkv67mlLnvvJvkuZ/lj6/ku6XnlKgi6YCa6L+H5L2G6ZmE5oSP6KeBIuWkhOeQhuS4jeW9seWTjeWQiOW5tueahOWwj+mXrumimO+8jOW5tuivtOaYjuS9nOiAheWPr+iHquihjOWkhOe9ruOAggoKIyMg5LqU44CB6L6555WMCuacrOaooeWdl+WPquimhuebluWPkeeOsOmXrumimOOAgeWIpOWumuagh+WHhuOAgeWNj+S9nOa1geeoi+S4juiHquWKqOWMlumXqOemge+8m+aAp+iDveS8mOWMluS4jumHjeaehOWunueOsOS4jeWcqOiMg+WbtOWGheOAggo="
+  },
+  "format": 1,
+  "id": "m-e10ba28f02e76878",
+  "name": "Google 式代码审查流程与审查者视角",
+  "submission": {
+    "type": "module",
+    "problem": "代码审查没有统一的流程和判定标准，审查者各凭经验、结论不一，设计、功能、复杂度、测试等维度时有时无，变更过大、响应过慢也没有约束，代码库长期健康得不到保障。",
+    "reproduction": "按本模块的流程执行一次审查：先读变更说明确认一句话价值，再按设计、功能、复杂度、测试、命名、注释、风格、文档八个维度逐项判定；变更超千行要求拆分；审查者按透彻正确加及时响应选人，跨域变更设主审；一个工作日内给出首次回应，结论明确为通过或需修改。"
+  },
+  "summary": "以 Google 工程实践为主线，说明审查的硬目标是代码库长期健康；拆出设计、功能、复杂度、测试、命名、注释、风格、文档八个维度及其优先级；给出审查者选择原则（透彻正确且能及时回应，跨域变更分段指派并设主审）、变更规模控制与一个工作日内首次响应的时效要求，以及通过/需修改的明确结论与自动化门禁边界。",
+  "tags": [
+    "代码审查",
+    "审查流程",
+    "审查者视角",
+    "Google 实践",
+    "审查维度",
+    "变更规模",
+    "响应时效",
+    "质量门禁"
+  ]
+}
