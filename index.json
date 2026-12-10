@@ -3697,7 +3697,59 @@
    }
   }
  ],
- "roles": [],
+ "roles": [
+  {
+   "id": "r-3058f592b552e162",
+   "name": "前端设计师",
+   "summary": "专家公寓 · 72a630a512cd57a7 · v1 · @kissmvp8-afk · first",
+   "steps": [
+    "plan",
+    "write",
+    "review"
+   ],
+   "path": "roles/r-3058f592b552e162.json",
+   "sha256": "be715e465d25f8b7b26a511bb2aa0598abcd0376da7eb4cdde210ebefddcc5d6",
+   "submission": {
+    "type": "role",
+    "problem": "公共库已有前端设计师的 77 个模块（网页设计、移动端设计、令牌、动效、组件库），但没有对应的专家，做界面时无法让「前端设计师」按这些模块设计和验收。",
+    "reproduction": "在 Super Agent「专家」里从公共库请用「前端设计师」，对 build 层提出含「界面」或「网页」的需求，确认专家出场；检查交付前有桌面和手机宽度截图核对、令牌化、WCAG 2.2 AA 自查，知识条目指向的模块名都能在 index.json 里找到。"
+   }
+  },
+  {
+   "id": "r-4df7e214d93c2e53",
+   "name": "论文审稿师",
+   "summary": "专家公寓 · 7b4d43f37e1cb6c2 · v1 · @kissmvp8-afk · first",
+   "steps": [
+    "plan",
+    "write",
+    "review"
+   ],
+   "path": "roles/r-4df7e214d93c2e53.json",
+   "sha256": "5b20329a2181eaeb96bcf5f52804cd4c74a82ec265cf4097a11e5213a6803f78",
+   "submission": {
+    "type": "role",
+    "problem": "公共库已有论文审稿师的 34 个模块（报告规范、统计、伦理、诚信、打分与成稿），但没有对应的专家，整篇论文审稿时无法让「论文审稿师」按这些模块出意见。",
+    "reproduction": "在 Super Agent「专家」里从公共库请用「论文审稿师」，对写作或科研层提出含「论文」或「审稿」的需求，确认专家出场；检查审稿意见按四段式写、先选报告规范、给出明确档位，知识条目指向的模块名都能在 index.json 里找到。"
+   }
+  },
+  {
+   "id": "r-8ba6c2cdb5d8c6f2",
+   "name": "代码审查师",
+   "summary": "专家公寓 · 78859bf0433cbdce · v1 · @kissmvp8-afk · first",
+   "steps": [
+    "plan",
+    "write",
+    "review"
+   ],
+   "path": "roles/r-8ba6c2cdb5d8c6f2.json",
+   "sha256": "64dcffa0bc350434603390e0b12549a64ecc3755625b2ed9a9e0693c5a28b2bd",
+   "submission": {
+    "type": "role",
+    "problem": "公共库已有代码审查师的 23 个模块（审查流程、清单、安全、工具门禁、测试有效性、AI 审查方法论），但没有对应的专家，Super Agent 里没法以「代码审查师」身份出场并按这些模块审查。",
+    "reproduction": "在 Super Agent「专家」里从公共库请用「代码审查师」，对一个 build 层提出含「审查」或「PR」的需求，确认专家出场；检查它的验收清单（四级意见、OWASP 逐项、确定性工具先行）出现在审查结果里，知识条目指向的模块名都能在 index.json 里找到。"
+   }
+  }
+ ],
  "lessons": [
   {
    "id": "09573f858d0ca9f6038d",
