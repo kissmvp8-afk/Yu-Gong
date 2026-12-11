@@ -1406,6 +1406,28 @@
    }
   },
   {
+   "id": "m-5912407a7e74cc79",
+   "name": "小样本连续分布与配对散点",
+   "summary": "保留各组原始点、样本数与区间；支持按 ID 连线及箱线叠加。",
+   "tags": [
+    "小样本",
+    "配对散点",
+    "箱线图",
+    "bootstrap",
+    "置信区间",
+    "样本量",
+    "matplotlib",
+    "连续数据"
+   ],
+   "path": "modules/m-5912407a7e74cc79.json",
+   "sha256": "3ad5acd052e47b011ffe40c27617ea5bbf8384a771653cd43b4bc14212b00e23",
+   "submission": {
+    "type": "module",
+    "problem": "保留各组原始点、样本数与区间；支持按 ID 连线及箱线叠加。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。核对样本计数、ID 配对、缺失诊断和 SVG/PDF 输出。"
+   }
+  },
+  {
    "id": "m-5ce06ac26c61ebda",
    "name": "模型选择与诊断审查：混合效应、GLM 与残差诊断核查",
    "summary": "把“用了什么模型”变成可核查的问题：用生物单位、实验单位、观测单位三层判断分析单位与观测独立性，识别伪复制的算术指纹；核对随机截距是否足以吸收个体内变异、何时必须给随机斜率、验证性检验的最大结构与不收敛时的原则性简化；再查 GLM 的分布与连接函数、计数与生存模型的假设、残差与过度离散诊断、过拟合与验证、模型比较的目标错位。附五步流程、三档严重度与改写示例。",
@@ -1929,6 +1951,28 @@
    }
   },
   {
+   "id": "m-82838ce94ae0630c",
+   "name": "消融对照森林图与 Holm 校正",
+   "summary": "显示效应差、区间、零参考线与校正后显著性；可单独验证比较家族。",
+   "tags": [
+    "消融实验",
+    "森林图",
+    "效应量",
+    "Holm",
+    "多重比较",
+    "置信区间",
+    "matplotlib",
+    "对照实验"
+   ],
+   "path": "modules/m-82838ce94ae0630c.json",
+   "sha256": "562fbbc6518ca051e9906aaa9739ff9525b526d0ce0329d877946dd442028fb4",
+   "submission": {
+    "type": "module",
+    "problem": "显示效应差、区间、零参考线与校正后显著性；可单独验证比较家族。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。用合成消融检查效应方向、已有 Holm 值和缺失家族拒绝。"
+   }
+  },
+  {
    "id": "m-877c88663a15233d",
    "name": "品牌叙事官网：章节制长页面与巨字排版",
    "summary": "以 landonorris.com、scoutmotors.com、white-desert.com 为样本，拆解长叙事型品牌官网的结构、排版、配色、动效与交互。核心结论：用章节换色代替分割线，用六倍以上字号落差建立版面重量，用一个高饱和色控制情绪，用物件（老车、头盔、经纬度）替代形容词。附可运行示例：章节换色、横向画廊、遮罩揭示与常驻转化入口。Lando 首屏为 WebGL 场景，本环境无 GPU 未能获取，已在模块内标注。",
@@ -2370,6 +2414,28 @@
    }
   },
   {
+   "id": "m-a5b6e8b6bbe1a399",
+   "name": "多种子训练曲线与不确定性带",
+   "summary": "从显式输入的各种子轨迹聚合，保留参考门槛和有效种子数。",
+   "tags": [
+    "多种子",
+    "训练曲线",
+    "收敛",
+    "置信带",
+    "强化学习",
+    "matplotlib",
+    "时序对齐",
+    "性能门槛"
+   ],
+   "path": "modules/m-a5b6e8b6bbe1a399.json",
+   "sha256": "cf82e29fbce82cb414b240e83d4b360abde391692cce36a5e0a8884588ce7e58",
+   "submission": {
+    "type": "module",
+    "problem": "从显式输入的各种子轨迹聚合，保留参考门槛和有效种子数。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。用异步合成轨迹核对逐步 n、缺失处理、曲线和置信带。"
+   }
+  },
+  {
    "id": "m-a7213d73c56a9105",
    "name": "Style Dictionary 多端令牌管线",
    "summary": "以「令牌是源、产物是编译结果」为主线，讲清 CTI 三段命名如何承担分类与语义、global→alias→component 三棵树的引用与断链检测、平台配置吸收 CSS/SCSS/Android/iOS 的单位差异、用 include 白名单让错误用法物理不可用，以及改名治理与五个高频坑。附完整源树示例。",
@@ -2511,6 +2577,28 @@
     "type": "module",
     "problem": "以单一 API 驱动 Chromium、Firefox、WebKit，用项目配置把同一用例在引擎与视口矩阵中并行执行；toHaveScreenshot 做像素基线比对，trace 在重试时录制动作、DOM、网络与控制台以便复现，设备预设验证移动端，路由拦截构造异常与慢网。须明确：WebKit 引擎通过不等于真机 Safari 通过，两者结论必须分开陈述。",
     "reproduction": "按验收标准逐条核对：\n1. 用例在约定的浏览器与视口矩阵中全部执行，失败可按项目定位。\n2. 用例间无状态泄漏：独立浏览器上下文，登录态按需导出复用。\n3. 关键界面有像素基线，且基线与执行环境一致；动画、随机数据、第三方内容区域已排除。\n4. 加载、错误、超时路径通过网络拦截构造并被覆盖。\n5. 元素定位以角色与可访问名称为主，测试专用属性为少数例外。\n6. 无固定等待；断言为可重试的 web-first 形式。\n7. CI 失败保留轨迹，可回放查看失败瞬间的 DOM 与请求。\n8. 移动端结论区分设备仿真与真机，后者单独列证。\n9. WebKit 结论明确标注为引擎级，不合并为真机 Safari 结论。"
+   }
+  },
+  {
+   "id": "m-ad59d23049f602de",
+   "name": "投稿图表自动预检",
+   "summary": "测量 PDF/SVG/PNG 尺寸，检查支持的字体/DPI/文件体积，标明无法核验处。",
+   "tags": [
+    "投稿预检",
+    "物理尺寸",
+    "Type3",
+    "有效DPI",
+    "灰度校验",
+    "色觉模拟",
+    "ExtendedData",
+    "矢量图"
+   ],
+   "path": "modules/m-ad59d23049f602de.json",
+   "sha256": "e9c70b56e02b77898d31c99bbf02b92fdeb7d2df55ceb5243975a98a10a4f683",
+   "submission": {
+    "type": "module",
+    "problem": "测量 PDF/SVG/PNG 尺寸，检查支持的字体/DPI/文件体积，标明无法核验处。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。核对合成文件的宽度、字体、DPI 检查与不确定状态。"
    }
   },
   {
@@ -2722,6 +2810,28 @@
    }
   },
   {
+   "id": "m-c012ce4a57a810df",
+   "name": "期刊画布与矢量出图预设",
+   "summary": "从固定版本规格表选择刊会、栏数、字号及颜色；保持输出物理宽度。",
+   "tags": [
+    "matplotlib",
+    "印刷栏宽",
+    "矢量PDF",
+    "期刊预设",
+    "SVG",
+    "Okabe-Ito",
+    "字体嵌入",
+    "画布"
+   ],
+   "path": "modules/m-c012ce4a57a810df.json",
+   "sha256": "a690341582c14b5eb3b21982660844127f73335b588d65e82bfe2b7cc0bf4935",
+   "submission": {
+    "type": "module",
+    "problem": "从固定版本规格表选择刊会、栏数、字号及颜色；保持输出物理宽度。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。检查导出的 PDF/SVG 物理尺寸；在 references/ 核对 267 篇论文、130 个站点与 4 条补充资料。"
+   }
+  },
+  {
    "id": "m-c03f3fac60bd54be",
    "name": "真实浏览器旅程视觉审计",
    "summary": "构建成功、DOM 存在、截图文件存在都只是辅助信号，只认真实渲染结果；按核心视觉、响应式、状态旅程、浏览器输出、原生外壳等最小画像取证，用四级证据强度约束结论，并以全站路由普查做发布前分诊。",
@@ -2824,6 +2934,28 @@
     "type": "module",
     "problem": "把复杂度分析变成写代码前的预算动作：先算增长量级筛掉不可行方案，再用同数据微基准在幸存方案里挑常数更小的。给出顺序相加/嵌套相乘/递推式三条计数原则，最坏-平均-均摊-期望四种界的区别，解释型语言下各量级的可接受规模对照表，递归栈与对象分配的空间账，以及循环内隐藏 O(n) 操作、字符串拼接、重复排序等常见误判的复核方法。配套一份提交前复核清单与一个可直接运行的复杂度预算速算脚本。",
     "reproduction": "按验收标准逐条核对：\n1. 给定输入规模与延迟预算，能判断某量级的算法是否可行，并说明依据的是最坏界还是均摊界。\n2. 能对含递归的实现写出递推式并求出结论，而不是凭「看起来像 log」下判断。\n3. 能区分最坏、平均、均摊、期望四种复杂度，并在哈希相关代码中标注期望与最坏两种情况。\n4. 能识别循环体内隐藏的线性操作（includes、slice、深拷贝、正则回溯），并给出替代写法。\n5. 能估算空间复杂度，把递归深度、缓存容器、输出结果本身计入总量。\n6. 能设计一组可信的微基准：固定输入生成器、三档规模、预热、中位数与 p95 同时记录。\n7. 能在文档或注释中声明复杂度前提（输入分布、规模上界），避免结论被误用到不适用的场景。\n8. 能对同一问题的两三个候选实现给出复杂度对比表，并据此决定是否值得优化。\n9. 能识别「复杂度达标但仍慢」的情形，把原因归到常数项、内存局部性或垃圾回收。\n10. 能按复核清单在代码提交前完成一次复杂度审计，并留下可复查的记录。"
+   }
+  },
+  {
+   "id": "m-c4717716e86cddf1",
+   "name": "感知均匀热图与混淆矩阵",
+   "summary": "用可选的感知均匀色带呈现二维数据，标出单位、分母和缺测。",
+   "tags": [
+    "热图",
+    "混淆矩阵",
+    "viridis",
+    "cividis",
+    "色觉友好",
+    "WCAG",
+    "归一化",
+    "matplotlib"
+   ],
+   "path": "modules/m-c4717716e86cddf1.json",
+   "sha256": "0b059cb2dd75bf875ad2a2622d35c551b82d286cf6a063252c29da3fd3796e48",
+   "submission": {
+    "type": "module",
+    "problem": "用可选的感知均匀色带呈现二维数据，标出单位、分母和缺测。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。核对真实／预测轴、行归一、零支持行和出图。"
    }
   },
   {
@@ -3452,6 +3584,28 @@
    }
   },
   {
+   "id": "m-e91b9821ed61654e",
+   "name": "多面板网格与自动标号",
+   "summary": "按刊会设置物理栏宽、面板字母和共享轴；便于对照布局。",
+   "tags": [
+    "多子图",
+    "GridSpec",
+    "共享坐标轴",
+    "面板标号",
+    "组合图",
+    "刊会版式",
+    "布局",
+    "矢量导出"
+   ],
+   "path": "modules/m-e91b9821ed61654e.json",
+   "sha256": "ca4fb8ffb240772aa90677e6597861569d4ed84c29226c3436fc0535429be686",
+   "submission": {
+    "type": "module",
+    "problem": "按刊会设置物理栏宽、面板字母和共享轴；便于对照布局。",
+    "reproduction": "把 files 解码到独立目录；在有 NumPy 和 Matplotlib 的 Python 环境运行 python3 -B smoke_test.py。检查共享轴、面板标号及重叠拒绝，核对 SVG/PDF。"
+   }
+  },
+  {
    "id": "m-ea5d2b43138ee040",
    "name": "Lighthouse 页面质量综合验收",
    "summary": "GoogleChrome/lighthouse（Apache-2.0）用于页面质量综合验收：性能、无障碍、最佳实践、SEO 四类评分须分别设门槛；默认移动端模拟（慢速 4G、CPU 降速 4 倍），分数抖动明显，须固定环境多次取中位数；实验室分数不等于真实用户数据；它无法测量 INP，需用 web-vitals 现场采集，实验室的 TBT 只是代理指标。无障碍类别由 axe-core 驱动，满分不等于合规。",
@@ -3836,6 +3990,23 @@
     "problem": "公共库已有代码审查师的 23 个模块（审查流程、清单、安全、工具门禁、测试有效性、AI 审查方法论），但没有对应的专家，Super Agent 里没法以「代码审查师」身份出场并按这些模块审查。",
     "reproduction": "在 Super Agent「专家」里从公共库请用「代码审查师」，对一个 build 层提出含「审查」或「PR」的需求，确认专家出场；检查它的验收清单（四级意见、OWASP 逐项、确定性工具先行）出现在审查结果里，知识条目指向的模块名都能在 index.json 里找到。"
    }
+  },
+  {
+   "id": "r-a5b1e292ccc04b19",
+   "name": "出版级科研可视化大师",
+   "summary": "专家公寓 · 0c4d5e0b2466b7a5 · v1 · @kissmvp8-afk · first",
+   "steps": [
+    "plan",
+    "write",
+    "review"
+   ],
+   "path": "roles/r-a5b1e292ccc04b19.json",
+   "sha256": "08c3fadc95804d59494bb91a86ca866e4648edcc028d5f033b2b5064d8b0596a",
+   "submission": {
+    "type": "role",
+    "problem": "实验数据到论文图表缺少一致的选择、检查与证据规则。",
+    "reproduction": "读取 roles/ 下角色 JSON，确认 ai 为 null 且步骤依次为 plan、write、review；解析 prompt 内的专家配置，核对 research/writing 两模板和 8 条检查、8 条知识。用一组匿名配对数据试审图注并核对样本单位、n 与区间。"
+   }
   }
  ],
  "lessons": [
@@ -3861,6 +4032,18 @@
     "type": "lesson",
     "problem": "小样本连续数据仅用柱状图加误差棒遮盖分布形态，并使用红绿对比或彩虹色带导致色觉障碍与黑白打印不可读",
     "reproduction": "将柱状图改为原始散点叠加均值/箱线图，应用 Okabe–Ito 或 viridis 配色加线型/点形双编码，并在目标期刊物理栏宽下转灰度复检"
+   }
+  },
+  {
+   "id": "0f41c83f32a80251f986",
+   "name": "显微与印迹先保真实性，再做排版",
+   "summary": "通道合并、裁切或生成式修饰会改变研究证据。",
+   "path": "lessons/0f41c83f32a80251f986.md",
+   "sha256": "c8972ed3cb0badbf9ce304fb6c8e9c73b88a98a5454eebffc86fdd2af5d3886b",
+   "submission": {
+    "type": "lesson",
+    "problem": "通道合并、裁切或生成式修饰会改变研究证据。",
+    "reproduction": "用合成通道图分别给单通道灰度与叠加；再检查示例印迹的原图、裁切位置与标记可追溯。"
    }
   },
   {
@@ -3936,6 +4119,18 @@
    }
   },
   {
+   "id": "52c115879d4b6fbe0951",
+   "name": "主图和 Extended Data 不共用 DPI 门槛",
+   "summary": "有效分辨率、文件体积和位图类别不同，误用通用 300 DPI 会误判。",
+   "path": "lessons/52c115879d4b6fbe0951.md",
+   "sha256": "e2949bb9fa7652b5bef8feb38996347ac8bb7b0f9ac50790ec61f48d8544853d",
+   "submission": {
+    "type": "lesson",
+    "problem": "有效分辨率、文件体积和位图类别不同，误用通用 300 DPI 会误判。",
+    "reproduction": "生成两张相同画布但不同 pHYs 的 PNG，在预设下分别以普通图片和 Extended Data 检查；核对阈值与方向。"
+   }
+  },
+  {
    "id": "5535abb71b292a09a8bf",
    "name": "“只固定随机种子就能复现”的误区与复验栈",
    "summary": "误以为代码里写一行固定随机种子就能保证复现，忽视多种子稳健性、评估器锁定、环境依赖与算力披露",
@@ -3945,6 +4140,18 @@
     "type": "lesson",
     "problem": "误以为代码里写一行固定随机种子就能保证复现，忽视多种子稳健性、评估器锁定、环境依赖与算力披露",
     "reproduction": "在洁净环境中按锁文件与冻结命令用 ≥3 个独立随机种子复跑，并通过离线验算脚本校验原始运行结果与报告指标一致"
+   }
+  },
+  {
+   "id": "5b0712f46371b87e94a8",
+   "name": "向量图不能只凭扩展名判断",
+   "summary": "PDF 可能含 Type 3 字体或图内文字已经转路径。",
+   "path": "lessons/5b0712f46371b87e94a8.md",
+   "sha256": "44007c85ea7d622e9814307d229a5a69504f89f678ed61ace793f4e7b28cbe88",
+   "submission": {
+    "type": "lesson",
+    "problem": "PDF 可能含 Type 3 字体或图内文字已经转路径。",
+    "reproduction": "导出一份保留文字的 PDF/SVG，再用投稿预检测 PDF 字体，并检查 SVG 是否仍有 text 元素。"
    }
   },
   {
@@ -4008,6 +4215,18 @@
    }
   },
   {
+   "id": "909d9f7d5f7addaaa1a0",
+   "name": "多面板先定阅读顺序和共享尺度",
+   "summary": "标号、尺度和图例堆叠会使相邻实验无法直接比较。",
+   "path": "lessons/909d9f7d5f7addaaa1a0.md",
+   "sha256": "ae4a30967ba7cf124967304a0ac06725514443cd923cb960d06860a79c678a01",
+   "submission": {
+    "type": "lesson",
+    "problem": "标号、尺度和图例堆叠会使相邻实验无法直接比较。",
+    "reproduction": "做 a/b/c 布局及大写版，对同一指标两面板使用相同坐标范围；从 PDF 和 SVG 验证栏宽与标号。"
+   }
+  },
+  {
    "id": "a1ab4c2bd2ac24c9ef45",
    "name": "预处理写在切分之前的数据泄露坑",
    "summary": "在训练/测试集切分前对全量数据做标准化、缺失插补、特征选择或 SMOTE 过采样，造成严重数据泄露与虚高指标",
@@ -4029,6 +4248,54 @@
     "type": "lesson",
     "problem": "仅凭单一关键词在单个库检索零命中就误判存在研究空白，导致立项撞车或重复造轮子",
     "reproduction": "对拟立项的“空白”主题执行跨学科同义词反查与近三年综述展望核验，若能检出既有同类方案或明确对应 Miles 空白类别，即完成假空白证伪"
+   }
+  },
+  {
+   "id": "ba3fc574446b8c83728d",
+   "name": "配色不能让颜色成为唯一证据",
+   "summary": "红绿二分和彩虹色带可能制造假边界或让读者分不清组别。",
+   "path": "lessons/ba3fc574446b8c83728d.md",
+   "sha256": "f9b0d56a51f86469d5da6517c32a5e543a55fbe9105960bb681bfadde4402dca",
+   "submission": {
+    "type": "lesson",
+    "problem": "红绿二分和彩虹色带可能制造假边界或让读者分不清组别。",
+    "reproduction": "用两组同趋势曲线做灰度预览；删除颜色后仍能靠虚实线、点型和末端标签辨认。"
+   }
+  },
+  {
+   "id": "d3bd71ce8053552dfe5c",
+   "name": "先按印刷栏宽建画布",
+   "summary": "放大画图后再缩印，字体、线宽和标记尺寸不可控。",
+   "path": "lessons/d3bd71ce8053552dfe5c.md",
+   "sha256": "8f62c1b92fa65d4157316d46227ebff842daaedd38806a5e14f42bca01f6806e",
+   "submission": {
+    "type": "lesson",
+    "problem": "放大画图后再缩印，字体、线宽和标记尺寸不可控。",
+    "reproduction": "从封板表导出 Nature 单栏和双栏 PDF，核对 MediaBox 分别约为 252.28 与 518.74 PDF 点。"
+   }
+  },
+  {
+   "id": "e31ea9994dcb4ef52e00",
+   "name": "误差棒先定义，再画",
+   "summary": "混用 SD、SEM、置信区间以及伪重复会误导比较。",
+   "path": "lessons/e31ea9994dcb4ef52e00.md",
+   "sha256": "904a3edf9622a19d379b4414929be7caf7c63a6721fd13e99d2ca2d3d845d49a",
+   "submission": {
+    "type": "lesson",
+    "problem": "混用 SD、SEM、置信区间以及伪重复会误导比较。",
+    "reproduction": "用 3 个动物各 4 次观测的合成例验证独立 n=3；比较 SD 与均值区间并给两种标签。"
+   }
+  },
+  {
+   "id": "f4c6365ef2301fc20d88",
+   "name": "小样本不要只画柱子与误差棒",
+   "summary": "样本分布、双峰和配对反转被汇总柱图隐藏。",
+   "path": "lessons/f4c6365ef2301fc20d88.md",
+   "sha256": "80f845093e3e1c06bd143bdc6667d965dffd8f01a45c62459f1f792d4a96706a",
+   "submission": {
+    "type": "lesson",
+    "problem": "样本分布、双峰和配对反转被汇总柱图隐藏。",
+    "reproduction": "用两组具有近似均值的合成数据，一组双峰一组单峰；运行小样本模块，核对散点数量与配对 ID。"
    }
   }
  ]
