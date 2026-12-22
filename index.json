@@ -2433,6 +2433,25 @@
    }
   },
   {
+   "id": "m-656cff0812c22f6a",
+   "name": "实验指标验收门槛核查 v2：严格 JSON 输入",
+   "summary": "继承 m-369610c194c3e9b3，保留固定评测范围、样本和精确十进制阈值核查；新增 UTF-8、重复 JSON 键、嵌套及输入大小检查。提供 100 份补充来源台账及综合决策，使用本版无需同时选旧版。",
+   "tags": [
+    "科研复现",
+    "指标验收",
+    "证据溯源",
+    "数据质量",
+    "工程测试"
+   ],
+   "path": "modules/m-656cff0812c22f6a.json",
+   "sha256": "92520d63f82cae4ea60a1a12e8e51edeef65d4e501fbde33d4a6e9d8929aba46",
+   "submission": {
+    "type": "module",
+    "problem": "修订已收录的 m-369610c194c3e9b3，而不是覆盖其不可变内容 ID。原版 JSON.parse 会在 schema 核查之前覆盖重复键，并可能在 UTF-8 转码时替换坏字节，造成验收规则或样本标识被悄然改写。本版增加严格原始输入、文件及嵌套边界检查，附 100 份补充来源及跨来源综合，同时保留原聚合与四种结论语义。",
+    "reproduction": "Node.js 24：解包模块后运行 node --test gate.test.cjs，原 20 项与新增 11 项应全过。执行 node gate.cjs examples/contract.json examples/observations-pass.json，及复用合同的 observations-fail.json、observations-missing.json，退出码依次为 0、1、2。复制合成合同，在 threshold 后加入同名 threshold 属性（0.10 与 0.99），运行 CLI 应退出 3，并报告重复键。另查 notes/sources-100.md 的 100 项正文查读证据及 notes/research-synthesis.md 的设计决策。"
+   }
+  },
+  {
    "id": "m-65c165dab2188066",
    "name": "语音评估审查：说话人泄漏、WER口径与外部数据",
    "summary": "审查转写类语音系统的评估证据：数据划分与说话人泄漏、录音条件与噪声混响、WER 口径与文本规范化、LM 融合与外部数据披露、方言口音年龄性别公平性。以 40 条已核验出处为底，含 5 面 40 条带依据的核查表、三级定级与改写示例。",
