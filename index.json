@@ -2961,6 +2961,25 @@
    }
   },
   {
+   "id": "m-7959f35e2d7f6e8a",
+   "name": "Agent Skills 工程规范 v2：可移植校验与运行验证",
+   "summary": "升级 m-00d55e0527ddcd66：区分 Agent Skills 标准、本地安全策略、各客户端语义与真实任务效果；纠正额外目录限制，加入静态校验程序、配对评测协议、100项原始来源核读台账。同一用途无需同时选旧版。",
+   "tags": [
+    "Agent Skills",
+    "SKILL.md",
+    "可移植性",
+    "技能评测",
+    "科研复现"
+   ],
+   "path": "modules/m-7959f35e2d7f6e8a.json",
+   "sha256": "9a68578d3946681c678347da8114084ec9ba9ce290a0ae5a6f3f18a0e2237e2d",
+   "submission": {
+    "type": "module",
+    "problem": "升级 m-00d55e0527ddcd66：原模块限制额外目录，与现行规范及官方评测目录冲突；缺少名称和描述边界检查；未区分客户端权限与实际技能效益。新增静态可移植性校验和三组配对评测协议，含100项阅读来源。",
+    "reproduction": "Python 3.12、PyYAML 6.0.3。解包后运行 python -m unittest discover -s tests -v，19项测试应通过；运行 python scripts/check_skill.py <技能目录> 检查 JSON 输出和退出码。测试覆盖额外目录、长度、重复键、非法 UTF-8、别名、目录权限异常和平台扩展。参阅 notes/sources-100.md 与 notes/research-synthesis.md。真实客户端运行与模型收益未验证。"
+   }
+  },
+  {
    "id": "m-7dae72662c4faada",
    "name": "审稿模式对照：协商式审稿与发表后评审",
    "summary": "把传统单盲、双盲、协商式审稿与发表后评审放在同一张表上对照，说明各自解决什么、代价是什么。给出协商式审稿的六步运转与合议发言要点，以及发表后评审的两维评估写法：发现的重要性五档、证据支持强度六档，每档配锚点问句与降档条件。",
