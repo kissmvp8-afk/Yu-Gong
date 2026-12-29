@@ -66,6 +66,25 @@ test('gate refuses unsafe paths, overwrites, bad content, secrets and PR text in
   const dangerous = { ...info('lesson'), problem: '<!-- text -->\n$(whoami)' };
   assert.deepEqual(c.blocks(c.block(dangerous)), [dangerous]);
 });
+test('module file names are checked for secret patterns without echoing the name', () => {
+  const marker = 'sk-' + 'z'.repeat(20);
+  const fileWith = rel => {
+    const { id: _id, submission, ...base } = JSON.parse(sample('module').raw);
+    base.files = { [rel]: Buffer.from('harmless').toString('base64') };
+    const id = 'm-' + sha(canonical(base)).slice(0, 16);
+    return { filename: 'modules/' + id + '.json', status: 'added', raw: Buffer.from(JSON.stringify({ ...base, id, submission })) };
+  };
+  for (const rel of [marker + '.txt', 'folder/' + marker + '.txt', '<' + marker + '>.txt']) {
+    const bad = fileWith(rel);
+    assert.throws(() => checkFile(bad.filename, bad.raw), err => /key or a password/.test(err.message) && !err.message.includes(marker));
+    const result = assess([bad], c.prBody(bad.filename, info('module'), ''), true, titled('module'));
+    assert.ok(result.errors.some(e => e.field === 'content' && /key or a password/.test(e.reason)));
+    assert.ok(!JSON.stringify(result.errors).includes(marker), 'feedback must not echo a suspected secret');
+  }
+  const good = fileWith('folder/example.txt');
+  assert.doesNotThrow(() => checkFile(good.filename, good.raw));
+  assert.deepEqual(assess([good], c.prBody(good.filename, info('module'), ''), true, titled('module')).errors, []);
+});
 test('trusted gate publishes structured reasons, marks the exact head, removes stale review label; no AI or contributor code runs', async () => {
   const file = sample('module'), calls = [], head = 'a'.repeat(40);
   let body = '', title = titled('module'), labels = [{ name: LABEL }], changedHead = false;

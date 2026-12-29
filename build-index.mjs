@@ -65,6 +65,8 @@ function check(name, raw) {
   if (!names.length || names.length > LIMITS.files) fail(file, 'it must have 1 to 200 files');
   let total = 0;
   for (const rel of names) {
+    // Check paths before any error can echo a suspected secret.
+    for (const re of SECRETS) if (re.test(rel)) fail(file, 'a file name still contains something that looks like a key or a password');
     const data = pkg.files[rel];
     if (!safe(rel) || typeof data !== 'string' || !/^[A-Za-z0-9+/]*={0,2}$/.test(data) || data.length % 4) fail(file, 'unsafe file: ' + rel);
     const bytes = Buffer.from(data, 'base64');
