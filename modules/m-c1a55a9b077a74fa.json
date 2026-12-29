@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "m-c1a55a9b077a74fa",
+  "name": "传热核心成果与方法经验：导热对流、相变与辐射",
+  "summary": "面向导热界面、对流关联式、沸腾CHF、凝结与辐射传热的成果方法库：覆盖#1-45已核验来源，按面1-5给出分步选型配方、适用边界与核查严重度；关联式只取范围与物性温度，综述只取概念，近场辐射与热管极限先行，热路网络与尺度分析定主导项，测点稳态与不确定度阈值预写。",
+  "tags": [
+    "导热与界面热阻",
+    "对流关联式",
+    "沸腾与CHF",
+    "凝结传热",
+    "辐射与近场",
+    "热管极限",
+    "换热器选型",
+    "尺度分析"
+  ],
+  "criteria": [
+    "面1导热：关联式只取适用Re/Pr/Ra与几何边界，物性按膜温/参考温度，界面温跳不并入体k（#5#9）。",
+    "面1界面模型：Kapitza/DFM谱系按材料对与制备温度报，综述只取概念量级，回一手（#6#7#8）。",
+    "面2对流：D-B粗估换Gnielinski，变物性大温差加黏度比修正，竖板/横掠/非圆层流特征长度与朝向不混（#12#13#14#16#17#18）。",
+    "面3沸腾：池沸腾CHF与流动沸腾分界，Rohsenow无同表面标定不报精确壁温，并联/微通道不套单通道模型（#19#20#21#22#24）。",
+    "面4凝结与液膜：Nusselt膜凝结失效条件（不凝气/剪切/湍流），滴状-膜状过渡报过饱和与耐久性门槛（#25#26#27）。",
+    "面5辐射：角系数与参与介质分开，近场按间隙/声子极化子处理不按远场黑体放大，辐射冷却功率随环境湿度对流报（#28#30#31#32#33#34#35#36）。",
+    "热管与换热器：五极限先到者定容量，等效k报长度温差热流朝向，j/f同优化不只报Nu/h（#37#39#40#42#43#44#45）。",
+    "选型流程：尺度分析先主导平衡，热路网络极限先行，物性温度间隙/过饱和/充液/朝向逐项核对。",
+    "核查：关联式跨范围普适化与综述共识当一手为致命项，驳回并回一手来源（禁用1#17）。",
+    "核查：测点稳态判据与不确定度阈值预写，报告±不带方法预算为次要项。"
+  ],
+  "files": {
+    "SKILL.md": "IyDkvKDng63moLjlv4PmiJDmnpzkuI7mlrnms5Xnu4/pqozvvJrlr7zng63lr7nmtYHjgIHnm7jlj5jkuI7ovpDlsIQKCiMjIOeUqOmAlArkuLrng63orr7orqHmj5Dkvpvlr7zng63nlYzpnaLjgIHlr7nmtYHlhbPogZTlvI/jgIHmsrjohb5DSEbjgIHlh53nu5PkuI7ovpDlsITkvKDng63nmoTlt7LmoLjpqozmiJDmnpzmlrnms5XkuI7liIbmraXpgInlnovphY3mlrnvvIzopobnm5bmnaXmupAjMS00NeOAggoKIyMg5L2V5pe255SoCi0g6ZyA6KaB6YCJ5Z6L5o2i54Ot5Zmo44CB54Ot566h44CB5b6u6YCa6YGT5oiW6L6Q5bCE6KGo6Z2i5pe2Ci0g6ZyA6KaB5byV55So5YWz6IGU5byP5Yik5pat6YCC55So6L6555WM5pe2Ci0g6ZyA6KaB5a6h5p+l56i/5Lu25Lit5Lyg54Ot5Li75byg55qE562J57qn5LiO5Y+j5b6E5pe2CgojIyDmiJDmnpzmlrnms5XvvIjliIbmraXphY3mlrnvvIkKIyMjIOmdojEg5a+854Ot5LiO55WM6Z2i54Ot6Zi7CjEuIOi/nue7reS7i+i0qOWvvOeDreaMiUZvdXJpZXLmlrnnqIvvvIxr5Li654mp5oCn77yIIzHvvInjgIIKMi4g6Kej5p6Q6Kej55SoQ2Fyc2xhdyZKYWVnZXLln7rlh4bvvIzmoLhGby9Cae+8iCMy77yJ44CCCjMuIOeVjOmdoua4qei3s+eUqEthcGl0emEvREZN6LCx57O777yM5oyJ5p2Q5paZ5a+55LiO5Yi25aSH5rip5bqm5oql77yM5LiN5bm25YWl5L2Ta++8iCM1IzYjOe+8ieOAggo0LiDnurPnsbPlsLrluqblsI/kuo7lubPlnYfoh6rnlLHnqIvml7ZGb3VyaWVy5aSx5pWI77yM5Zue5LiA5omL77yIIzcjOO+8ieOAggojIyMg6Z2iMiDlr7nmtYHlhbPogZTlvI8KMS4g5bC65bqm5YiG5p6Q5YWI5Li75a+85bmz6KGh77yIIzEw77yJ44CCCjIuIOeuoeWGhea5jea1ge+8mkQtQueyl+S8sO+8iFJlPjFlNCwgMC43PFByPDE2MCwgTC9EPjEw77yJ5o2iR25pZWxpbnNrae+8iDMwMDA8UmU8NWU2LCAwLjU8UHI8MjAwMO+8ie+8iCMxMiMxM++8ieOAggozLiDlj5jnianmgKflpKfmuKnlt67liqDpu4/luqbmr5Tkv67mraPvvIgjMTQjMTXvvInjgIIKNC4g6Ieq54S25a+55rWB56uW5p2/L+WchuafseaoquaOoOaMieeJueW+gemVv+W6puS4juacneWQke+8iCMxNiMxN++8ieOAggo1LiDpnZ7lnIblsYLmtYHnlKjmsLTlipvnm7TlvoTvvIzmgZLmuKkv5oGS54Ot5rWB5YiG5byA77yIIzE477yJ44CCCiMjIyDpnaIzIOayuOiFvuS4jkNIRgoxLiBOdWtpeWFtYeayuOiFvuabsue6v+WumueDrea1gS/muKnluqbmjqfliLbot6/lvoTvvIgjMTnvvInjgIIKMi4gUm9oc2Vub3fpnIDlkIzooajpnaLmoIflrprvvIzkuI3miqXnsr7noa7lo4HmuKnvvIgjMjDvvInjgIIKMy4g5rGg5rK46IW+Q0hG55SoWnViZXLmiqXlh6DkvZXvvJvmtYHliqjmsrjohb7nlKhDaGVu5oqR5Yi25Zug5a2Q77yIIzIxIzIy77yJ44CCCjQuIOW5tuiBlOS4juWNlemAmumBk0NIRuS4jeS6kuaNou+8iCMyNO+8ieOAggojIyMg6Z2iNCDlh53nu5PkvKDng60KMS4gTnVzc2VsdOiGnOWHnee7k2jiiJ1MXi0xLzTvvIznq5bmnb8wLjk0M++8iCMyNe+8ieOAggoyLiDkuI3lh53msJQv5Ymq5YiHL+iGnOa5jea1geWkseaViOadoeS7tuaguOWvueOAggozLiDmu7TnirYt6Iac54q26L+H5rih5oql6L+H6aWx5ZKM5LiO6ICQ5LmF5oCn6Zeo5qeb77yIIzI2IzI377yJ44CCCiMjIyDpnaI1IOi+kOWwhOS4jui/keWcugoxLiDpu5HkvZPop5Lns7vmlbDkuI7lj4LkuI7ku4votKjliIblvIDvvIgjMjjvvInjgIIKMi4g6L6Q5bCE5Lyg6YCS5oyJ5YWJ5a2m5Y6a5bqm6YCJUDEv56a75pWj5Z2Q5qCHL+iSmeeJueWNoea0m++8iCMyOe+8ieOAggozLiDov5HlnLrmjInpl7TpmpnkuI7lo7DlrZDmnoHljJblrZDlpITnkIbvvIzkuI3mjInov5zlnLrpu5HkvZPmlL7lpKfvvIgjMzAjMzEjMzLvvInjgIIKNC4g6L6Q5bCE5Ya35Y205Yqf546H6ZqP546v5aKD5rm/5bqmL+Wvuea1gS/lpKnnqbrmuKnluqbmiqXvvIgjMzMjMzQjMzUjMzbvvInjgIIKCiMjIOe7j+mqjAotIOWFs+iBlOW8j+WPquWPlumAgueUqFJlL1ByL1Jh44CB5Yeg5L2V6L6555WM5LiO54mp5oCn5rip5bqm77yM5LiN5pmu6YCC5YyW44CCCi0g57u86L+w5Y+q5Y+W5qaC5b+16YeP57qn77yM5YWz6ZSu5pWw5YC85Zue5LiA5omL44CCCi0g54Ot566h5LqU5p6B6ZmQ5YWI5Yiw6ICF5a6a5a656YeP77yM562J5pWIa+aKpemVv+W6pua4qeW3rueDrea1geacneWQke+8iCMzNyMzOSM0MCM0Mu+8ieOAggotIGovZuWQjOS8mOWMlu+8jOS4jeWPquaKpU51L2jvvIgjNDTvvInjgIIKLSDOtS1OVFUvTE1UROaxoeWeouS4juWIhumFjeS4jeWdh+maj+mineWumu+8iCM0Ne+8ieOAggotIOeDrei3r+e9kee7nOS4juaegemZkOWFiOihjOmAieWei++8jOeJqeaAp+a4qeW6pumXtOmamS/ov4fppbHlkowv5YWF5rayL+acneWQkemAkOmhueaguOWvueOAggoKIyMg5qC45p+l77yI5Lil6YeN5bqm77yJCi0g6Ie05ZG977ya5YWz6IGU5byP6Leo6IyD5Zu05pmu6YCC5YyW77yb57u86L+w5YWx6K+G5b2T5LiA5omL77yb5rGgQ0hG5aWX5bm26IGU5b6u6YCa6YGT44CCCi0g5Li76KaB77ya55WM6Z2i5rip6Lez5bm25YWl5L2Ta++8m+a7tOeKtui3s+i3g+W/veeVpei/h+mlseWSjOS4juiAkOS5heOAggotIOasoeimge+8mua1i+eCueeos+aAgeWIpOaNruS4juS4jeehruWumuW6pumYiOWAvOacqumihOWGmeOAggo="
+  },
+  "submission": {
+    "type": "module",
+    "problem": "虚构稿缺陷（面1-5）：①关联式跨范围精确（命中禁用1，#3#12-18）；②池CHF套并联微通道（命中禁用3，#21#24）；③近场按远场黑体面积放大（命中禁用6，#30#32）；④热管等效k当材料常数（命中禁用7，#37#41）；⑤只报Nu/h不报压降（命中禁用8，#43#44）；⑥综述共识当一手（命中禁用17，#5-8#23#40）。",
+    "reproduction": "配方参数复现替代：①报Re/Pr/Ra范围、几何边界、物性温度，D-B换Gnielinski并加黏度比修正；②池沸腾CHF用Zuber报几何，流动沸腾换Chen抑制因子报干度质量流速，并联不套单通道；③近场按间隙与声子极化子处理，报间隙与平行度；④热管报五极限先到者、长度温差热流朝向，等效k不当材料常数；⑤j/f同优化同报压降；⑥关键数值回一手来源，综述只取概念。"
+  }
+}
