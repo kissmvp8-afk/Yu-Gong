@@ -63,10 +63,15 @@ function check(name, raw) {
   pkg.criteria.forEach(c => text(file, c, LIMITS.criterion, 'a criterion'));
   const names = pkg.files && typeof pkg.files === 'object' && !Array.isArray(pkg.files) ? Object.keys(pkg.files) : [];
   if (!names.length || names.length > LIMITS.files) fail(file, 'it must have 1 to 200 files');
+  const paths = new Set(names);
   let total = 0;
   for (const rel of names) {
     const data = pkg.files[rel];
     if (!safe(rel) || typeof data !== 'string' || !/^[A-Za-z0-9+/]*={0,2}$/.test(data) || data.length % 4) fail(file, 'unsafe file: ' + rel);
+    // A regular file cannot also be an ancestor directory when the app stages a package.
+    for (let i = rel.indexOf('/'); i !== -1; i = rel.indexOf('/', i + 1)) {
+      if (paths.has(rel.slice(0, i))) fail(file, 'a path cannot be both a file and directory');
+    }
     const bytes = Buffer.from(data, 'base64');
     total += bytes.length;
     if (total > LIMITS.bytes) fail(file, 'larger than 2 MB');
