@@ -239,3 +239,21 @@ test('PR markers must be objects and correspond exactly to added shared files', 
   assert.ok(assess(code, c.block(null), false, '改文档').errors.some(e => e.field === 'submission'));
   assert.deepEqual(assess(code, '普通维护说明', false, '改文档').errors, []);
 });
+
+test('module paths cannot be both a file and a directory', () => {
+  const pkgFor = names => {
+    const { id, submission, ...base } = JSON.parse(sample('module').raw.toString());
+    base.files = Object.fromEntries(names.map(name => [name, Buffer.from('example').toString('base64')]));
+    const newId = 'm-' + sha(canonical(base)).slice(0, 16);
+    return { filename: 'modules/' + newId + '.json', status: 'added', raw: Buffer.from(JSON.stringify({ ...base, id: newId, submission })) };
+  };
+  for (const names of [['entry', 'entry/child.txt'], ['entry/child.txt', 'entry'], ['a/b', 'a/b/c/d.txt']]) {
+    const f = pkgFor(names);
+    assert.throws(() => checkFile(f.filename, f.raw), /file and directory/);
+    const result = assess([f], c.prBody(f.filename, info('module'), ''), true, titled('module'));
+    assert.ok(result.errors.some(e => e.field === 'content' && /file and directory/.test(e.reason)));
+  }
+  const good = pkgFor(['entry', 'entry2/child.txt', 'a/b/c.txt', 'a/b/d.txt']);
+  assert.doesNotThrow(() => checkFile(good.filename, good.raw));
+  assert.deepEqual(assess([good], c.prBody(good.filename, info('module'), ''), true, titled('module')).errors, []);
+});
