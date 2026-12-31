@@ -257,3 +257,35 @@ test('module paths cannot be both a file and a directory', () => {
   assert.doesNotThrow(() => checkFile(good.filename, good.raw));
   assert.deepEqual(assess([good], c.prBody(good.filename, info('module'), ''), true, titled('module')).errors, []);
 });
+
+test('raw wire data rejects duplicate JSON keys and malformed UTF-8 in all three share kinds', () => {
+  // Synthetic token-shaped text only; the error must not reproduce it.
+  const marker = 'ghp_' + 'Z'.repeat(36);
+  for (const type of Object.keys(c.TYPES)) {
+    const submission = { ...info(type), problem: '保留合法替代字符 � 和括号 {[]}, "problem":' };
+    const good = sample(type, submission);
+    const body = c.prBody(good.filename, submission, '');
+    const source = good.raw.toString('utf8');
+    assert.deepEqual(assess([good], body, true, titled(type)).errors, []);
+    const offset = good.raw.indexOf(Buffer.from('�'));
+    assert.ok(offset >= 0);
+    const badEncoding = Buffer.concat([good.raw.subarray(0, offset), Buffer.from([0xff]), good.raw.subarray(offset + 3)]);
+    const bad = [
+      [source.replace('"problem":', '"problem":"' + marker + '","problem":'), /duplicate JSON key/],
+      [source.replace('"problem":', '"\\u0070roblem":"' + marker + '","problem":'), /duplicate JSON key/],
+      [badEncoding, /invalid UTF-8/],
+    ];
+    if (type === 'module') {
+      bad.push([source.replace('"index.js":', '"index.js":"' + Buffer.from(marker).toString('base64') + '","index.js":'), /duplicate JSON key/]);
+      bad.push([source.replace('"name":', '"name":"' + marker + '","name":'), /duplicate JSON key/]);
+    }
+    if (type === 'role') bad.push([source.replace('"prompt":', '"prompt":"' + marker + '","prompt":'), /duplicate JSON key/]);
+    for (const [wire, expected] of bad) {
+      const raw = Buffer.isBuffer(wire) ? wire : Buffer.from(wire);
+      assert.throws(() => checkFile(good.filename, raw), err => expected.test(err.message) && !err.message.includes(marker));
+      const result = assess([{ ...good, raw }], body, true, titled(type));
+      assert.ok(result.errors.some(e => e.field === 'content' && expected.test(e.reason)));
+      assert.ok(!JSON.stringify(result.errors).includes(marker), 'feedback must not echo hidden material');
+    }
+  }
+});
