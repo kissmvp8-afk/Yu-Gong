@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "m-9b8306b957b83a31",
+  "name": "民用航空科研证据规范：试验声明、出处与研究完整性",
+  "summary": "整改待验：只审核既有已发表民用研究的样本来源、报告完整性、研究类型及结论范围；不涉及推进、飞行、控制、结构、试验设计或运行性能。 旧投稿中的操作性范围已移除，未完成正式来源核验（0/100）。",
+  "tags": [
+    "民用航空",
+    "科研文献",
+    "试验报告",
+    "研究完整性",
+    "证据层级"
+  ],
+  "criteria": [
+    "报告的一次成功与可重复性声明应明确区分。",
+    "独立审查证据不能由同一项目内部记录替代。",
+    "学术出版与官方许可、认证、合规性分别记录。",
+    "文献记录保留正式题名、年代、版本与许可；书目或摘要不计全文证据。",
+    "区分已发表声明与独立复核，材料缺失或受限即标记，不推测补齐。",
+    "报告中明确对象、边界、不确定性和不能支持的结论；不要求执行任何技术工作。",
+    "审稿：是否将局部研究、理论或政策当成已证实的广泛结论？证据不足须降级。",
+    "审稿：是否混淆发布、报告、复核和正式批准状态？分别写明已有公开证据。",
+    "审稿：是否把未核书目、受限材料或未验证复现计入完成？拒绝；超出证据审查边界不承接技术操作。"
+  ],
+  "files": {
+    "SKILL.md": "IyDmsJHnlKjoiKrnqbrnp5HnoJTor4Hmja7op4TojIPvvJror5Xpqozlo7DmmI7jgIHlh7rlpITkuI7noJTnqbblrozmlbTmgKcKCueKtuaAge+8muiMg+WbtOe8qeWHj++8jOacqumqjOaUtu+8iDAvMTAwIOeLrOeri+ato+W8j+S4u+aWh++8ieOAguWOn+aKleeov+eglOeptumihuWfn+S/neeVmeS4uuWHuuWkhOivhuWIq+iDjOaZr++8jOaXp+aTjeS9nOaAp+S7u+WKoeWPiuacquaguOadpea6kOW3sue7j+enu+mZpOOAguatpOS7tuS4jeS9nOS4uuWujOaVtOaooeWdl+aUtuW9le+8jOS5n+S4jeabv+S7o+WOn+acieeglOeptuWGheWuueaUr+aMgeOAggoKIyMg55So6YCUCuawkeeUqOiIquepuueov+S7tuWuueaYk+aKiuWtpOeri+a8lOekuuWGmeaIkOaAu+S9k+WPr+mdoOe7k+iuuu+8jOaIluaKiuato+W8j+aWh+eMrueahOWtmOWcqOWGmeaIkOiupOivgeOAggoKIyMg5L2/55So6L6555WMCuWPquWuoeaguOaXouacieW3suWPkeihqOawkeeUqOeglOeptueahOagt+acrOadpea6kOOAgeaKpeWRiuWujOaVtOaAp+OAgeeglOeptuexu+Wei+WPiue7k+iuuuiMg+WbtO+8m+S4jea2ieWPiuaOqOi/m+OAgemjnuihjOOAgeaOp+WItuOAgee7k+aehOOAgeivlemqjOiuvuiuoeaIlui/kOihjOaAp+iDveOAggoKIyMg6K+B5o2u5a6h5p+lCi0g5oql5ZGK55qE5LiA5qyh5oiQ5Yqf5LiO5Y+v6YeN5aSN5oCn5aOw5piO5bqU5piO56Gu5Yy65YiG44CCCi0g54us56uL5a6h5p+l6K+B5o2u5LiN6IO955Sx5ZCM5LiA6aG555uu5YaF6YOo6K6w5b2V5pu/5Luj44CCCi0g5a2m5pyv5Ye654mI5LiO5a6Y5pa56K645Y+v44CB6K6k6K+B44CB5ZCI6KeE5oCn5YiG5Yir6K6w5b2V44CCCi0g6K6w5b2V5q2j5byP5Ye65aSE44CB5byV55So5L2N572u44CB54mI5pys5LiO6K645Y+v77yb5pyq6K+75YWo5paH5oiW5peg5Y+v6Z2g5q2j5byP54mI5pys6ICF5LiN6K6h5p2l5rqQ5pWw6YeP44CCCi0g6YCQ5p2h5Yy65YiG5bey5YWs5byA6KeC5a+f44CB5L2c6ICF5o6o5pat44CB6LWE5paZ5LiN6Laz5ZKM54us56uL5aSN5qC454q25oCB77yb5LiN5oqK6YeN5aSN5Y+R6KGo5b2T54us56uL6K+B5o2u44CCCi0g5Y+q6L6T5Ye65a+55bey5pyJ5aOw5piO55qE5pSv5oyB6IyD5Zu044CB57y66aG544CB5ZCI55CG6ZmN57qn5ZKM5b6F5qC45Ye65aSE77yM5LiN5o+Q5L6b5Y+v5pON5L2c5oqA5pyv5bel5L2c44CCCgojIyDomZrmnoTpqozmlLbkvosK56i/5Lu25Y+q5byV55So5LiA5Lu95Y6G5Y+y5oql5ZGK5L6/5aOw56ew5omA5pyJ5oOF5pmv5Z2H5bey5Y+v6Z2g6aqM6K+B44CC5a6h5p+l5bqU5oyH5Ye677ya5oql5ZGK5a2Y5Zyo5bm25LiN6K+B5piO6K+l5bm/5rOb5Li75byg77yM57y655u05o6l5a+55bqU5LiU54us56uL55qE5q2j5byP6K+B5o2u77yb5LuF5L+d55WZ5Y6f5oql5ZGK5a6e6ZmF5pSv5oyB6IyD5Zu044CC5LiN6KaB5rGC6K6+6K6h44CB5a6e5pa95oiW6aqM6K+B5Lu75L2V5oqA5pyv57O757uf44CCCgojIyDmnaXmupAK5Y+C6KeBIHJlZmVyZW5jZXMvc291cmNlLXN0YXR1cy5tZOOAguW9k+WJjTDku73lt7LmoLjmraPlvI/ljp/mlofvvIzmnKrovr7liLAxMDDku73kuKXmoLzpl6jmp5vjgILkuIrov7DkuLrkuIDoiKzlrqHmn6Xpl67popjvvIzlubbpnZ7or6Xpoobln5/nmoTlt7Lor4Hlrp7lrp7or4Hnu5PorrrjgII=",
+    "references/source-status.md": "IyDmnaXmupDnirbmgIHkuI7lrqHmn6XovrnnlYwKCi0g5b2T5YmN54us56uL5q2j5byP5Li75paH5oiW5p2D5aiB5paH5Lu25qC46K+777yaMC8xMDDjgIIKLSDljp/mipXnqL/miYDliJfkuabnm67kuI7mk43kvZzmgKfotYTmlpnlnYfmnKrlrozmiJDmnKzmrKHni6znq4vlhajmlofjgIHmnYPliKnjgIHojIPlm7TmoLjpqozvvIzkuI3orqHlhaXlkIjmoLzmnaXmupDvvJvkuI3kv53nlZnlj6/og73lvJXlr7zmk43kvZznmoTor6bmg4XmiJbnm7Tovr7mioDmnK/otYTmlpnjgIIKLSDlsJrml6Dlj6/kvZzkuLrpoobln5/nu5Porrror4Hmja7nmoTmraPlvI/mnaXmupDmnaHnm67vvIzkuI3lo7Dnp7Dmo4DpqozjgIHlpI3njrDmiJblkIjop4TlrozmiJDjgIIKLSDku4XmjqXlj5fkuI7mnKzmrKHpnZ7mk43kvZzmgKfmlofnjK7lrqHmn6XojIPlm7Tnm7TmjqXlr7nlupTnmoTmnYPlqIHmraPlvI/lhazlvIDotYTmlpnjgILmnKrmoLjjgIHkvZzogIXnqL/jgIHmkZjopoHjgIHph43lpI3jgIHorrjlj6/kuI3muIXlj4rotoXlh7rojIPlm7TmnaHnm67kuI3orqHjgILpgJrnlKjmsrvnkIbotYTmlpnkuI3mm7/ku6Ppoobln5/lrp7or4HotYTmlpnjgIIKLSDlsJrnvLoxMDDku73vvIzlvZPliY3kuI3lj6/kvZzkuLrlrozmiJDku7bjgII="
+  },
+  "submission": {
+    "type": "module",
+    "problem": "民用航空稿件容易把孤立演示写成总体可靠结论，或把正式文献的存在写成认证。 维护整改后仅保留被动的研究证据审查；原投稿中未经核实及超范围操作性内容已移除。",
+    "reproduction": "以虚构且不含操作细节的公开稿件为例，逐项检查来源、版本、对象、声明、证据层级和适用范围，输出缺项与结论降级，不生成或执行技术方案。按九条criteria（三条审稿项）静态核对文件ID与来源清单。当前0份独立正式主文达到严格计数标准；缺100份，源证据和内容均未验收，不可收录。"
+  }
+}
