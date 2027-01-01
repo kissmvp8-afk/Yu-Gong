@@ -39,6 +39,38 @@ function fail(file, why) {
   throw new Error(file + ': ' + why);
 }
 
+// Decode the wire bytes without silently replacing invalid UTF-8. Preserve a BOM
+// so the existing JSON/lesson grammar, rather than the decoder, decides its validity.
+function decode(file, raw) {
+  try { return new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(raw); }
+  catch { fail(file, 'invalid UTF-8'); }
+}
+
+// JSON.parse accepts repeated object members and discards all but the last one.
+// Validate syntax first, then inspect its string and structural tokens so even
+// escaped spellings of a repeated key are rejected before secret scanning.
+function strictJson(file, source) {
+  let value;
+  try { value = JSON.parse(source); } catch { fail(file, 'not JSON'); }
+  const stack = [];
+  for (const match of source.matchAll(/"(?:\\[\s\S]|[^"\\])*"|[{}\[\]]/g)) {
+    const token = match[0];
+    if (token === '{') stack.push(new Set());
+    else if (token === '[') stack.push(null);
+    else if (token === '}' || token === ']') stack.pop();
+    else if (stack.at(-1)) {
+      let next = match.index + token.length;
+      while (/[ \t\r\n]/.test(source[next] || '')) next++;
+      if (source[next] !== ':') continue;
+      const key = JSON.parse(token);
+      const keys = stack.at(-1);
+      if (keys.has(key)) fail(file, 'duplicate JSON key');
+      keys.add(key);
+    }
+  }
+  return value;
+}
+
 function text(file, value, limit, what) {
   if (typeof value !== 'string' || !value.trim() || value.length > limit || /[\u0000-\u0008\u000b-\u001f]/.test(value)) fail(file, what + ' is not valid');
   return value;
@@ -159,9 +191,18 @@ export function checkFile(file, raw) {
   if (raw.length > 4 * 1024 * 1024) fail(file, '文件超过 4 MB');
   const [directory, name] = file.split('/');
   const type = { modules: 'module', roles: 'role', lessons: 'lesson' }[directory];
-  const info = type === 'lesson' ? submission.readLesson(raw.toString('utf8')).submission : JSON.parse(raw.toString('utf8')).submission;
+  const source = decode(file, raw);
+  let info, visible;
+  if (type === 'lesson') {
+    // The submission marker is JSON even though the lesson body is Markdown.
+    const marker = /^<!-- super-agent-submission\n([\s\S]*?)\n-->/.exec(source);
+    if (marker) strictJson(file, marker[1]);
+    ({ text: visible, submission: info } = submission.readLesson(source));
+  } else {
+    visible = strictJson(file, source);
+    info = visible?.submission;
+  }
   submission.validate(info, type);
-  const visible = type === 'lesson' ? submission.readLesson(raw.toString('utf8')).text : JSON.parse(raw.toString('utf8'));
   const strings = value => typeof value === 'string' ? [value] : value && typeof value === 'object' ? Object.values(value).flatMap(strings) : [];
   for (const value of [...strings(visible), ...Object.values(info)]) {
     for (const re of SECRETS) if (re.test(value)) fail(file, '仍含疑似密钥或密码');
