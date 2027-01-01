@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "m-d455ecc330662f05",
+  "name": "增材制造教育研究证据复核：学习评价与研究局限",
+  "summary": "仅复核教育研究的证据类型、测量和外推限制。独立正式原文 2/100，未达到收录门槛。不得用于制造或工程实施。",
+  "tags": [
+    "additive-mfg",
+    "education-research",
+    "evidence-quality",
+    "research-integrity"
+  ],
+  "criteria": [
+    "区分教师或学习者观点、自报结果、独立评分与直接观察。",
+    "区分受访者人数、重复主题编码与独立结果。",
+    "检查自愿参与、样本选择、评价工具及研究人员参与所带来的局限。",
+    "不得以探索性案例或自报意见推断因果效益、普遍学习表现和长期保持。",
+    "不输出实际技术设计、制造流程、参数、操作要求或个人记录。",
+    "当前独立正式原文 2/100，不满足收录条件。"
+  ],
+  "files": {
+    "SKILL.md": "IyDlop7mnZDliLbpgKDmlZnogrLnoJTnqbbor4Hmja7lpI3moLgKCuS7heeUqOS6juWtpuacr+eglOeptui1hOaWmeeahOi0qOmHj+Wuoeafpe+8jOS4jeaPkOS+m+WunuS9k+iuvuiuoeOAgeWItumAoOaTjeS9nOaIluaKgOacr+WunuaWveW7uuiuruOAgumAgueUqOiMg+WbtOaYr+aVmeiCsueglOeptuS4reeahOivgeaNruexu+Wei+WSjOaKpeWRiui0qOmHj++8m+ebruWJjeS7hSAyLzEwMCDku73ni6znq4vmraPlvI/ljp/mlofvvIzkuI3lvpfkvZzkuLrlt7LpqozmlLbmqKHlnZfjgIIKCi0gQUMwMDHvvJrmjqLntKLmgKfmoYjkvovkuK3nmoTlj4LkuI7ogIXop4LngrnjgIHlrozmiJDkvZzlk4HkuI7lrqLop4LlrabkuaDmiJDnu6nkuI3lkIzvvIzkuI3og73kupLnm7jku6Pmm7/jgIIKLSBBQzAwNO+8mumHjeWkjeWHuueOsOeahOS4u+mimOe8lueggeS4jeaYr+eLrOeri+WPl+iuv+iAheaIluaAu+S9k+WPkeeUn+eOh++8m+iHquaEv+WPguS4juWSjOeglOeptuiAheW8leWvvOmZkOWItuWboOaenOWkluaOqOOAggoK55So6Jma5p6E55qE56CU56m25oql5ZGK6K6w5b2V56CU56m257G75Z6L44CB5Y6f5paH54mI5pys44CB6K+E5Lu35a+56LGh44CB57y65aSx5oOF5Ya144CB5Zug5p6c6ZmQ5Yi25ZKM5Ye65aSE44CC5LiN5pS26ZuG5Liq5Lq66K6w5b2V44CB5a6e6ZmF6K6+6K6h44CB6L+H56iL5pWw5o2u5oiW5oqA5pyv5Y+C5pWw44CC",
+    "references.md": "IyDor4Hmja7muIXljZXvvIgyLzEwMO+8iQoKIyMgQUMwMDEgfCBNYWxveSwgVHJ1c3QsIEtvbW1lcnMsIE1hbGlub3dza2kgJiBMYVJvY2hlICgyMDE3KQozRCBNb2RlbGluZyBhbmQgUHJpbnRpbmcgaW4gSGlzdG9yeS9Tb2NpYWwgU3R1ZGllcyBDbGFzc3Jvb21zOiBJbml0aWFsIExlc3NvbnMgYW5kIEluc2lnaHRzLiBDSVRFIEpvdXJuYWwgMTcoMiksIDIyOeKAkzI0OS4gaHR0cHM6Ly9jaXRlam91cm5hbC5vcmcvdm9sdW1lLTE3L2lzc3VlLTItMTcvc29jaWFsLXN0dWRpZXMvM2QtbW9kZWxpbmctYW5kLXByaW50aW5nLWluLWhpc3Rvcnlzb2NpYWwtc3R1ZGllcy1jbGFzc3Jvb21zLWluaXRpYWwtbGVzc29ucy1hbmQtaW5zaWdodHMvIOOAguato+W8j+acn+WIiiBQREYg5Li75paHIDIyOeKAkzI0NiDpobXlj4rlm77ms6jmoLjor7vvvIxFUklDIEVKMTE0MzcwOCDmoLjpqozvvIzml6AgRE9J44CC5pyf5YiK5LiA6IisIENDIEJZLU5DIDQuMO+8jOS7heiHquihjOS6i+WunuamguaLrOOAguWOn+Wni+aOoue0ouaAp+aVmeiCsuahiOS+i++8m+WPguS4juiAheWSjOaVmeW4iOingueCueOAgeWujOaIkOS9nOWTgeWPiuWtpuS5oOivhOWIhuW5tumdnuWQjOS4gOaMh+agh+OAguiuv+iwiOe8uuWkseOAgeW/l+aEv+WPguS4juOAgeS9nOiAheWPguS4juWSjOahiOS+i+aMgee7reaXtumXtOS4jeWQjOmZkOWItuWboOaenOaOqOaWreOAguWOn+aWh+mDqOWIhuW5tOe6p+WSjOaMgee7reaXtumXtOagh+etvuS4jeS4gOiHtO+8jOS4jemHh+eUqOaVsOWtl+e7k+iuuuOAguS4jei9rOi9veS4quS6uuS/oeaBr+aIluaKgOacr+WunuaWveWGheWuueOAggoKIyMgQUMwMDQgfCBBa3TEsW4sIEthcmFkZW1pciBDb8Wfa3VuICYgS2FyYcOnYWzEsSBUYXplICgyMDIzKQpUaGUgVXNlIG9mIDNEIFByaW50ZXJzIGluIEVkdWNhdGlvbiBmcm9tIHRoZSBQZXJzcGVjdGl2ZSBvZiBTb2NpYWwgU2NpZW5jZXMgVGVhY2hlcnMuIEthcmFkZW5peiBTb3N5YWwgQmlsaW1sZXIgRGVyZ2lzaSAxNSgyOSksIDQ2NeKAkzQ4OS4gRE9JIDEwLjM4MTU1L2tzYmQuMTE3MTc0MS4gaHR0cHM6Ly9kZXJnaXBhcmsub3JnLnRyL3RyL3B1Yi9rc2JkL2FydGljbGUvMTE3MTc0MSDjgILmraPlvI/ljp/mlocgNDY14oCTNDg0IOmhteS4u+aWh+OAgeihqOWSjOeglOeptuaKq+mcsuaguOivu++8m0Nyb3NzcmVmIOmimOWQjeS9nOiAheW5tOS7veaguOmqjOOAguacn+WIiuS4gOiIrOW9kuWxnuiuuOWPr++8jOWFt+S9k+eJiOacrOacquehruiupO+8jOS7heiHquihjOS6i+WunuamguaLrOOAgueLrOeri+WumuaAp+aVmeW4iOingueCueeglOeptu+8m+S4u+mimOe8lueggeeahOmikeasoeS4jeaYr+eLrOeri+WtpuS5oOe7k+aenOaIluaAu+S9k+a1geihjOeOh+OAguWFiOmqjOe7j+mqjOetm+mAieOAgeiHquaKpeWSjOeglOeptuS6uuWRmOWPguS4jumZkOWItuWboOaenOS4juazm+WMlu+8jOS4jemHh+eUqOaVsOWtl+e7k+aenOOAguS4jeaPkOWPluS4quS6uui1hOaWmeOAgeWFt+S9k+WunuaWveOAgeWBpeW6t+aIluWuieWFqOW7uuiuruOAggoK5Lik5Lu956CU56m25LiN5piv6YeN5aSN5pWw5o2u77yb56ys5LqM56+H5byV6L+w56ys5LiA56+H5bm25LiN562J5LqO5YWx5Lqr5qC35pys44CC5a6D5Lus5Z2H5LiN5piv54us56uL5a2m5Lmg5pWI5p6c55qE6aqM6K+B56CU56m244CC5YW25a6D5Y6f5paH5pyq6YCa6L+H6YCC55So5oCn44CB5a6M5pW05oCn5oiW5rOo5YaM6Lqr5Lu95qC46aqM77yM5LiN6K6h5pWw44CC"
+  },
+  "submission": {
+    "type": "module",
+    "problem": "增材制造教育研究中，参与者评价、主题编码、完成作品和客观学习结果容易被混同。本修订仅保留非操作性证据质量审查，已独立核读 2 份正式原文，尚缺 98 份。",
+    "reproduction": "仅用虚构研究报告比较 AC001 和 AC004：记录正式出版版本、研究设计、选择偏差、评价对象及结果边界；区分自报与独立评估，禁止因果外推。不得产生实际制造设计、流程、操作或参数。"
+  }
+}
