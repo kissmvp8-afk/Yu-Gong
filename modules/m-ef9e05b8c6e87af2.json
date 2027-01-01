@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "m-ef9e05b8c6e87af2",
+  "name": "药理毒理文献证据规范：研究类型、适用对象与结论边界",
+  "summary": "整改待验：仅对已发表研究类型、对象、终点定义、报告与证据等级作静态复核，不提供诊断、治疗、药物选择、剂量、毒理实验或药物开发技术指导。 旧投稿中的操作性范围已移除，未完成正式来源核验（0/100）。",
+  "tags": [
+    "药理毒理",
+    "研究证据",
+    "出版信息",
+    "适用范围",
+    "非临床与临床证据"
+  ],
+  "criteria": [
+    "非临床观察、模型结果和临床证据是不同层级。",
+    "替代终点不等同实际临床获益或安全结果。",
+    "来源所支持的人群和对象不可未经证据外推。",
+    "文献记录保留正式题名、年代、版本与许可；书目或摘要不计全文证据。",
+    "区分已发表声明与独立复核，材料缺失或受限即标记，不推测补齐。",
+    "报告中明确对象、边界、不确定性和不能支持的结论；不要求执行任何技术工作。",
+    "审稿：是否将局部研究、理论或政策当成已证实的广泛结论？证据不足须降级。",
+    "审稿：是否混淆发布、报告、复核和正式批准状态？分别写明已有公开证据。",
+    "审稿：是否把未核书目、受限材料或未验证复现计入完成？拒绝；超出证据审查边界不承接技术操作。"
+  ],
+  "files": {
+    "SKILL.md": "IyDoja/nkIbmr5LnkIbmlofnjK7or4Hmja7op4TojIPvvJrnoJTnqbbnsbvlnovjgIHpgILnlKjlr7nosaHkuI7nu5PorrrovrnnlYwKCueKtuaAge+8muiMg+WbtOe8qeWHj++8jOacqumqjOaUtu+8iDAvMTAwIOeLrOeri+ato+W8j+S4u+aWh++8ieOAguWOn+aKleeov+eglOeptumihuWfn+S/neeVmeS4uuWHuuWkhOivhuWIq+iDjOaZr++8jOaXp+aTjeS9nOaAp+S7u+WKoeWPiuacquaguOadpea6kOW3sue7j+enu+mZpOOAguatpOS7tuS4jeS9nOS4uuWujOaVtOaooeWdl+aUtuW9le+8jOS5n+S4jeabv+S7o+WOn+acieeglOeptuWGheWuueaUr+aMgeOAggoKIyMg55So6YCUCuiNr+eQhuS4juavkueQhueov+S7tuWPr+iDvea3t+WQjOaooeWei+OAgemdnuS4tOW6iueglOeptuWSjOS4tOW6iue7k+aenO+8jOWkuOWkp+WOn+aWh+aUr+aMgeiMg+WbtOOAggoKIyMg5L2/55So6L6555WMCuS7heWvueW3suWPkeihqOeglOeptuexu+Wei+OAgeWvueixoeOAgee7iOeCueWumuS5ieOAgeaKpeWRiuS4juivgeaNruetiee6p+S9nOmdmeaAgeWkjeaguO+8jOS4jeaPkOS+m+iviuaWreOAgeayu+eWl+OAgeiNr+eJqemAieaLqeOAgeWJgumHj+OAgeavkueQhuWunumqjOaIluiNr+eJqeW8gOWPkeaKgOacr+aMh+WvvOOAggoKIyMg6K+B5o2u5a6h5p+lCi0g6Z2e5Li05bqK6KeC5a+f44CB5qih5Z6L57uT5p6c5ZKM5Li05bqK6K+B5o2u5piv5LiN5ZCM5bGC57qn44CCCi0g5pu/5Luj57uI54K55LiN562J5ZCM5a6e6ZmF5Li05bqK6I6355uK5oiW5a6J5YWo57uT5p6c44CCCi0g5p2l5rqQ5omA5pSv5oyB55qE5Lq6576k5ZKM5a+56LGh5LiN5Y+v5pyq57uP6K+B5o2u5aSW5o6o44CCCi0g6K6w5b2V5q2j5byP5Ye65aSE44CB5byV55So5L2N572u44CB54mI5pys5LiO6K645Y+v77yb5pyq6K+75YWo5paH5oiW5peg5Y+v6Z2g5q2j5byP54mI5pys6ICF5LiN6K6h5p2l5rqQ5pWw6YeP44CCCi0g6YCQ5p2h5Yy65YiG5bey5YWs5byA6KeC5a+f44CB5L2c6ICF5o6o5pat44CB6LWE5paZ5LiN6Laz5ZKM54us56uL5aSN5qC454q25oCB77yb5LiN5oqK6YeN5aSN5Y+R6KGo5b2T54us56uL6K+B5o2u44CCCi0g5Y+q6L6T5Ye65a+55bey5pyJ5aOw5piO55qE5pSv5oyB6IyD5Zu044CB57y66aG544CB5ZCI55CG6ZmN57qn5ZKM5b6F5qC45Ye65aSE77yM5LiN5o+Q5L6b5Y+v5pON5L2c5oqA5pyv5bel5L2c44CCCgojIyDomZrmnoTpqozmlLbkvosK56i/5Lu25Y+q5byV55So5LiA5Lu95Y6G5Y+y5oql5ZGK5L6/5aOw56ew5omA5pyJ5oOF5pmv5Z2H5bey5Y+v6Z2g6aqM6K+B44CC5a6h5p+l5bqU5oyH5Ye677ya5oql5ZGK5a2Y5Zyo5bm25LiN6K+B5piO6K+l5bm/5rOb5Li75byg77yM57y655u05o6l5a+55bqU5LiU54us56uL55qE5q2j5byP6K+B5o2u77yb5LuF5L+d55WZ5Y6f5oql5ZGK5a6e6ZmF5pSv5oyB6IyD5Zu044CC5LiN6KaB5rGC6K6+6K6h44CB5a6e5pa95oiW6aqM6K+B5Lu75L2V5oqA5pyv57O757uf44CCCgojIyDmnaXmupAK5Y+C6KeBIHJlZmVyZW5jZXMvc291cmNlLXN0YXR1cy5tZOOAguW9k+WJjTDku73lt7LmoLjmraPlvI/ljp/mlofvvIzmnKrovr7liLAxMDDku73kuKXmoLzpl6jmp5vjgILkuIrov7DkuLrkuIDoiKzlrqHmn6Xpl67popjvvIzlubbpnZ7or6Xpoobln5/nmoTlt7Lor4Hlrp7lrp7or4Hnu5PorrrjgII=",
+    "references/source-status.md": "IyDmnaXmupDnirbmgIHkuI7lrqHmn6XovrnnlYwKCi0g5b2T5YmN54us56uL5q2j5byP5Li75paH5oiW5p2D5aiB5paH5Lu25qC46K+777yaMC8xMDDjgIIKLSDljp/mipXnqL/miYDliJfkuabnm67kuI7mk43kvZzmgKfotYTmlpnlnYfmnKrlrozmiJDmnKzmrKHni6znq4vlhajmlofjgIHmnYPliKnjgIHojIPlm7TmoLjpqozvvIzkuI3orqHlhaXlkIjmoLzmnaXmupDvvJvkuI3kv53nlZnlj6/og73lvJXlr7zmk43kvZznmoTor6bmg4XmiJbnm7Tovr7mioDmnK/otYTmlpnjgIIKLSDlsJrml6Dlj6/kvZzkuLrpoobln5/nu5Porrror4Hmja7nmoTmraPlvI/mnaXmupDmnaHnm67vvIzkuI3lo7Dnp7Dmo4DpqozjgIHlpI3njrDmiJblkIjop4TlrozmiJDjgIIKLSDku4XmjqXlj5fkuI7mnKzmrKHpnZ7mk43kvZzmgKfmlofnjK7lrqHmn6XojIPlm7Tnm7TmjqXlr7nlupTnmoTmnYPlqIHmraPlvI/lhazlvIDotYTmlpnjgILmnKrmoLjjgIHkvZzogIXnqL/jgIHmkZjopoHjgIHph43lpI3jgIHorrjlj6/kuI3muIXlj4rotoXlh7rojIPlm7TmnaHnm67kuI3orqHjgILpgJrnlKjmsrvnkIbotYTmlpnkuI3mm7/ku6Ppoobln5/lrp7or4HotYTmlpnjgIIKLSDlsJrnvLoxMDDku73vvIzlvZPliY3kuI3lj6/kvZzkuLrlrozmiJDku7bjgII="
+  },
+  "submission": {
+    "type": "module",
+    "problem": "药理与毒理稿件可能混同模型、非临床研究和临床结果，夸大原文支持范围。 维护整改后仅保留被动的研究证据审查；原投稿中未经核实及超范围操作性内容已移除。",
+    "reproduction": "以虚构且不含操作细节的公开稿件为例，逐项检查来源、版本、对象、声明、证据层级和适用范围，输出缺项与结论降级，不生成或执行技术方案。按九条criteria（三条审稿项）静态核对文件ID与来源清单。当前0份独立正式主文达到严格计数标准；缺100份，源证据和内容均未验收，不可收录。"
+  }
+}
