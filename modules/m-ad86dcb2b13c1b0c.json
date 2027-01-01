@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "m-ad86dcb2b13c1b0c",
+  "name": "材料力学与断裂疲劳核心成果与方法经验：本构、断裂参数与疲劳扩展",
+  "summary": "材料力学与断裂疲劳构件级评估的'成果—方法—配方—核查'闭环模块①（面1-5，#1-43）：本构标定、LEFM K/G、EPFM J/CTOD约束、疲劳S-N/Paris/门槛/小裂纹、多轴环境与氢脆。既能做也能审，给选型参数、复现与替代，并做严重度核查。模块②（#44-84）另计。",
+  "tags": [
+    "本构标定",
+    "断裂韧性K",
+    "J积分CTOD",
+    "Paris疲劳",
+    "门槛小裂纹",
+    "氢脆SCC",
+    "临界平面",
+    "损伤容限"
+  ],
+  "criteria": [
+    "成果·本构标定可辨识性：单调与循环参数分离标定，多幅值/温度验证，R&O仅供J参考应力（#3#4#5）。",
+    "成果·断裂参数选型与约束：K主导域、J路径无关、J-Q约束丧失、J-CTOD换算非常数（#12#19#22#23）。",
+    "成果·疲劳扩展配方：Paris RegionII的C/m随R/环境/频率，Forman/Elber/Walker归一R与闭合（#28#29#30#31）。",
+    "成果·小裂纹与缺陷：Kitagawa门槛不套长裂纹，Murakami √area按硬度/位置/域缺陷分布（#32#33）。",
+    "成果·多轴与环境：临界平面剪法向常数标定，非比例附加硬化，氢脆HELP/HEDE/AIDE只概念判别（#36#37#38#39#40）。",
+    "核查·致命项：禁用K_Ic普适常数、小试样低约束直迁结构、Paris常数化、低于ΔK_th判无风险（禁用1-4）。",
+    "核查·主要项：数值拟合不证机理、Larson-Miller精确寿命、有蠕变误用C*、断口单独定氢脆（禁用7-11）。",
+    "核查·次要项：MasterCurve适用域、符合标准即安全、DIC即真值、ML高R²泛化（禁用12-16）。",
+    "成果·双验收可复现：虚构稿逐条挑错给严重度与有效性，真实题FAD/复检间隔且参数来源可追溯。"
+  ],
+  "files": {
+    "SKILL.md": "IyDmnZDmlpnlipvlrabkuI7mlq3oo4LnlrLlirPmoLjlv4PmiJDmnpzkuI7mlrnms5Xnu4/pqozvvIjmqKHlnZfikaAgwrcg6Z2iMS01IMK3ICMxLTQz77yJCgojIyDnlKjpgJQK5Li65p6E5Lu257qn5pat6KOC55ay5Yqz6K+E5Lyw5o+Q5L6bIuaIkOaenOKAlOaWueazleKAlOmFjeaWueKAlOaguOafpSLpl63njq/jgILml6Log73lgZrvvIjlu7rmqKHjgIHorqHnrpfjgIHor5Xpqozorr7orqHjgIHpgInlnovlj4LmlbDjgIHlpI3njrDjgIHmm7/ku6PmlrnmoYjvvInvvIzkuZ/og73lrqHvvIjpgJDmnaHmjJHplJnjgIHkuKXph43luqbliIbnuqfjgIHmnInmlYjmgKfmoLjmn6XvvInjgILopobnm5bmnKzmnoTmoIflrprjgIFMRUZN44CBRVBGTeOAgeeWsuWKs+aJqeWxleOAgeWkmui9tOS4jueOr+Wig+awouiEhuS6lOS4qumdouOAggoKIyMg5L2V5pe255So77yI6Kem5Y+R77yJCuaWreijgumfp+aAp+OAgUrnp6/liIbjgIFDVE9E44CBUGFyaXPlhazlvI/jgIHnlrLlirPpl6jmp5vjgIHlsI/oo4LnurnnvLrpmbfjgIHmsKLohIbjgIHooJXlj5joo4LnurnjgIHlpI3lkIjmnZDmlpnliIblsYLjgIHnm7jlnLrmlq3oo4LjgIFBU1RN5pat6KOC6K+V6aqM44CB5o2f5Lyk5a656ZmQ44CCCgojIyDliIbmraXphY3mlrkKMS4g5a6a6Zeu6aKY5LiO5YiS55WM77ya5pys5L2N5Li65Zu65L2T5pat6KOC55ay5Yqz77ybREZUL01M5Yq/44CB5rWB5L2T44CB5o6o6L+b6aOe5Yqo6aKk5oyv44CB57uf6K6hTUzlpI3njrDovazkuqTjgIIKMi4g6YCJ5pys5p6E77yI6Z2iMe+8ie+8muWNleiwg+eUqFImT+S+m0rlj4LogIPlupTlipvvvJvlvqrnjq/liIbnprvpmo/liqgv6buP5aGR5aSa6aG55qCH5a6a5bm25YGa5Y+v6L6o6K+G5oCn5LiO5aSa5bmF5YC85rip5bqm6aqM6K+B77yb5o2f5Lyk55So5pyJ5pWI5bqU5Yqb5Luj55CG5Yia5bqm77yb5aSn5bqU5Y+Y546H6auY5rip55SoSm9obnNvbi1Db29r5LmY5oCn6Kej6ICm77yb5a2U5rSe5o2f5Lyk55SoR3Vyc29u5LiJ6L205bqm44CCCjMuIOmAieaWreijguWPguaVsO+8iOmdojIvM++8ie+8muWwj+iMg+WbtOWxiOacjeeUqEvvvIhJcndpbuS4u+WvvOWfn++8ie+8m+mdnue6v+aAp+eUqErvvIjot6/lvoTml6DlhbPvvIxIUlLluYLnoazljJbvvInvvJvnuqbmnZ/nlKhKLVHvvJtDVE9E57uPU2hpaOaNoueul+mdnuW4uOaVsO+8m+ino+eQhueUqOS4tOeVjOW6lOWKmyvnibnlvoHot53nprvvvIhCZXJlbWluIFdlaWJ1bGzlpJror5XmoLfvvIxXYWxsaW4gTWFzdGVyQ3VydmXovazlj5jljLrvvInjgIIKNC4g55ay5Yqz5omp5bGV77yI6Z2iNO+8ie+8muS4remAn1JlZ2lvbklJ55SoUGFyaXPvvIxDL23pmo9SL+eOr+Wigy/popHnjofvvJvov5Hmlq3oo4LnlKhGb3JtYW7vvJvpl63lkIjnlKhFbGJlciDOlEtfZWZm77ybUuW9kuS4gOeUqFdhbGtlcu+8m+Wwj+ijgue6ueeUqEtpdGFnYXdhL011cmFrYW1pIOKImmFyZWHvvIzkuI3lpZfplb/oo4Lnurnpl6jmp5vjgIIKNS4g5aSa6L205LiO546v5aKD77yI6Z2iNe+8ie+8muS4tOeVjOW5s+mdouWJquazleWQkeaQnOe0oivluLjmlbDmoIflrprvvJvpnZ7mr5TkvovliqDpmYTliqDnoazljJbvvJvmsKLohIbmjIlIRUxQL0hFREUvQUlEReWPquamguW/teWIpOWIq++8jOaVsOWAvOWbnuS4gOaJi++8jOa1k+W6pi/ljovlipsv57uE57uH5Z+f6ZmQ5a6a44CCCjYuIOaguOafpeS4juS4pemHjeW6pu+8muaMieemgeeUqDEtMTbpgJDmnaHmjJHplJnvvIzliIboh7Tlkb0v5Li76KaBL+asoeimge+8m+e7meacieaViOaAp+OAgee6puadn+OAgeWkmlLlpJrnjq/looPjgIHlsI/oo4LnurnnvLrpmbfjgIHplb/luqbnvZHmoLzni6znq4vjgIHlop7mnZDliIbnu4TnrYnnvLrpobnjgIIKNy4g6L6T5Ye677ya6YCJ5Z6L5Y+C5pWw44CB5aSN546w5q2l6aqk44CB5pu/5Luj5pa55qGI44CB5p2l5rqQ5Ye65aSE77yI5LiN6ZO+5o6l77yJ44CB6ISx5pWP44CCCgojIyDnu4/pqozmoLjmn6XkuKXph43luqYKLSDoh7Tlkb3vvJpLX0lj5b2T5pmu6YCC5bi45pWw77yI5peg5bmz6Z2i5bqU5Y+YL+WwuuWvuC/muKnluqYv6YCf546HL+WPluWQkS/niYjmrKHnuqbmnZ/vvInvvJvlsI/or5XmoLfkvY7nuqbmnZ9KL0NUT0Tnm7Tov4Hnu5PmnoTvvJtQYXJpcyBDL23lvZPluLjmlbDvvJvkvY7kuo7OlEtfdGjliKTml6Dpo47pmanjgIIKLSDkuLvopoHvvJrmlbDlgLzmi5/lkIjkuIDmm7Lnur/or4HmnLrnkIbvvIjnvLrnvZHmoLzplb/luqbmlLbmlZsv5Y+v6L6o6K+GL+eLrOeri+mqjOivge+8ie+8m0xhcnNvbi1NaWxsZXLlvZPnsr7noa7lr7/lkb3vvJvmnInooJXlj5jor6/nlKhDKu+8m+aWreWPo+WNleeLrOWumuawouiEhuOAggotIOasoeimge+8mk1hc3RlckN1cnZlIFQw5raI6Zmk5pWj5biD5Y+q6L2s5Y+Y5Yy66ZOB57Sg5L2T77yb56ym5ZCI5qCH5YeG5Y2z5a6J5YWo77ybRElD5Y2z55yf5YC877ybTUzpq5hSwrLms5vljJbjgIIKCiMjIOaIkOaenOmUmueCue+8iCMxLTQz77yJCumdojEgIzEtOO+8muW8ueaAp+WcuiMx44CB5bGI5pyN5rWB5YqoIzLjgIHljZXosIPkuInlj4IjM+OAgeW+queOr+maj+WKqCM044CB6buP5aGR5YiG5byAIzXjgIHmjZ/kvKTmnInmlYjlupTlipsjNuOAgeWkp+W6lOWPmOeOhyM344CB5a2U5rSeR3Vyc29uIzjjgIIK6Z2iMiAjOS0xN++8muakreWchuWtlCM544CB6IO96YePRyMxMOOAgeWkjeWPmEsjMTHjgIFL5Y2V5Y+CIzEy44CB5aWH5byCVOW6lOWKmyMxM+OAgeacgOWkp+WRqOWQkSMxNOOAgeW6lOWPmOiDveWvhuW6piMxNeOAgUxFRk3mlZnmnZAjMTbjgIFL6Kej5omL5YaMIzE344CCCumdojMgIzE4LTI277yaQ1RPRCMxOOOAgUrot6/lvoTml6DlhbMjMTnjgIFIUlIjMjDjgIFIUlLlubPpnaLlupTlj5gjMjHjgIFKLUNUT0TmjaLnrpcjMjLjgIFKLVEjMjPjgIHop6PnkIYjMjTjgIFXZWlidWxsIzI144CBTWFzdGVyQ3VydmUjMjbjgIIK6Z2iNCAjMjctMzXvvJrlupTlj5jlr7/lkb0jMjfjgIFQYXJpcyMyOOOAgUZvcm1hbiMyOeOAgemXreWQiCMzMOOAgVdhbGtlciMzMeOAgUtpdGFnYXdhIzMy44CBTXVyYWthbWkjMzPjgIFWSENGIzM044CB6LaF5aOw6auY5ripIzM144CCCumdojUgIzM2LTQz77ya5Li055WM5bmz6Z2iIzM244CB6Z2e5q+U5L6LIzM344CB5rCiSEVMUC9IRURFIzM444CBQUlERSMzOeOAgUhFTFDkvY3plJkjNDDjgIHmsKLkvY3plJkjNDHjgIHljp/lrZBIRUxQIzQy44CB6auY5Y6L5rCiIzQz44CCCgojIyDliJLnlYzkuI7ovazkuqQKbWF0aW5mbyhERlQvTUzlir8p6L2s5Lqk77ybY2Zk5rWB5L2T6L2s5Lqk77yM5Zu65L2T5pWw5YC85pat6KOCKOWGheiBmi9YRkVNL+ebuOWcui/ov5HlnLop5pys5L2N77ybYWVyb3NwYWNl5o6o6L+bL+mjnuWKqC/poqTmjK8v6YCC6Iiq6L2s5Lqk77yM5o2f5Lyk5a656ZmQ5qCH5YeG5Y+v55So77yb57uf6K6hTUzlpI3njrAv5paw6aKWL+S8pueQhi/or63oqIDovazkuqTjgIIKCiMjIOadpea6kOS4juetiee6pwrlj6rnlKjlt7LmoLjpqozmnaXmupDlubbmoIfnrYnnuqfvvIjnu4/lhbjnkIborrov6aG25YiKL+agh+WHhuaMh+WNly/mlZnmnZDkuJPokZcv57u86L+wL+S8muiuruS4gOaJi++8ie+8m+i9rOi/sOS7hUNDIEJZLU5DKC1ORCnkuJTlj6rmpoLlv7XvvJvmnaXmupDlj6rlh7rlpITkuI3pk77mjqXvvJvohLHmlY/ml6Dot6/lvoTlr4bpkqXjgIHnnJ/lrp7kurrlkI3ku4XkvZzogIXjgIHml6Dpgq7nrrHnlLXor53jgIHml6DmnKrlj5HooajjgIHml6Dkv53nlZnlrZfplK7jgIIK"
+  },
+  "submission": {
+    "type": "module",
+    "problem": "虚构稿缺陷集（挑错验收A）：①把K_Ic当普适常数并直接作结构许用；②小试样低约束J/CTOD直迁结构；③Paris C/m当常数且用于一切R/海水环境；④判低于ΔK_th永不扩展、无风险；⑤相场拟合一曲线即证机理；⑥增材HIP/抛光等同锻件。另真实题：表面半椭圆裂纹承压、有限韧性、缺陷定量K解与FAD、复检间隔。",
+    "reproduction": "复现核查：A逐条给严重度（致命/主要/次要）与缺项——有效性、R环境、小裂纹、收敛、独立缺陷；B配方核对约束、多R多环境、小裂纹缺陷、长度网格独立、增材分组（pack-3来源#57-84待补）；真实题给K解、FAD、复检间隔与参数来源。所有来源只出处不链接，脱敏，无保留字键。"
+  }
+}
